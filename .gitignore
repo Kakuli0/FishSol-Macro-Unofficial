@@ -1,0 +1,8 @@
+# Private working files (only used in the Claude project)
+ISSUES.md
+PROJECT_NOTES.md
+recent-commits.txt
+CHANGELOG.md
+
+# Secrets / local config (good habit)
+.env

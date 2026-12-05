@@ -7,7 +7,7 @@ SetWorkingDir %A_ScriptDir%
 prevBiome := "None"
 prevState := "None"
 iniFilePath := A_ScriptDir "\..\settings.ini"
-biomeColors := { "NORMAL":16777215, "SAND STORM":16040572, "HELL":6033945, "STARFALL":6784224, "CORRUPTION":9454335, "NULL":0, "GLITCHED":6684517, "WINDY":9566207, "SNOWY":12908022, "RAINY":4425215, "DREAMSPACE":16743935, "PUMPKIN MOON":13983497, "GRAVEYARD":16777215, "BLOOD RAIN":16711680, "CYBERSPACE":2904999 }
+biomeColors := { "NORMAL":16777215, "SAND STORM":16040572, "HELL":6033945, "STARFALL":6784224, "CORRUPTION":9454335, "NULL":0, "GLITCHED":6684517, "WINDY":9566207, "SNOWY":12908022, "RAINY":4425215, "DREAMSPACE":16743935, "PUMPKIN MOON":13983497, "GRAVEYARD":16777215, "BLOOD RAIN":16711680, "CYBERSPACE":2904999, "EGGLAND":65535, "SINGULARITY":14716000}
 EnvGet, LocalAppData, LOCALAPPDATA
 
 if (FileExist(iniFilePath)) {
@@ -44,7 +44,6 @@ CheckBiome:
     newestTime := 0
     newestFile := ""
 
-    ; Find latest log file
     Loop, Files, %logDir%\*.log, F
     {
         if (A_LoopFileTimeModified > newestTime) {
@@ -60,17 +59,15 @@ CheckBiome:
     if !IsObject(file)
         return
 
-    ; Read only the last ~10 KB (adjust if needed)
     size := file.Length
     chunkSize := 10240
     if (size > chunkSize)
-        file.Seek(-chunkSize, 2) ; 2 = from end of file
+        file.Seek(-chunkSize, 2)
     content := file.Read()
     file.Close()
 
     lines := StrSplit(content, "`n")
     regexLine := """state"":""((?:\\.|[^""])*)"".*?""largeImage"":\{""hoverText"":""((?:\\.|[^""])*)"""
-    ; Read upward for the last BloxstrapRPC
     Loop % lines.MaxIndex()
     {
         line := lines[lines.MaxIndex() - A_Index + 1]
@@ -93,7 +90,7 @@ CheckBiome:
         if (isBiomeEnabled = 1 || biome = "GLITCHED" || biome = "DREAMSPACE" || biome = "CYBERSPACE") {
             prevBiome := biome
             biome_url := StrReplace(biome, " ", "_")
-            thumbnail_url := "https://maxstellar.github.io/biome_thumb/" biome_url ".png"
+            thumbnail_url := "https://purestellenium.github.io/biome_thumb/" biome_url ".png"
 
             color := biomeColors.HasKey(biome) ? biomeColors[biome] : 16777215
 
@@ -112,7 +109,7 @@ CheckBiome:
             . "    ""description"": ""> ### Biome Started - " biome "\n> ### [Join Server](" privateServerLink ")"","
             . "    ""color"": " color ","
             . "    ""thumbnail"": {""url"": """ thumbnail_url """},"
-            . "    ""footer"": {""text"": ""fishSol v1.8"", ""icon_url"": ""https://maxstellar.github.io/fishSol%20icon.png""},"
+            . "    ""footer"": {""text"": ""FishSol v2.3"", ""icon_url"": ""https://purestellenium.github.io/fishSol%20icon.png""},"
             . "    ""timestamp"": """ timestamp """"
             . "  }"
             . "],"
@@ -137,7 +134,7 @@ CheckBiome:
             . """embeds"": ["
             . "  {"
             . "    ""description"": ""> ### Aura Equipped - " auraName ""","
-            . "    ""footer"": {""text"": ""fishSol v1.8"", ""icon_url"": ""https://maxstellar.github.io/fishSol%20icon.png""},"
+            . "    ""footer"": {""text"": ""FishSol v2.3"", ""icon_url"": ""https://purestellenium.github.io/fishSol%20icon.png""},"
             . "    ""timestamp"": """ timestamp """"
             . "  }"
             . "],"
