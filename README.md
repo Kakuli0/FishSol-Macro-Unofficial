@@ -26,7 +26,7 @@ This is a public fork maintained in my free time as a **learning project**. The 
 All the credit for the idea, the design and the original code goes to the original authors (see [Credits](#credits)). This fork only builds on top of their work.
 
 ## Permission from the original author
-The original creator, **ivelchampion249**, gave me permission (via Discord, on December 4, 2026) to publish this fork with modifications, under these conditions:
+The original creator, **ivelchampion249**, gave me permission to publish this fork with modifications, under these conditions:
 
 - Give him **full credit**, with a link to the **original download** and the **original Discord server** (both at the top of this file).
 - Keep the project clearly **unofficial** and **non-commercial**.
