@@ -364,7 +364,6 @@ Gui, Color, 0x1E1E1E
 Gui, Add, Picture, x440 y600 w27 h19, %A_ScriptDir%\img\Discord.png
 Gui, Add, Picture, x533 y601 w18 h19, %A_ScriptDir%\img\Robux.png
 
-
 Gui, Font, s11 cWhite Bold Underline, Segoe UI
 Gui, Add, Text, x425 y600 w150 h38 Center BackgroundTrans c0x00FF00 gDonateClick, Donate!
 Gui, Add, Text, x325 y600 w138 h38 Center BackgroundTrans c0x00D4FF gNeedHelpClick, Need Help?
@@ -397,7 +396,6 @@ Gui, Font, s11 cWhite Bold Underline, Segoe UI
 Gui, Add, Text, x425 y600 w150 h38 Center BackgroundTrans c0x00FF00 gDonateClick, Donate!
 Gui, Add, Text, x325 y600 w138 h38 Center BackgroundTrans c0x00D4FF gNeedHelpClick, Need Help?
 
-
 Gui, Font, s11 cWhite Normal Bold
 Gui, Add, Text, x45 y110 w60 h25 BackgroundTrans, Status:
 Gui, Add, Text, x98 y110 w150 h25 vStatusText BackgroundTrans c0xFF4444, Stopped
@@ -409,8 +407,6 @@ Gui, Add, Button, x205 y140 w70 h35 gCloseScript vStopBtn c0xFF4444 +0x8000, Sto
 
 Gui, Font, s8 c0xCCCCCC
 Gui, Add, Text, x45 y185 w240 h15 BackgroundTrans, Hotkeys: F1=Start - F2=Pause - F3=Stop
-
-
 
 Gui, Font, s10 cWhite Bold, Segoe UI
 Gui, Font, s10 cWhite Bold
@@ -483,7 +479,6 @@ Gui, Add, Text, x102 y405 w120 h30 vCyclesText BackgroundTrans c0x00DD00, 0
 Gui, Font, s9 c0xCCCCCC Normal
 Gui, Add, Text, x50 y545 w500 h20 BackgroundTrans, Requirements: 100`% Windows scaling - Roblox in fullscreen mode
 Gui, Add, Text, x50 y563 w500 h20 BackgroundTrans, For best results, make sure you have good internet and avoid screen overlays
-
 
 Gui, Tab, Misc
 
@@ -590,7 +585,6 @@ Gui, Add, Picture, x538 y601 w18 h19, %A_ScriptDir%\img\Robux.png
 Gui, Font, s11 cWhite Bold Underline, Segoe UI
 Gui, Add, Text, x430 y600 w150 h38 Center BackgroundTrans c0x00FF00 gDonateClick, Donate!
 Gui, Add, Text, x330 y600 w138 h38 Center BackgroundTrans c0x00D4FF gNeedHelpClick, Need Help?
-
 
 if (hasBiomesPlugin) {
     Gui, Tab, Biomes
@@ -833,208 +827,208 @@ Dev4NameClick:
     Run, https://www.twitch.tv/nadirrift
 Return
 jump:
-Gui, Add, Picture, x490 y260 w50 h50, ./img/nadir.png
-Gui, Font, s11 cWhite Normal Bold
-Gui, Add, Text, x280 y265 w200 h20 BackgroundTrans c0x00DD00 0x202, NadirRift
-Gui, Font, s9 c0xCCCCCC Normal
-Gui, Add, Text, x280 y285 w200 h15 BackgroundTrans 0x202, General Programmer
-Gui, Font, s9 c0xCCCCCC Normal Underline
-Gui, Add, Text, x280 y300 w200 h15 BackgroundTrans c0x0088FF gDev4NameClick 0x202, Twitch
+    Gui, Add, Picture, x490 y260 w50 h50, ./img/nadir.png
+    Gui, Font, s11 cWhite Normal Bold
+    Gui, Add, Text, x280 y265 w200 h20 BackgroundTrans c0x00DD00 0x202, NadirRift
+    Gui, Font, s9 c0xCCCCCC Normal
+    Gui, Add, Text, x280 y285 w200 h15 BackgroundTrans 0x202, General Programmer
+    Gui, Font, s9 c0xCCCCCC Normal Underline
+    Gui, Add, Text, x280 y300 w200 h15 BackgroundTrans c0x0088FF gDev4NameClick 0x202, Twitch
 
-url := "https://raw.githubusercontent.com/ivelchampion249/FishSol-Macro/refs/heads/main/DONATORS.txt"
+    url := "https://raw.githubusercontent.com/ivelchampion249/FishSol-Macro/refs/heads/main/DONATORS.txt"
 
-Http := ComObjCreate("WinHttp.WinHttpRequest.5.1")
-Http.Open("GET", url, false)
-Http.Send()
+    Http := ComObjCreate("WinHttp.WinHttpRequest.5.1")
+    Http.Open("GET", url, false)
+    Http.Send()
 
-content := RTrim(Http.ResponseText, " `t`n`r")
+    content := RTrim(Http.ResponseText, " `t`n`r")
 
-Gui, Font, s10 cWhite Normal Bold
-Gui, Add, Text, x50 y345 w200 h20 BackgroundTrans, Thank you to our donators!
-Gui, Font, s9 c0xCCCCCC Normal
-Gui, Add, Edit, x50 y370 w480 h125 vDonatorsList -Wrap +ReadOnly +VScroll -WantReturn -E0x200 Background0x2D2D2D c0xCCCCCC, %content%
+    Gui, Font, s10 cWhite Normal Bold
+    Gui, Add, Text, x50 y345 w200 h20 BackgroundTrans, Thank you to our donators!
+    Gui, Font, s9 c0xCCCCCC Normal
+    Gui, Add, Edit, x50 y370 w480 h125 vDonatorsList -Wrap +ReadOnly +VScroll -WantReturn -E0x200 Background0x2D2D2D c0xCCCCCC, %content%
 
-Gui, Font, s8 c0xCCCCCC Normal
-Gui, Add, Text, x50 y518 w500 h15 BackgroundTrans, EggSol v1.9.6-2 - %randomMessage%
+    Gui, Font, s8 c0xCCCCCC Normal
+    Gui, Add, Text, x50 y518 w500 h15 BackgroundTrans, EggSol v1.9.6-2 - %randomMessage%
 
-Gui, Show, w600 h670, EggSol v1.9.6-2
+    Gui, Show, w600 h670, EggSol v1.9.6-2
 
-Gui, Color, 0x1E1E1E
-Gui, Add, Picture, x445 y600 w27 h19, %A_ScriptDir%\img\Discord.png
-Gui, Add, Picture, x538 y601 w18 h19, %A_ScriptDir%\img\Robux.png
+    Gui, Color, 0x1E1E1E
+    Gui, Add, Picture, x445 y600 w27 h19, %A_ScriptDir%\img\Discord.png
+    Gui, Add, Picture, x538 y601 w18 h19, %A_ScriptDir%\img\Robux.png
 
-Gui, Font, s11 cWhite Bold Underline, Segoe UI
-Gui, Add, Text, x430 y600 w150 h38 Center BackgroundTrans c0x00FF00 gDonateClick, Donate!
-Gui, Add, Text, x330 y600 w138 h38 Center BackgroundTrans c0x00D4FF gNeedHelpClick, Need Help?
+    Gui, Font, s11 cWhite Bold Underline, Segoe UI
+    Gui, Add, Text, x430 y600 w150 h38 Center BackgroundTrans c0x00FF00 gDonateClick, Donate!
+    Gui, Add, Text, x330 y600 w138 h38 Center BackgroundTrans c0x00D4FF gNeedHelpClick, Need Help?
 
-LoadBiomeToggles()
+    LoadBiomeToggles()
 
-if (res = "1080p") {
-    GuiControl, Choose, Resolution, 1
-} else if (res = "1440p") {
-    GuiControl, Choose, Resolution, 2
-} else if (res = "1366x768") {
-    GuiControl, Choose, Resolution, 3
-} else {
-    GuiControl, Choose, Resolution, 1
-    res := "1080p"
-}
-
-if (sellAllToggle) {
-    GuiControl,, SellAllStatus, ON
-    GuiControl, +c0x00DD00, SellAllStatus
-} else {
-    GuiControl,, SellAllStatus, OFF
-    GuiControl, +c0xFF4444, SellAllStatus
-}
-
-if (advancedFishingDetection) {
-    GuiControl,, AdvancedFishingDetectionStatus, ON
-    GuiControl, +c0x00DD00, AdvancedFishingDetectionStatus
-} else {
-    GuiControl,, AdvancedFishingDetectionStatus, OFF
-    GuiControl, +c0xFF4444, AdvancedFishingDetectionStatus
-}
-
-if (pathingMode = "Vip Pathing") {
-    GuiControl, Choose, PathingMode, 1
-} else if (pathingMode = "Non Vip Pathing") {
-    GuiControl, Choose, PathingMode, 2
-} else if (pathingMode = "Abyssal Pathing") {
-    GuiControl, Choose, PathingMode, 3
-} else {
-    GuiControl, Choose, PathingMode, 1
-    pathingMode := "Vip Pathing"
-}
-
-if (azertyPathing) {
-    GuiControl,, AzertyPathingStatus, ON
-    GuiControl, +c0x00DD00, AzertyPathingStatus
-} else {
-    GuiControl,, AzertyPathingStatus, OFF
-    GuiControl, +c0xFF4444, AzertyPathingStatus
-}
-
-if (autoUnequip) {
-    GuiControl,, AutoUnequipStatus, ON
-    GuiControl, +c0x00DD00, AutoUnequipStatus
-} else {
-    GuiControl,, AutoUnequipStatus, OFF
-    GuiControl, +c0xFF4444, AutoUnequipStatus
-}
-
-if (autoCloseChat) {
-    GuiControl,, AutoCloseChatStatus, ON
-    GuiControl, +c0x00DD00, AutoCloseChatStatus
-} else {
-    GuiControl,, AutoCloseChatStatus, OFF
-    GuiControl, +c0xFF4444, AutoCloseChatStatus
-}
-
-if (strangeController) {
-    GuiControl,, StrangeControllerStatus, ON
-    GuiControl, +c0x00DD00, StrangeControllerStatus
-} else {
-    GuiControl,, StrangeControllerStatus, OFF
-    GuiControl, +c0xFF4444, StrangeControllerStatus
-}
-
-if (biomeRandomizer) {
-    GuiControl,, BiomeRandomizerStatus, ON
-    GuiControl, +c0x00DD00, BiomeRandomizerStatus
-} else {
-    GuiControl,, BiomeRandomizerStatus, OFF
-    GuiControl, +c0xFF4444, BiomeRandomizerStatus
-}
-
-if (failsafeWebhook) {
-    GuiControl,, failsafeWebhookStatus, ON
-    GuiControl, +c0x00DD00, failsafeWebhookStatus
-} else {
-    GuiControl,, failsafeWebhookStatus, OFF
-    GuiControl, +c0xFF4444, failsafeWebhookStatus
-}
-
-if (pathingWebhook) {
-    GuiControl,, pathingWebhookStatus, ON
-    GuiControl, +c0x00DD00, pathingWebhookStatus
-} else {
-    GuiControl,, pathingWebhookStatus, OFF
-    GuiControl, +c0xFF4444, pathingWebhookStatus
-}
-
-if (itemWebhook) {
-    GuiControl,, itemWebhookStatus, ON
-    GuiControl, +c0x00DD00, itemWebhookStatus
-} else {
-    GuiControl,, itemWebhookStatus, OFF
-    GuiControl, +c0xFF4444, itemWebhookStatus
-}
-
-if (hasCrafterPlugin) {
-    if (crafterToggle) {
-        GuiControl,, CrafterStatus, ON
-        GuiControl, +c0x00DD00, CrafterStatus
-        autoCrafterDetection := true
-        autoCrafterLastCheck := A_TickCount
+    if (res = "1080p") {
+        GuiControl, Choose, Resolution, 1
+    } else if (res = "1440p") {
+        GuiControl, Choose, Resolution, 2
+    } else if (res = "1366x768") {
+        GuiControl, Choose, Resolution, 3
     } else {
-        GuiControl,, CrafterStatus, OFF
-        GuiControl, +c0xFF4444, CrafterStatus
-        autoCrafterDetection := false
+        GuiControl, Choose, Resolution, 1
+        res := "1080p"
     }
-}
 
-if (hasSnowmanPlugin) {
-    if (snowmanPathing) {
-        GuiControl,, SnowmanPathingStatus, ON
-        GuiControl, +c0x00DD00, SnowmanPathingStatus
+    if (sellAllToggle) {
+        GuiControl,, SellAllStatus, ON
+        GuiControl, +c0x00DD00, SellAllStatus
     } else {
-        GuiControl,, SnowmanPathingStatus, OFF
-        GuiControl, +c0xFF4444, SnowmanPathingStatus
+        GuiControl,, SellAllStatus, OFF
+        GuiControl, +c0xFF4444, SellAllStatus
     }
-    GuiControl,, SnowmanIntervalInput, % (snowmanInterval / 60000)
-}
 
-if (hasEasterPlugin) {
-    if (easterPathing) {
-        GuiControl,, EasterPathingStatus, ON
-        GuiControl, +c0x00DD00, EasterPathingStatus
+    if (advancedFishingDetection) {
+        GuiControl,, AdvancedFishingDetectionStatus, ON
+        GuiControl, +c0x00DD00, AdvancedFishingDetectionStatus
     } else {
-        GuiControl,, EasterPathingStatus, OFF
-        GuiControl, +c0xFF4444, EasterPathingStatus
+        GuiControl,, AdvancedFishingDetectionStatus, OFF
+        GuiControl, +c0xFF4444, AdvancedFishingDetectionStatus
     }
-    if (pauseAutoRoll) {
-        GuiControl,, PauseAutoRollStatus, ON
-        GuiControl, +c0x00DD00, PauseAutoRollStatus
+
+    if (pathingMode = "Vip Pathing") {
+        GuiControl, Choose, PathingMode, 1
+    } else if (pathingMode = "Non Vip Pathing") {
+        GuiControl, Choose, PathingMode, 2
+    } else if (pathingMode = "Abyssal Pathing") {
+        GuiControl, Choose, PathingMode, 3
     } else {
-        GuiControl,, PauseAutoRollStatus, OFF
-        GuiControl, +c0xFF4444, PauseAutoRollStatus
+        GuiControl, Choose, PathingMode, 1
+        pathingMode := "Vip Pathing"
     }
-    if (limitedPathing) {
-        GuiControl,, LimitedPathingStatus, ON
-        GuiControl, +c0x00DD00, LimitedPathingStatus
+
+    if (azertyPathing) {
+        GuiControl,, AzertyPathingStatus, ON
+        GuiControl, +c0x00DD00, AzertyPathingStatus
     } else {
-        GuiControl,, LimitedPathingStatus, OFF
-        GuiControl, +c0xFF4444, LimitedPathingStatus
+        GuiControl,, AzertyPathingStatus, OFF
+        GuiControl, +c0xFF4444, AzertyPathingStatus
     }
-    GuiControl,, EasterIntervalInput, %easterInterval%
-}
+
+    if (autoUnequip) {
+        GuiControl,, AutoUnequipStatus, ON
+        GuiControl, +c0x00DD00, AutoUnequipStatus
+    } else {
+        GuiControl,, AutoUnequipStatus, OFF
+        GuiControl, +c0xFF4444, AutoUnequipStatus
+    }
+
+    if (autoCloseChat) {
+        GuiControl,, AutoCloseChatStatus, ON
+        GuiControl, +c0x00DD00, AutoCloseChatStatus
+    } else {
+        GuiControl,, AutoCloseChatStatus, OFF
+        GuiControl, +c0xFF4444, AutoCloseChatStatus
+    }
+
+    if (strangeController) {
+        GuiControl,, StrangeControllerStatus, ON
+        GuiControl, +c0x00DD00, StrangeControllerStatus
+    } else {
+        GuiControl,, StrangeControllerStatus, OFF
+        GuiControl, +c0xFF4444, StrangeControllerStatus
+    }
+
+    if (biomeRandomizer) {
+        GuiControl,, BiomeRandomizerStatus, ON
+        GuiControl, +c0x00DD00, BiomeRandomizerStatus
+    } else {
+        GuiControl,, BiomeRandomizerStatus, OFF
+        GuiControl, +c0xFF4444, BiomeRandomizerStatus
+    }
+
+    if (failsafeWebhook) {
+        GuiControl,, failsafeWebhookStatus, ON
+        GuiControl, +c0x00DD00, failsafeWebhookStatus
+    } else {
+        GuiControl,, failsafeWebhookStatus, OFF
+        GuiControl, +c0xFF4444, failsafeWebhookStatus
+    }
+
+    if (pathingWebhook) {
+        GuiControl,, pathingWebhookStatus, ON
+        GuiControl, +c0x00DD00, pathingWebhookStatus
+    } else {
+        GuiControl,, pathingWebhookStatus, OFF
+        GuiControl, +c0xFF4444, pathingWebhookStatus
+    }
+
+    if (itemWebhook) {
+        GuiControl,, itemWebhookStatus, ON
+        GuiControl, +c0x00DD00, itemWebhookStatus
+    } else {
+        GuiControl,, itemWebhookStatus, OFF
+        GuiControl, +c0xFF4444, itemWebhookStatus
+    }
+
+    if (hasCrafterPlugin) {
+        if (crafterToggle) {
+            GuiControl,, CrafterStatus, ON
+            GuiControl, +c0x00DD00, CrafterStatus
+            autoCrafterDetection := true
+            autoCrafterLastCheck := A_TickCount
+        } else {
+            GuiControl,, CrafterStatus, OFF
+            GuiControl, +c0xFF4444, CrafterStatus
+            autoCrafterDetection := false
+        }
+    }
+
+    if (hasSnowmanPlugin) {
+        if (snowmanPathing) {
+            GuiControl,, SnowmanPathingStatus, ON
+            GuiControl, +c0x00DD00, SnowmanPathingStatus
+        } else {
+            GuiControl,, SnowmanPathingStatus, OFF
+            GuiControl, +c0xFF4444, SnowmanPathingStatus
+        }
+        GuiControl,, SnowmanIntervalInput, % (snowmanInterval / 60000)
+    }
+
+    if (hasEasterPlugin) {
+        if (easterPathing) {
+            GuiControl,, EasterPathingStatus, ON
+            GuiControl, +c0x00DD00, EasterPathingStatus
+        } else {
+            GuiControl,, EasterPathingStatus, OFF
+            GuiControl, +c0xFF4444, EasterPathingStatus
+        }
+        if (pauseAutoRoll) {
+            GuiControl,, PauseAutoRollStatus, ON
+            GuiControl, +c0x00DD00, PauseAutoRollStatus
+        } else {
+            GuiControl,, PauseAutoRollStatus, OFF
+            GuiControl, +c0xFF4444, PauseAutoRollStatus
+        }
+        if (limitedPathing) {
+            GuiControl,, LimitedPathingStatus, ON
+            GuiControl, +c0x00DD00, LimitedPathingStatus
+        } else {
+            GuiControl,, LimitedPathingStatus, OFF
+            GuiControl, +c0xFF4444, LimitedPathingStatus
+        }
+        GuiControl,, EasterIntervalInput, %easterInterval%
+    }
 
 return
 
 GuiClose:
-if (biomeDetectionRunning) {
-    DetectHiddenWindows, On
-    SetTitleMatchMode, 2
+    if (biomeDetectionRunning) {
+        DetectHiddenWindows, On
+        SetTitleMatchMode, 2
 
-    target := "biomes.ahk"
-    WinGet, id, ID, %target% ahk_class AutoHotkey
-    if (id) {
-        WinClose, ahk_id %id%
+        target := "biomes.ahk"
+        WinGet, id, ID, %target% ahk_class AutoHotkey
+        if (id) {
+            WinClose, ahk_id %id%
+        }
+        biomeDetectionRunning := false
     }
-    biomeDetectionRunning := false
-}
-try SendWebhook(":red_circle: Macro Stopped.", "14495300")
+    try SendWebhook(":red_circle: Macro Stopped.", "14495300")
 ExitApp
 
 toggle := false
@@ -1046,301 +1040,301 @@ TabChange:
 return
 
 UpdateLoopCount:
-Gui, Submit, nohide
-if (MaxLoopInput > 0) {
-    maxLoopCount := MaxLoopInput
-    IniWrite, %maxLoopCount%, %iniFilePath%, "Macro", "maxLoopCount"
-}
-if (FishingLoopInput > 0) {
-    fishingLoopCount := FishingLoopInput
-    IniWrite, %fishingLoopCount%, %iniFilePath%, "Macro", "fishingLoopCount"
-}
+    Gui, Submit, nohide
+    if (MaxLoopInput > 0) {
+        maxLoopCount := MaxLoopInput
+        IniWrite, %maxLoopCount%, %iniFilePath%, "Macro", "maxLoopCount"
+    }
+    if (FishingLoopInput > 0) {
+        fishingLoopCount := FishingLoopInput
+        IniWrite, %fishingLoopCount%, %iniFilePath%, "Macro", "fishingLoopCount"
+    }
 return
 
 ToggleSellAll:
-sellAllToggle := !sellAllToggle
-if (sellAllToggle) {
-    GuiControl,, SellAllStatus, ON
-    GuiControl, +c0x00DD00, SellAllStatus
-    IniWrite, true, %iniFilePath%, "Macro", "sellAllToggle"
-} else {
-    GuiControl,, SellAllStatus, OFF
-    GuiControl, +c0xFF4444, SellAllStatus
-    IniWrite, false, %iniFilePath%, "Macro", "sellAllToggle"
-}
+    sellAllToggle := !sellAllToggle
+    if (sellAllToggle) {
+        GuiControl,, SellAllStatus, ON
+        GuiControl, +c0x00DD00, SellAllStatus
+        IniWrite, true, %iniFilePath%, "Macro", "sellAllToggle"
+    } else {
+        GuiControl,, SellAllStatus, OFF
+        GuiControl, +c0xFF4444, SellAllStatus
+        IniWrite, false, %iniFilePath%, "Macro", "sellAllToggle"
+    }
 return
 
 ToggleAdvancedFishingDetection:
-advancedFishingDetection := !advancedFishingDetection
-if (advancedFishingDetection) {
-    GuiControl,, AdvancedFishingDetectionStatus, ON
-    GuiControl, +c0x00DD00, AdvancedFishingDetectionStatus
-    IniWrite, true, %iniFilePath%, "Macro", "advancedFishingDetection"
-} else {
-    GuiControl,, AdvancedFishingDetectionStatus, OFF
-    GuiControl, +c0xFF4444, AdvancedFishingDetectionStatus
-    IniWrite, false, %iniFilePath%, "Macro", "advancedFishingDetection"
-}
+    advancedFishingDetection := !advancedFishingDetection
+    if (advancedFishingDetection) {
+        GuiControl,, AdvancedFishingDetectionStatus, ON
+        GuiControl, +c0x00DD00, AdvancedFishingDetectionStatus
+        IniWrite, true, %iniFilePath%, "Macro", "advancedFishingDetection"
+    } else {
+        GuiControl,, AdvancedFishingDetectionStatus, OFF
+        GuiControl, +c0xFF4444, AdvancedFishingDetectionStatus
+        IniWrite, false, %iniFilePath%, "Macro", "advancedFishingDetection"
+    }
 return
 
 ToggleAzertyPathing:
-azertyPathing := !azertyPathing
-if (azertyPathing) {
-    GuiControl,, AzertyPathingStatus, ON
-    GuiControl, +c0x00DD00, AzertyPathingStatus
-    IniWrite, true, %iniFilePath%, "Macro", "azertyPathing"
-} else {
-    GuiControl,, AzertyPathingStatus, OFF
-    GuiControl, +c0xFF4444, AzertyPathingStatus
-    IniWrite, false, %iniFilePath%, "Macro", "azertyPathing"
-}
+    azertyPathing := !azertyPathing
+    if (azertyPathing) {
+        GuiControl,, AzertyPathingStatus, ON
+        GuiControl, +c0x00DD00, AzertyPathingStatus
+        IniWrite, true, %iniFilePath%, "Macro", "azertyPathing"
+    } else {
+        GuiControl,, AzertyPathingStatus, OFF
+        GuiControl, +c0xFF4444, AzertyPathingStatus
+        IniWrite, false, %iniFilePath%, "Macro", "azertyPathing"
+    }
 return
 
 ToggleAutoUnequip:
-autoUnequip := !autoUnequip
-if (autoUnequip) {
-    GuiControl,, AutoUnequipStatus, ON
-    GuiControl, +c0x00DD00, AutoUnequipStatus
-    IniWrite, true, %iniFilePath%, "Macro", "autoUnequip"
-} else {
-    GuiControl,, AutoUnequipStatus, OFF
-    IniWrite, false, %iniFilePath%, "Macro", "autoUnequip"
-}
+    autoUnequip := !autoUnequip
+    if (autoUnequip) {
+        GuiControl,, AutoUnequipStatus, ON
+        GuiControl, +c0x00DD00, AutoUnequipStatus
+        IniWrite, true, %iniFilePath%, "Macro", "autoUnequip"
+    } else {
+        GuiControl,, AutoUnequipStatus, OFF
+        IniWrite, false, %iniFilePath%, "Macro", "autoUnequip"
+    }
 return
 
 ToggleAutoCloseChat:
-autoCloseChat := !autoCloseChat
-if (autoCloseChat) {
-    GuiControl,, AutoCloseChatStatus, ON
-    GuiControl, +c0x00DD00, AutoCloseChatStatus
-    IniWrite, true, %iniFilePath%, "Macro", "autoCloseChat"
-} else {
-    GuiControl,, AutoCloseChatStatus, OFF
-    GuiControl, +c0xFF4444, AutoCloseChatStatus
-    IniWrite, false, %iniFilePath%, "Macro", "autoCloseChat"
-}
+    autoCloseChat := !autoCloseChat
+    if (autoCloseChat) {
+        GuiControl,, AutoCloseChatStatus, ON
+        GuiControl, +c0x00DD00, AutoCloseChatStatus
+        IniWrite, true, %iniFilePath%, "Macro", "autoCloseChat"
+    } else {
+        GuiControl,, AutoCloseChatStatus, OFF
+        GuiControl, +c0xFF4444, AutoCloseChatStatus
+        IniWrite, false, %iniFilePath%, "Macro", "autoCloseChat"
+    }
 return
 
 ToggleStrangeController:
-strangeController := !strangeController
-if (strangeController) {
-    GuiControl,, StrangeControllerStatus, ON
-    GuiControl, +c0x00DD00, StrangeControllerStatus
-    IniWrite, true, %iniFilePath%, "Macro", "strangeController"
-} else {
-    GuiControl,, StrangeControllerStatus, OFF
-    GuiControl, +c0xFF4444, StrangeControllerStatus
-    IniWrite, false, %iniFilePath%, "Macro", "strangeController"
-}
+    strangeController := !strangeController
+    if (strangeController) {
+        GuiControl,, StrangeControllerStatus, ON
+        GuiControl, +c0x00DD00, StrangeControllerStatus
+        IniWrite, true, %iniFilePath%, "Macro", "strangeController"
+    } else {
+        GuiControl,, StrangeControllerStatus, OFF
+        GuiControl, +c0xFF4444, StrangeControllerStatus
+        IniWrite, false, %iniFilePath%, "Macro", "strangeController"
+    }
 return
 
 ToggleBiomeRandomizer:
-biomeRandomizer := !biomeRandomizer
-if (biomeRandomizer) {
-    GuiControl,, BiomeRandomizerStatus, ON
-    GuiControl, +c0x00DD00, BiomeRandomizerStatus
-    IniWrite, true, %iniFilePath%, "Macro", "biomeRandomizer"
-} else {
-    GuiControl,, BiomeRandomizerStatus, OFF
-    GuiControl, +c0xFF4444, BiomeRandomizerStatus
-    IniWrite, false, %iniFilePath%, "Macro", "biomeRandomizer"
-}
+    biomeRandomizer := !biomeRandomizer
+    if (biomeRandomizer) {
+        GuiControl,, BiomeRandomizerStatus, ON
+        GuiControl, +c0x00DD00, BiomeRandomizerStatus
+        IniWrite, true, %iniFilePath%, "Macro", "biomeRandomizer"
+    } else {
+        GuiControl,, BiomeRandomizerStatus, OFF
+        GuiControl, +c0xFF4444, BiomeRandomizerStatus
+        IniWrite, false, %iniFilePath%, "Macro", "biomeRandomizer"
+    }
 return
 
 ToggleFailsafeWebhook:
-failsafeWebhook := !failsafeWebhook
-if (failsafeWebhook) {
-    GuiControl,, failsafeWebhookStatus, ON
-    GuiControl, +c0x00DD00, failsafeWebhookStatus
-    IniWrite, true, %iniFilePath%, "Macro", "failsafeWebhook"
-} else {
-    GuiControl,, failsafeWebhookStatus, OFF
-    GuiControl, +c0xFF4444, failsafeWebhookStatus
-    IniWrite, false, %iniFilePath%, "Macro", "failsafeWebhook"
-}
+    failsafeWebhook := !failsafeWebhook
+    if (failsafeWebhook) {
+        GuiControl,, failsafeWebhookStatus, ON
+        GuiControl, +c0x00DD00, failsafeWebhookStatus
+        IniWrite, true, %iniFilePath%, "Macro", "failsafeWebhook"
+    } else {
+        GuiControl,, failsafeWebhookStatus, OFF
+        GuiControl, +c0xFF4444, failsafeWebhookStatus
+        IniWrite, false, %iniFilePath%, "Macro", "failsafeWebhook"
+    }
 return
 
 TogglePathingWebhook:
-pathingWebhook := !pathingWebhook
-if (pathingWebhook) {
-    GuiControl,, pathingWebhookStatus, ON
-    GuiControl, +c0x00DD00, pathingWebhookStatus
-    IniWrite, true, %iniFilePath%, "Macro", "pathingWebhook"
-} else {
-    GuiControl,, pathingWebhookStatus, OFF
-    GuiControl, +c0xFF4444, pathingWebhookStatus
-    IniWrite, false, %iniFilePath%, "Macro", "pathingWebhook"
-}
+    pathingWebhook := !pathingWebhook
+    if (pathingWebhook) {
+        GuiControl,, pathingWebhookStatus, ON
+        GuiControl, +c0x00DD00, pathingWebhookStatus
+        IniWrite, true, %iniFilePath%, "Macro", "pathingWebhook"
+    } else {
+        GuiControl,, pathingWebhookStatus, OFF
+        GuiControl, +c0xFF4444, pathingWebhookStatus
+        IniWrite, false, %iniFilePath%, "Macro", "pathingWebhook"
+    }
 return
 
 ToggleItemWebhook:
-itemWebhook := !itemWebhook
-if (itemWebhook) {
-    GuiControl,, itemWebhookStatus, ON
-    GuiControl, +c0x00DD00, itemWebhookStatus
-    IniWrite, true, %iniFilePath%, "Macro", "itemWebhook"
-} else {
-    GuiControl,, itemWebhookStatus, OFF
-}
+    itemWebhook := !itemWebhook
+    if (itemWebhook) {
+        GuiControl,, itemWebhookStatus, ON
+        GuiControl, +c0x00DD00, itemWebhookStatus
+        IniWrite, true, %iniFilePath%, "Macro", "itemWebhook"
+    } else {
+        GuiControl,, itemWebhookStatus, OFF
+    }
 return
 
 ToggleCrafter:
-crafterToggle := !crafterToggle
-if (crafterToggle) {
-    GuiControl,, CrafterStatus, ON
-    GuiControl, +c0x00DD00, CrafterStatus
-    IniWrite, true, %iniFilePath%, "Macro", "crafterToggle"
-    autoCrafterDetection := true
-    autoCrafterLastCheck := A_TickCount
-    IniWrite, true, %iniFilePath%, "Macro", "autoCrafterDetection"
-} else {
-    GuiControl,, CrafterStatus, OFF
-    GuiControl, +c0xFF4444, CrafterStatus
-    IniWrite, false, %iniFilePath%, "Macro", "crafterToggle"
-    IniWrite, false, %iniFilePath%, "Macro", "autoCrafterDetection"
-}
+    crafterToggle := !crafterToggle
+    if (crafterToggle) {
+        GuiControl,, CrafterStatus, ON
+        GuiControl, +c0x00DD00, CrafterStatus
+        IniWrite, true, %iniFilePath%, "Macro", "crafterToggle"
+        autoCrafterDetection := true
+        autoCrafterLastCheck := A_TickCount
+        IniWrite, true, %iniFilePath%, "Macro", "autoCrafterDetection"
+    } else {
+        GuiControl,, CrafterStatus, OFF
+        GuiControl, +c0xFF4444, CrafterStatus
+        IniWrite, false, %iniFilePath%, "Macro", "crafterToggle"
+        IniWrite, false, %iniFilePath%, "Macro", "autoCrafterDetection"
+    }
 return
 
 ToggleSnowmanPathing:
-snowmanPathing := !snowmanPathing
-if (snowmanPathing) {
-    GuiControl,, SnowmanPathingStatus, ON
-    GuiControl, +c0x00DD00, SnowmanPathingStatus
-    IniWrite, true, %iniFilePath%, "Macro", "snowmanPathing"
-} else {
-    GuiControl,, SnowmanPathingStatus, OFF
-    GuiControl, +c0xFF4444, SnowmanPathingStatus
-    IniWrite, false, %iniFilePath%, "Macro", "snowmanPathing"
-}
+    snowmanPathing := !snowmanPathing
+    if (snowmanPathing) {
+        GuiControl,, SnowmanPathingStatus, ON
+        GuiControl, +c0x00DD00, SnowmanPathingStatus
+        IniWrite, true, %iniFilePath%, "Macro", "snowmanPathing"
+    } else {
+        GuiControl,, SnowmanPathingStatus, OFF
+        GuiControl, +c0xFF4444, SnowmanPathingStatus
+        IniWrite, false, %iniFilePath%, "Macro", "snowmanPathing"
+    }
 
-if (autoCrafter) {
-    GuiControl,, AutoCrafterStatus, ON
-    GuiControl, +c0x00DD00, AutoCrafterStatus
-    IniWrite, true, %iniFilePath%, "Macro", "autoCrafter"
-} else {
-    GuiControl,, AutoCrafterStatus, OFF
-    GuiControl, +c0xFF4444, AutoCrafterStatus
-    IniWrite, false, %iniFilePath%, "Macro", "autoCrafter"
-}
+    if (autoCrafter) {
+        GuiControl,, AutoCrafterStatus, ON
+        GuiControl, +c0x00DD00, AutoCrafterStatus
+        IniWrite, true, %iniFilePath%, "Macro", "autoCrafter"
+    } else {
+        GuiControl,, AutoCrafterStatus, OFF
+        GuiControl, +c0xFF4444, AutoCrafterStatus
+        IniWrite, false, %iniFilePath%, "Macro", "autoCrafter"
+    }
 
-if (autoCrafterWebhook) {
-    GuiControl,, AutoCrafterWebhookStatus, ON
-    GuiControl, +c0x00DD00, AutoCrafterWebhookStatus
-    IniWrite, true, %iniFilePath%, "Macro", "autoCrafterWebhook"
-} else {
-    GuiControl,, AutoCrafterWebhookStatus, OFF
-    GuiControl, +c0xFF4444, AutoCrafterWebhookStatus
-    IniWrite, false, %iniFilePath%, "Macro", "autoCrafterWebhook"
-}
+    if (autoCrafterWebhook) {
+        GuiControl,, AutoCrafterWebhookStatus, ON
+        GuiControl, +c0x00DD00, AutoCrafterWebhookStatus
+        IniWrite, true, %iniFilePath%, "Macro", "autoCrafterWebhook"
+    } else {
+        GuiControl,, AutoCrafterWebhookStatus, OFF
+        GuiControl, +c0xFF4444, AutoCrafterWebhookStatus
+        IniWrite, false, %iniFilePath%, "Macro", "autoCrafterWebhook"
+    }
 return
 
 ToggleSnowmanPathingWebhook:
-snowmanPathingWebhook := !snowmanPathingWebhook
-if (snowmanPathingWebhook) {
-    GuiControl,, SnowmanPathingWebhookStatus, ON
-    GuiControl, +c0x00DD00, SnowmanPathingWebhookStatus
-    IniWrite, true, %iniFilePath%, "Macro", "snowmanPathingWebhook"
-} else {
-    GuiControl,, SnowmanPathingWebhookStatus, OFF
-    GuiControl, +c0xFF4444, SnowmanPathingWebhookStatus
-    IniWrite, false, %iniFilePath%, "Macro", "snowmanPathingWebhook"
-}
+    snowmanPathingWebhook := !snowmanPathingWebhook
+    if (snowmanPathingWebhook) {
+        GuiControl,, SnowmanPathingWebhookStatus, ON
+        GuiControl, +c0x00DD00, SnowmanPathingWebhookStatus
+        IniWrite, true, %iniFilePath%, "Macro", "snowmanPathingWebhook"
+    } else {
+        GuiControl,, SnowmanPathingWebhookStatus, OFF
+        GuiControl, +c0xFF4444, SnowmanPathingWebhookStatus
+        IniWrite, false, %iniFilePath%, "Macro", "snowmanPathingWebhook"
+    }
 return
 
 ToggleEasterPathing:
-easterPathing := !easterPathing
-if (easterPathing) {
-    GuiControl,, EasterPathingStatus, ON
-    GuiControl, +c0x00DD00, EasterPathingStatus
-    IniWrite, true, %iniFilePath%, "Macro", "easterPathing"
-} else {
-    GuiControl,, EasterPathingStatus, OFF
-    GuiControl, +c0xFF4444, EasterPathingStatus
-    IniWrite, false, %iniFilePath%, "Macro", "easterPathing"
-}
+    easterPathing := !easterPathing
+    if (easterPathing) {
+        GuiControl,, EasterPathingStatus, ON
+        GuiControl, +c0x00DD00, EasterPathingStatus
+        IniWrite, true, %iniFilePath%, "Macro", "easterPathing"
+    } else {
+        GuiControl,, EasterPathingStatus, OFF
+        GuiControl, +c0xFF4444, EasterPathingStatus
+        IniWrite, false, %iniFilePath%, "Macro", "easterPathing"
+    }
 return
 
 ToggleEasterPathingWebhook:
-easterPathingWebhook := !easterPathingWebhook
-if (easterPathingWebhook) {
-    GuiControl,, EasterPathingWebhookStatus, ON
-    GuiControl, +c0x00DD00, EasterPathingWebhookStatus
-    IniWrite, true, %iniFilePath%, "Macro", "easterPathingWebhook"
-} else {
-    GuiControl,, EasterPathingWebhookStatus, OFF
-    GuiControl, +c0xFF4444, EasterPathingWebhookStatus
-    IniWrite, false, %iniFilePath%, "Macro", "easterPathingWebhook"
-}
+    easterPathingWebhook := !easterPathingWebhook
+    if (easterPathingWebhook) {
+        GuiControl,, EasterPathingWebhookStatus, ON
+        GuiControl, +c0x00DD00, EasterPathingWebhookStatus
+        IniWrite, true, %iniFilePath%, "Macro", "easterPathingWebhook"
+    } else {
+        GuiControl,, EasterPathingWebhookStatus, OFF
+        GuiControl, +c0xFF4444, EasterPathingWebhookStatus
+        IniWrite, false, %iniFilePath%, "Macro", "easterPathingWebhook"
+    }
 return
 
 TogglePauseAutoRoll:
-pauseAutoRoll := !pauseAutoRoll
-if (pauseAutoRoll) {
-    GuiControl,, PauseAutoRollStatus, ON
-    GuiControl, +c0x00DD00, PauseAutoRollStatus
-    IniWrite, true, %iniFilePath%, "Macro", "pauseAutoRoll"
-} else {
-    GuiControl,, PauseAutoRollStatus, OFF
-    GuiControl, +c0xFF4444, PauseAutoRollStatus
-    IniWrite, false, %iniFilePath%, "Macro", "pauseAutoRoll"
-}
+    pauseAutoRoll := !pauseAutoRoll
+    if (pauseAutoRoll) {
+        GuiControl,, PauseAutoRollStatus, ON
+        GuiControl, +c0x00DD00, PauseAutoRollStatus
+        IniWrite, true, %iniFilePath%, "Macro", "pauseAutoRoll"
+    } else {
+        GuiControl,, PauseAutoRollStatus, OFF
+        GuiControl, +c0xFF4444, PauseAutoRollStatus
+        IniWrite, false, %iniFilePath%, "Macro", "pauseAutoRoll"
+    }
 return
 
 ToggleLimitedPathing:
-limitedPathing := !limitedPathing
-if (limitedPathing) {
-    GuiControl,, LimitedPathingStatus, ON
-    GuiControl, +c0x00DD00, LimitedPathingStatus
-    IniWrite, true, %iniFilePath%, "Macro", "limitedPathing"
-} else {
-    GuiControl,, LimitedPathingStatus, OFF
-    GuiControl, +c0xFF4444, LimitedPathingStatus
-    IniWrite, false, %iniFilePath%, "Macro", "limitedPathing"
-}
+    limitedPathing := !limitedPathing
+    if (limitedPathing) {
+        GuiControl,, LimitedPathingStatus, ON
+        GuiControl, +c0x00DD00, LimitedPathingStatus
+        IniWrite, true, %iniFilePath%, "Macro", "limitedPathing"
+    } else {
+        GuiControl,, LimitedPathingStatus, OFF
+        GuiControl, +c0xFF4444, LimitedPathingStatus
+        IniWrite, false, %iniFilePath%, "Macro", "limitedPathing"
+    }
 return
 
 UpdateEasterInterval:
-Gui, Submit, NoHide
-easterInterval := EasterIntervalInput
-easterPathingInterval := easterInterval * 60000
-easterPathingTime := easterInterval * 60000
-IniWrite, %easterInterval%, %iniFilePath%, "Macro", "easterInterval"
-GuiControl,, EasterIntervalText, %easterInterval% minutes
+    Gui, Submit, NoHide
+    easterInterval := EasterIntervalInput
+    easterPathingInterval := easterInterval * 60000
+    easterPathingTime := easterInterval * 60000
+    IniWrite, %easterInterval%, %iniFilePath%, "Macro", "easterInterval"
+    GuiControl,, EasterIntervalText, %easterInterval% minutes
 return
 
 ToggleAutoCrafter:
-autoCrafter := !autoCrafter
-if (autoCrafter) {
-    GuiControl,, AutoCrafterStatus, ON
-    GuiControl, +c0x00DD00, AutoCrafterStatus
-    IniWrite, true, %iniFilePath%, "Macro", "autoCrafter"
-} else {
-    GuiControl,, AutoCrafterStatus, OFF
-    GuiControl, +c0xFF4444, AutoCrafterStatus
-    IniWrite, false, %iniFilePath%, "Macro", "autoCrafter"
-}
+    autoCrafter := !autoCrafter
+    if (autoCrafter) {
+        GuiControl,, AutoCrafterStatus, ON
+        GuiControl, +c0x00DD00, AutoCrafterStatus
+        IniWrite, true, %iniFilePath%, "Macro", "autoCrafter"
+    } else {
+        GuiControl,, AutoCrafterStatus, OFF
+        GuiControl, +c0xFF4444, AutoCrafterStatus
+        IniWrite, false, %iniFilePath%, "Macro", "autoCrafter"
+    }
 return
 
 UpdateAutoCrafterInterval:
-Gui, Submit, NoHide
-newInterval := AutoCrafterInterval * 60000
-if (newInterval > 0) {
-    autoCrafterInterval := newInterval
-    IniWrite, %autoCrafterInterval%, %iniFilePath%, "Macro", "autoCrafterInterval"
-}
+    Gui, Submit, NoHide
+    newInterval := AutoCrafterInterval * 60000
+    if (newInterval > 0) {
+        autoCrafterInterval := newInterval
+        IniWrite, %autoCrafterInterval%, %iniFilePath%, "Macro", "autoCrafterInterval"
+    }
 return
 
 ToggleAutoCrafterWebhook:
-autoCrafterWebhook := !autoCrafterWebhook
-if (autoCrafterWebhook) {
-    GuiControl,, AutoCrafterWebhookStatus, ON
-    GuiControl, +c0x00DD00, AutoCrafterWebhookStatus
-    IniWrite, true, %iniFilePath%, "Macro", "autoCrafterWebhook"
-} else {
-    GuiControl,, AutoCrafterWebhookStatus, OFF
-    GuiControl, +c0xFF4444, AutoCrafterWebhookStatus
-    IniWrite, false, %iniFilePath%, "Macro", "autoCrafterWebhook"
-}
+    autoCrafterWebhook := !autoCrafterWebhook
+    if (autoCrafterWebhook) {
+        GuiControl,, AutoCrafterWebhookStatus, ON
+        GuiControl, +c0x00DD00, AutoCrafterWebhookStatus
+        IniWrite, true, %iniFilePath%, "Macro", "autoCrafterWebhook"
+    } else {
+        GuiControl,, AutoCrafterWebhookStatus, OFF
+        GuiControl, +c0xFF4444, AutoCrafterWebhookStatus
+        IniWrite, false, %iniFilePath%, "Macro", "autoCrafterWebhook"
+    }
 return
 
 RunAutoCrafter() {
@@ -1377,14 +1371,14 @@ RunAutoCrafter1080p() {
     Click, Left
     Sleep, 500
     Loop, 80
-        {
+    {
         Click, WheelUp
         sleep 0
     }
     Sleep, 500
     Loop, 35
-        {
-		Click, WheelDown
+    {
+        Click, WheelDown
         sleep 0
     }
     Sleep, 300
@@ -1440,14 +1434,14 @@ RunAutoCrafter1440p() {
     Click, Left
     sleep 300
     Loop, 80
-        {
+    {
         Click, WheelUp
         sleep 0
     }
     sleep 500
     Loop, 90
-        {
-		Click, WheelDown
+    {
+        Click, WheelDown
         sleep 0
     }
     sleep 300
@@ -1513,20 +1507,20 @@ RunAutoCrafter1440p() {
     success := false
     loopCount := 0
     Loop {
-    sleep 100
-    if (loopCount > 40) {
-    break
-    }
-    PixelGetColor, screenColor, 2509, 1389, RGB
-    if (screenColor = 0x000000) {
-    success := true
-    }
-    loopCount++
+        sleep 100
+        if (loopCount > 40) {
+            break
+        }
+        PixelGetColor, screenColor, 2509, 1389, RGB
+        if (screenColor = 0x000000) {
+            success := true
+        }
+        loopCount++
     }
     if (success) {
-    sleep, 500
+        sleep, 500
     } else {
-    reset := true
+        reset := true
     }
 
     ; potion crafting
@@ -1550,7 +1544,7 @@ RunAutoCrafter1440p() {
     MouseMove, 1530, 552, 3
     Sleep, 250
     Loop, 80
-        {
+    {
         Click, WheelUp
         sleep 0
     }
@@ -1613,13 +1607,13 @@ RunAutoCrafter768p() {
     Sleep, 500
 
     Loop, 80
-        {
+    {
         Click, WheelUp
         sleep 0
     }
     Sleep, 500
     Loop, 20
-        {
+    {
         Click, WheelDown
         sleep 0
     }
@@ -1675,13 +1669,13 @@ RunSnowmanPathingVip() {
         Click, Left
         sleep 220
         Loop, 80
-            {
+        {
             Click, WheelUp
             sleep 0
         }
         sleep 500
         Loop, 45
-            {
+        {
             Click, WheelDown
             sleep 0
         }
@@ -1696,18 +1690,18 @@ RunSnowmanPathingVip() {
         sleep 220
         Click, Left
         sleep 220
-		Loop, 80
-            {
+        Loop, 80
+        {
             Click, WheelUp
             sleep 0
         }
-		sleep 500
-		Loop, 35
-            {
+        sleep 500
+        Loop, 35
+        {
             Click, WheelDown
             sleep 0
         }
-		sleep 300
+        sleep 300
     }
     else if (res = "1366x768") {
         MouseMove, 26, 325, 3
@@ -1718,18 +1712,18 @@ RunSnowmanPathingVip() {
         sleep 220
         Click, Left
         sleep 220
-		Loop, 80
-            {
+        Loop, 80
+        {
             Click, WheelUp
             sleep 0
         }
-		sleep 500
-		Loop, 90
-            {
+        sleep 500
+        Loop, 90
+        {
             Click, WheelDown
             sleep 0
         }
-		sleep 300
+        sleep 300
     }
 
     Send, {a Down}
@@ -1793,13 +1787,13 @@ RunSnowmanPathingNonVip() {
         Click, Left
         sleep 220
         Loop, 80
-            {
+        {
             Click, WheelUp
             sleep 0
         }
         sleep 500
         Loop, 45
-            {
+        {
             Click, WheelDown
             sleep 0
         }
@@ -1814,18 +1808,18 @@ RunSnowmanPathingNonVip() {
         sleep 220
         Click, Left
         sleep 220
-		Loop, 80
-            {
+        Loop, 80
+        {
             Click, WheelUp
             sleep 0
         }
-		sleep 500
+        sleep 500
         Loop, 35
-            {
+        {
             Click, WheelDown
             sleep 0
         }
-		sleep 300
+        sleep 300
     }
     else if (res = "1366x768") {
         MouseMove, 26, 325, 3
@@ -1836,18 +1830,18 @@ RunSnowmanPathingNonVip() {
         sleep 220
         Click, Left
         sleep 220
-		Loop, 80
-            {
+        Loop, 80
+        {
             Click, WheelUp
             sleep 0
         }
-		sleep 500
+        sleep 500
         Loop, 90
-            {
+        {
             Click, WheelDown
             sleep 0
         }
-		sleep 300
+        sleep 300
     }
 
     Send, {a Down}
@@ -1911,13 +1905,13 @@ RunSnowmanPathingAbyssal() {
         Click, Left
         sleep 220
         Loop, 80
-            {
+        {
             Click, WheelUp
             sleep 0
         }
         sleep 500
         Loop, 45
-            {
+        {
             Click, WheelDown
             sleep 0
         }
@@ -1941,7 +1935,7 @@ RunSnowmanPathingAbyssal() {
         MouseMove, 819, 434, 3
         sleep 200
         Loop, 100
-            {
+        {
             Click, WheelUp
             sleep 0
         }
@@ -1972,18 +1966,18 @@ RunSnowmanPathingAbyssal() {
         sleep 220
         Click, Left
         sleep 220
-		Loop, 80
-            {
+        Loop, 80
+        {
             Click, WheelUp
             sleep 0
         }
-		sleep 500
-		Loop, 35
-            {
+        sleep 500
+        Loop, 35
+        {
             Click, WheelDown
             sleep 0
         }
-		sleep 300
+        sleep 300
         MouseMove, 40, 541, 3
         sleep 200
         MouseClick, Left
@@ -2003,7 +1997,7 @@ RunSnowmanPathingAbyssal() {
         MouseMove, 1092, 579, 3
         sleep 200
         Loop, 100
-            {
+        {
             Click, WheelUp
             sleep 0
         }
@@ -2034,18 +2028,18 @@ RunSnowmanPathingAbyssal() {
         sleep 220
         Click, Left
         sleep 220
-		Loop, 80
-            {
+        Loop, 80
+        {
             Click, WheelUp
             sleep 0
         }
-		sleep 500
-		Loop, 90
-            {
+        sleep 500
+        Loop, 90
+        {
             Click, WheelDown
             sleep 0
         }
-		sleep 300
+        sleep 300
         MouseMove, 21, 289, 3
         sleep 200
         MouseClick, Left
@@ -2065,7 +2059,7 @@ RunSnowmanPathingAbyssal() {
         MouseMove, 584, 310, 3
         sleep 200
         Loop, 80
-            {
+        {
             Click, WheelUp
             sleep 0
         }
@@ -2176,7 +2170,7 @@ RunSnowmanPathingNow:
     if (savedPathingState) {
         Suspend, On
     }
-    return
+return
 
 RunEasterPathing() {
     if (pathingMode = "Non Vip Pathing") {
@@ -2207,11 +2201,11 @@ RunEasterPathingVip() {
         Send, {i down}
         Sleep 4000
         Send, {i up}
-		sleep 100
-		;switch from mousewheel to keyboard
-		Send, {o down}
-		Sleep 4000
-		Send, {o up}
+        sleep 100
+        ;switch from mousewheel to keyboard
+        Send, {o down}
+        Sleep 4000
+        Send, {o up}
 
     } else if (res = "1440p") {
         sleep 350
@@ -2227,12 +2221,11 @@ RunEasterPathingVip() {
         Send, {i down}
         Sleep 4000
         Send, {i up}
-		sleep 100
-		;switch from mousewheel to keyboard
-		Send, {o down}
-		Sleep 4000
-		Send, {o up}
-
+        sleep 100
+        ;switch from mousewheel to keyboard
+        Send, {o down}
+        Sleep 4000
+        Send, {o up}
 
     } else if (res = "1366x768") {
         sleep 350
@@ -2248,618 +2241,617 @@ RunEasterPathingVip() {
         Send, {i down}
         Sleep 4000
         Send, {i up}
-		sleep 100
-		;switch from mousewheel to keyboard
-		Send, {o down}
-		Sleep 4000
-		Send, {o up}
+        sleep 100
+        ;switch from mousewheel to keyboard
+        Send, {o down}
+        Sleep 4000
+        Send, {o up}
     }
 
-        SetTimer, PressE, 100
-        SetTimer, ClearUI, 15000
+    SetTimer, PressE, 100
+    SetTimer, ClearUI, 15000
 
-        if (res = "1080p") {
+    if (res = "1080p") {
         SetTimer, MerchantClick2, 5000
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, 5000
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, 5000
-        }
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, 5000
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, 5000
+    }
 
-        Send, {w Down}
-        sleep 2000
-        Send, {a Down}
-        sleep 2000
-        Send, {w Up}
-        sleep 2000
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1500
-        Send, {w Up}
-        sleep 100
-        Send, {s Down}
-        sleep 175
-        Send, {s Up}
-        sleep 100
+    Send, {w Down}
+    sleep 2000
+    Send, {a Down}
+    sleep 2000
+    Send, {w Up}
+    sleep 2000
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1500
+    Send, {w Up}
+    sleep 100
+    Send, {s Down}
+    sleep 175
+    Send, {s Up}
+    sleep 100
 
-        SetTimer, PressE, Off
-        SetTimer, ClearUI, Off
+    SetTimer, PressE, Off
+    SetTimer, ClearUI, Off
 
-        if (res = "1080p") {
+    if (res = "1080p") {
         SetTimer, MerchantClick2, Off
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, Off
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, Off
-        }
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, Off
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, Off
+    }
 
-        Send, {space Down}
-        sleep 50
-        Send, {w Down}
-        sleep 50
-        Send, {space Up}
-        sleep 100
-        Send, {space Down}
-        sleep 700
-        Send, {space Up}
-        sleep 400
-        Send, {w Up}
-        sleep 300
-        Send, {a Down}
-        sleep 200
+    Send, {space Down}
+    sleep 50
+    Send, {w Down}
+    sleep 50
+    Send, {space Up}
+    sleep 100
+    Send, {space Down}
+    sleep 700
+    Send, {space Up}
+    sleep 400
+    Send, {w Up}
+    sleep 300
+    Send, {a Down}
+    sleep 200
 
-        SetTimer, PressE, 100
-        SetTimer, ClearUI, 15000
+    SetTimer, PressE, 100
+    SetTimer, ClearUI, 15000
 
-        if (res = "1080p") {
+    if (res = "1080p") {
         SetTimer, MerchantClick2, 5000
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, 5000
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, 5000
-        }
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, 5000
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, 5000
+    }
 
-        sleep 800
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1600
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 2600
-        Send, {s Down}
-        sleep 750
-        Send, {a Up}
-        sleep 2600
-        Send, {s Up}
-        sleep 100
-        Send, {a Down}
-        sleep 1500
-        Send, {a Up}
-        sleep 100
-        Send, {s Down}
-        sleep 200
-        Send, {space Down}
-        sleep 100
-        Send, {space Up}
-        sleep 5000
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 700
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 2700
-        Send, {d Down}
-        sleep 800
-        Send, {d Up}
-        sleep 1000
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 400
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 1000
-        Send, {d Down}
-        sleep 900
-        Send, {d Up}
-        Send, {a Down}
-        sleep 1400
-        Send, {a Up}
-        sleep 1500
-        Send, {a Down}
-        sleep 600
-        Send, {a Up}
-        sleep 3800
-        Send, {s Up}
-        sleep 100
-        Send, {a Down}
-        sleep 500
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1000
-        Send, {a Down}
-        sleep 400
-        Send, {a Up}
-        sleep 1700
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 1200
-        Send, {a Up}
-        sleep 100
-        Send, {s Down}
-        sleep 3300
-        Send, {s Up}
+    sleep 800
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1600
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 2600
+    Send, {s Down}
+    sleep 750
+    Send, {a Up}
+    sleep 2600
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 1500
+    Send, {a Up}
+    sleep 100
+    Send, {s Down}
+    sleep 200
+    Send, {space Down}
+    sleep 100
+    Send, {space Up}
+    sleep 5000
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 700
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 2700
+    Send, {d Down}
+    sleep 800
+    Send, {d Up}
+    sleep 1000
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 400
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 1000
+    Send, {d Down}
+    sleep 900
+    Send, {d Up}
+    Send, {a Down}
+    sleep 1400
+    Send, {a Up}
+    sleep 1500
+    Send, {a Down}
+    sleep 600
+    Send, {a Up}
+    sleep 3800
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 500
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1000
+    Send, {a Down}
+    sleep 400
+    Send, {a Up}
+    sleep 1700
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 1200
+    Send, {a Up}
+    sleep 100
+    Send, {s Down}
+    sleep 3300
+    Send, {s Up}
 
-        SetTimer, PressE, Off
-        SetTimer, ClearUI, Off
+    SetTimer, PressE, Off
+    SetTimer, ClearUI, Off
 
-        if (res = "1080p") {
+    if (res = "1080p") {
         SetTimer, MerchantClick2, Off
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, Off
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, Off
-        }
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, Off
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, Off
+    }
 
-        Send, {esc}
-        sleep 650
-        Send, {r}
-        sleep 650
-        Send, {enter}
-        sleep 2600
+    Send, {esc}
+    sleep 650
+    Send, {r}
+    sleep 650
+    Send, {enter}
+    sleep 2600
 
-        SetTimer, PressE, 100
-        SetTimer, ClearUI, 15000
+    SetTimer, PressE, 100
+    SetTimer, ClearUI, 15000
 
-        if (res = "1080p") {
+    if (res = "1080p") {
         SetTimer, MerchantClick2, 5000
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, 5000
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, 5000
-        }
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, 5000
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, 5000
+    }
 
-        Send, {w Down}
-        sleep 2000
-        Send, {a Down}
-        sleep 2000
-        Send, {w Up}
-        sleep 2000
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1500
-        Send, {w Up}
-        sleep 100
-        Send, {s Down}
-        Send, {d Down}
-        sleep 300
-        Send, {s Up}
-        Send, {d Up}
-        sleep 100
-        Send, {d Down}
-        sleep 800
-        Send, {w Down}
-        sleep 800
-        Send, {w Up}
-        sleep 1300
+    Send, {w Down}
+    sleep 2000
+    Send, {a Down}
+    sleep 2000
+    Send, {w Up}
+    sleep 2000
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1500
+    Send, {w Up}
+    sleep 100
+    Send, {s Down}
+    Send, {d Down}
+    sleep 300
+    Send, {s Up}
+    Send, {d Up}
+    sleep 100
+    Send, {d Down}
+    sleep 800
+    Send, {w Down}
+    sleep 800
+    Send, {w Up}
+    sleep 1300
 
-        SetTimer, PressE, Off
-        SetTimer, ClearUI, Off
+    SetTimer, PressE, Off
+    SetTimer, ClearUI, Off
 
-        Send, {s Down}
-        sleep 1200
-        Send, {s Up}
-        sleep 1000
+    Send, {s Down}
+    sleep 1200
+    Send, {s Up}
+    sleep 1000
 
-        SetTimer, PressE, 100
-        SetTimer, ClearUI, 15000
+    SetTimer, PressE, 100
+    SetTimer, ClearUI, 15000
 
-        sleep 2500
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 2000
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 2200
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 700
-        Send, {s Up}
-        sleep 100
-        Send, {a Down}
-        sleep 8000
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 500
-        Send, {w Up}
-        sleep 200
+    sleep 2500
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 2000
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 2200
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 700
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 8000
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 500
+    Send, {w Up}
+    sleep 200
 
-        SetTimer, PressE, Off
-        SetTimer, ClearUI, Off
+    SetTimer, PressE, Off
+    SetTimer, ClearUI, Off
 
-        if (res = "1080p") {
+    if (res = "1080p") {
         SetTimer, MerchantClick2, Off
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, Off
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, Off
-        }
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, Off
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, Off
+    }
 
-        if (limitedPathing) {
-            MouseMove, %originalX%, %originalY%, 0
-            return
-        }
-
-        Send, {esc}
-        sleep 650
-        Send, {r}
-        sleep 650
-        Send, {enter}
-
-        SetTimer, PressE, 100
-        SetTimer, ClearUI, 15000
-
-        if (res = "1080p") {
-        SetTimer, MerchantClick2, 5000
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, 5000
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, 5000
-        }
-
-        sleep 2600
-        Send, {w Down}
-        sleep 650
-        Send, {w Up}
-        sleep 100
-        Send, {s Down}
-        sleep 650
-        Send, {s Up}
-        sleep 100
-        Send, {a Down}
-        sleep 650
-        Send, {a Up}
-        sleep 100
-        Send, {d Down}
-        sleep 650
-        Send, {d Up}
-        sleep 100
-        Send, {d Down}
-        sleep 650
-        Send, {d Up}
-        sleep 100
-        Send, {a Down}
-        sleep 650
-        Send, {a Up}
-        sleep 100
-        Send, {a Down}
-        Send, {s Down}
-        sleep 2700
-        Send, {a Up}
-        sleep 3000
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 1000
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        Send, {a Down}
-        sleep 150
-        Send, {w Up}
-        Send, {a Up}
-        sleep 100
-        Send, {space Down}
-        sleep 50
-        Send, {d Down}
-        sleep 50
-        Send, {space Up}
-        sleep 250
-        Send, {d Up}
-        sleep 100
-        Send, {a Down}
-        sleep 300
-        Send, {w Down}
-        sleep 1000
-        Send, {w Up}
-        Send, {a Up}
-        sleep 100
-        Send, {a Down}
-        sleep 1000
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1000
-        Send, {a Down}
-        sleep 1300
-        Send, {a Up}
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 8500
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 800
-        Send, {s Up}
-        sleep 100
-        Send, {a Down}
-        sleep 7500
-        Send, {a Up}
-        sleep 100
-        Send, {s Down}
-        sleep 750
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 800
-        Send, {s Down}
-        sleep 1000
-        Send, {s Up}
-        sleep 100
-        Send, {space Down}
-        sleep 100
-        Send, {space Up}
-        sleep 100
-        Send, {s Down}
-        sleep 400
-        Send, {s Up}
-        sleep 3400
-        Send, {s Down}
-        sleep 1700
-        Send, {s Up}
-        Send, {d Up}
-        Send, {w Down}
-        Send, {a Down}
-        sleep 175
-        Send, {w Up}
-        Send, {a Up}
-        sleep 100
-        Send, {space Down}
-        sleep 50
-        Send, {d Down}
-        sleep 50
-        Send, {space Up}
-        sleep 300
-        Send, {d Up}
-        sleep 100
-        Send, {space Down}
-        sleep 50
-        Send, {s Down}
-        sleep 50
-        Send, {space Up}
-        sleep 600
-        Send, {a Down}
-        sleep 1900
-        Send, {a Up}
-        sleep 1800
-        Send, {d Down}
-        sleep 1400
-        Send, {d Up}
-        sleep 1500
-        Send, {s Up}
-        sleep 100
-        Send, {w Down}
-        sleep 100
-        Send, {w Up}
-        sleep 100
-        Send, {space Down}
-        sleep 100
-        Send, {space Up}
-        Send, {s Down}
-        sleep 175
-        Send, {s Up}
-        sleep 100
-        Send, {space Down}
-        sleep 50
-        Send, {s Down}
-        sleep 50
-        Send, {space Up}
-        sleep 50
-        Send, {a Down}
-        sleep 500
-        Send, {a Up}
-        sleep 500
-        Send, {space Down}
-        sleep 100
-        Send, {space Up}
-        sleep 5500
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 900
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1000
-        Send, {d Down}
-        sleep 400
-        Send, {d Up}
-        sleep 2900
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 750
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 2800
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 750
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1500
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 800
-        Send, {space Down}
-        sleep 100
-        Send, {space Up}
-        sleep 800
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 4200
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 750
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 3200
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 750
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1800
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 750
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 2500
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 750
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 2900
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 2000
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 750
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 2000
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 750
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 1300
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1400
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 4600
-        Send, {a Up}
-        sleep 100
-        Send, {s Down}
-        sleep 1400
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 750
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        Send, {a Down}
-        sleep 175
-        Send, {w Up}
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1000
-        Send, {d Down}
-        sleep 800
-        Send, {d Up}
-        sleep 2100
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 1700
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 750
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 2400
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 750
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 2800
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1500
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 2800
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 750
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 2800
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 500
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 2800
-        Send, {d Up}
-
-        SetTimer, PressE, Off
-        SetTimer, ClearUI, Off
-
-        if (res = "1080p") {
-        SetTimer, MerchantClick2, Off
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, Off
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, Off
-        }
-
+    if (limitedPathing) {
         MouseMove, %originalX%, %originalY%, 0
-
+        return
     }
 
+    Send, {esc}
+    sleep 650
+    Send, {r}
+    sleep 650
+    Send, {enter}
+
+    SetTimer, PressE, 100
+    SetTimer, ClearUI, 15000
+
+    if (res = "1080p") {
+        SetTimer, MerchantClick2, 5000
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, 5000
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, 5000
+    }
+
+    sleep 2600
+    Send, {w Down}
+    sleep 650
+    Send, {w Up}
+    sleep 100
+    Send, {s Down}
+    sleep 650
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 650
+    Send, {a Up}
+    sleep 100
+    Send, {d Down}
+    sleep 650
+    Send, {d Up}
+    sleep 100
+    Send, {d Down}
+    sleep 650
+    Send, {d Up}
+    sleep 100
+    Send, {a Down}
+    sleep 650
+    Send, {a Up}
+    sleep 100
+    Send, {a Down}
+    Send, {s Down}
+    sleep 2700
+    Send, {a Up}
+    sleep 3000
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 1000
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    Send, {a Down}
+    sleep 150
+    Send, {w Up}
+    Send, {a Up}
+    sleep 100
+    Send, {space Down}
+    sleep 50
+    Send, {d Down}
+    sleep 50
+    Send, {space Up}
+    sleep 250
+    Send, {d Up}
+    sleep 100
+    Send, {a Down}
+    sleep 300
+    Send, {w Down}
+    sleep 1000
+    Send, {w Up}
+    Send, {a Up}
+    sleep 100
+    Send, {a Down}
+    sleep 1000
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1000
+    Send, {a Down}
+    sleep 1300
+    Send, {a Up}
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 8500
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 800
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 7500
+    Send, {a Up}
+    sleep 100
+    Send, {s Down}
+    sleep 750
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 800
+    Send, {s Down}
+    sleep 1000
+    Send, {s Up}
+    sleep 100
+    Send, {space Down}
+    sleep 100
+    Send, {space Up}
+    sleep 100
+    Send, {s Down}
+    sleep 400
+    Send, {s Up}
+    sleep 3400
+    Send, {s Down}
+    sleep 1700
+    Send, {s Up}
+    Send, {d Up}
+    Send, {w Down}
+    Send, {a Down}
+    sleep 175
+    Send, {w Up}
+    Send, {a Up}
+    sleep 100
+    Send, {space Down}
+    sleep 50
+    Send, {d Down}
+    sleep 50
+    Send, {space Up}
+    sleep 300
+    Send, {d Up}
+    sleep 100
+    Send, {space Down}
+    sleep 50
+    Send, {s Down}
+    sleep 50
+    Send, {space Up}
+    sleep 600
+    Send, {a Down}
+    sleep 1900
+    Send, {a Up}
+    sleep 1800
+    Send, {d Down}
+    sleep 1400
+    Send, {d Up}
+    sleep 1500
+    Send, {s Up}
+    sleep 100
+    Send, {w Down}
+    sleep 100
+    Send, {w Up}
+    sleep 100
+    Send, {space Down}
+    sleep 100
+    Send, {space Up}
+    Send, {s Down}
+    sleep 175
+    Send, {s Up}
+    sleep 100
+    Send, {space Down}
+    sleep 50
+    Send, {s Down}
+    sleep 50
+    Send, {space Up}
+    sleep 50
+    Send, {a Down}
+    sleep 500
+    Send, {a Up}
+    sleep 500
+    Send, {space Down}
+    sleep 100
+    Send, {space Up}
+    sleep 5500
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 900
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1000
+    Send, {d Down}
+    sleep 400
+    Send, {d Up}
+    sleep 2900
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 750
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 2800
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 750
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1500
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 800
+    Send, {space Down}
+    sleep 100
+    Send, {space Up}
+    sleep 800
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 4200
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 750
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 3200
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 750
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1800
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 750
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 2500
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 750
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 2900
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 2000
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 750
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 2000
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 750
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 1300
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1400
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 4600
+    Send, {a Up}
+    sleep 100
+    Send, {s Down}
+    sleep 1400
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 750
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    Send, {a Down}
+    sleep 175
+    Send, {w Up}
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1000
+    Send, {d Down}
+    sleep 800
+    Send, {d Up}
+    sleep 2100
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 1700
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 750
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 2400
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 750
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 2800
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1500
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 2800
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 750
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 2800
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 500
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 2800
+    Send, {d Up}
+
+    SetTimer, PressE, Off
+    SetTimer, ClearUI, Off
+
+    if (res = "1080p") {
+        SetTimer, MerchantClick2, Off
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, Off
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, Off
+    }
+
+    MouseMove, %originalX%, %originalY%, 0
+
+}
 
 ; Non-VIP Easter Pathing
 RunEasterPathingNonVip() {
@@ -2880,11 +2872,11 @@ RunEasterPathingNonVip() {
         Send, {i down}
         Sleep 4000
         Send, {i up}
-		sleep 100
-		;switch from mousewheel to keyboard
-		Send, {o down}
-		Sleep 4000
-		Send, {o up}
+        sleep 100
+        ;switch from mousewheel to keyboard
+        Send, {o down}
+        Sleep 4000
+        Send, {o up}
 
     } else if (res = "1440p") {
         sleep 350
@@ -2900,12 +2892,11 @@ RunEasterPathingNonVip() {
         Send, {i down}
         Sleep 4000
         Send, {i up}
-		sleep 100
-		;switch from mousewheel to keyboard
-		Send, {o down}
-		Sleep 4000
-		Send, {o up}
-
+        sleep 100
+        ;switch from mousewheel to keyboard
+        Send, {o down}
+        Sleep 4000
+        Send, {o up}
 
     } else if (res = "1366x768") {
         sleep 350
@@ -2921,609 +2912,624 @@ RunEasterPathingNonVip() {
         Send, {i down}
         Sleep 4000
         Send, {i up}
-		sleep 100
-		;switch from mousewheel to keyboard
-		Send, {o down}
-		Sleep 4000
-		Send, {o up}
+        sleep 100
+        ;switch from mousewheel to keyboard
+        Send, {o down}
+        Sleep 4000
+        Send, {o up}
     }
 
     SetTimer, PressE, 100
     SetTimer, ClearUI, 15000
 
-        if (res = "1080p") {
+    if (res = "1080p") {
         SetTimer, MerchantClick2, 5000
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, 5000
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, 5000
-        }
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, 5000
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, 5000
+    }
 
-        Send, {w Down}
-        sleep 2400
-        Send, {a Down}
-        sleep 2400
-        Send, {w Up}
-        sleep 2400
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1800
-        Send, {w Up}
-        sleep 100
-        Send, {s Down}
-        sleep 300
-        Send, {s Up}
-        sleep 300
-        SetTimer, PressE, Off
-        SetTimer, ClearUI, Off
+    Send, {w Down}
+    sleep 2400
+    Send, {a Down}
+    sleep 2400
+    Send, {w Up}
+    sleep 2400
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1800
+    Send, {w Up}
+    sleep 100
+    Send, {s Down}
+    sleep 300
+    Send, {s Up}
+    sleep 300
+    SetTimer, PressE, Off
+    SetTimer, ClearUI, Off
 
-        if (res = "1080p") {
+    if (res = "1080p") {
         SetTimer, MerchantClick2, Off
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, Off
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, Off
-        }
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, Off
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, Off
+    }
 
-        Send {Space Down}
-        sleep 25
-        Send {w Down}
-        sleep 800
-        Send {Space Up}
-        sleep 200
-        Send, {space Down}
-        sleep 100
-        Send, {space Up}
-        sleep 420
-        Send {w Up}
-        sleep 100
-        Send, {a Down}
+    Send {Space Down}
+    sleep 25
+    Send {w Down}
+    sleep 800
+    Send {Space Up}
+    sleep 200
+    Send, {space Down}
+    sleep 100
+    Send, {space Up}
+    sleep 420
+    Send {w Up}
+    sleep 100
+    Send, {a Down}
 
-        SetTimer, PressE, 100
-        SetTimer, ClearUI, 15000
+    SetTimer, PressE, 100
+    SetTimer, ClearUI, 15000
 
-        if (res = "1080p") {
+    if (res = "1080p") {
         SetTimer, MerchantClick2, 5000
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, 5000
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, 5000
-        }
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, 5000
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, 5000
+    }
 
-        sleep 1400
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 2000
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 3500
-        Send, {a Up}
-        sleep 100
-        Send, {s Down}
-        sleep 600
-        Send, {a Down}
-        sleep 1000
-        Send, {a Up}
-        sleep 2400
-        Send, {s Up}
-        sleep 100
-        Send, {a Down}
-        sleep 1800
-        Send, {a Up}
-        sleep 100
-        Send, {s Down}
-        sleep 300
-        Send, {space Down}
-        sleep 100
-        Send, {space Up}
-        sleep 5300
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 900
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 2000
-        Send, {d Down}
-        sleep 700
-        Send, {d Up}
-        sleep 1500
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 900
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 1200
-        Send, {d Down}
-        sleep 1000
-        Send, {d Up}
-        Send, {a Down}
-        sleep 2200
-        Send, {a Up}
-        sleep 7000
-        Send, {s Up}
-        sleep 100
-        Send, {a Down}
-        sleep 900
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 3400
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 1700
-        Send, {a Up}
-        sleep 100
-        Send, {s Down}
-        sleep 4300
-        Send, {s Up}
+    sleep 1400
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 2000
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 3500
+    Send, {a Up}
+    sleep 100
+    Send, {s Down}
+    sleep 600
+    Send, {a Down}
+    sleep 1000
+    Send, {a Up}
+    sleep 2400
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 1800
+    Send, {a Up}
+    sleep 100
+    Send, {s Down}
+    sleep 300
+    Send, {space Down}
+    sleep 100
+    Send, {space Up}
+    sleep 5300
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 900
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 2000
+    Send, {d Down}
+    sleep 700
+    Send, {d Up}
+    sleep 1500
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 900
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 1200
+    Send, {d Down}
+    sleep 1000
+    Send, {d Up}
+    Send, {a Down}
+    sleep 2200
+    Send, {a Up}
+    sleep 7000
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 900
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 3400
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 1700
+    Send, {a Up}
+    sleep 100
+    Send, {s Down}
+    sleep 4300
+    Send, {s Up}
 
-        SetTimer, PressE, Off
-        SetTimer, ClearUI, Off
+    SetTimer, PressE, Off
+    SetTimer, ClearUI, Off
 
-        if (res = "1080p") {
+    if (res = "1080p") {
         SetTimer, MerchantClick2, Off
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, Off
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, Off
-        }
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, Off
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, Off
+    }
 
-        Send, {esc}
-        sleep 780
-        Send, {r}
-        sleep 780
-        Send, {enter}
-        sleep 3120
+    Send, {esc}
+    sleep 780
+    Send, {r}
+    sleep 780
+    Send, {enter}
+    sleep 3120
 
-        SetTimer, PressE, 100
-        SetTimer, ClearUI, 15000
+    SetTimer, PressE, 100
+    SetTimer, ClearUI, 15000
 
-        if (res = "1080p") {
+    if (res = "1080p") {
         SetTimer, MerchantClick2, 5000
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, 5000
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, 5000
-        }
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, 5000
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, 5000
+    }
 
-        Send, {w Down}
-        sleep 2400
-        Send, {a Down}
-        sleep 2400
-        Send, {w Up}
-        sleep 2400
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1800
-        Send, {w Up}
-        sleep 100
-        Send, {s Down}
-		Send, {d Down}
-        sleep 300
-        Send, {s Up}
-		Send, {d Up}
-        sleep 100
-        Send, {d Down}
-        sleep 960
-        Send, {w Down}
-        sleep 800
-        Send, {w Up}
-        sleep 1560
+    Send, {w Down}
+    sleep 2400
+    Send, {a Down}
+    sleep 2400
+    Send, {w Up}
+    sleep 2400
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1800
+    Send, {w Up}
+    sleep 100
+    Send, {s Down}
+    Send, {d Down}
+    sleep 300
+    Send, {s Up}
+    Send, {d Up}
+    sleep 100
+    Send, {d Down}
+    sleep 960
+    Send, {w Down}
+    sleep 800
+    Send, {w Up}
+    sleep 1560
 
-        SetTimer, PressE, Off
-        SetTimer, ClearUI, Off
+    SetTimer, PressE, Off
+    SetTimer, ClearUI, Off
 
-        Send, {s Down}
-        sleep 1440
-        Send, {s Up}
-        sleep 1200
+    Send, {s Down}
+    sleep 1440
+    Send, {s Up}
+    sleep 1200
 
-        SetTimer, PressE, 100
-        SetTimer, ClearUI, 15000
+    SetTimer, PressE, 100
+    SetTimer, ClearUI, 15000
 
-		sleep 3500
-		Send, {d Up}
-		sleep 100
-		Send, {s Down}
-		sleep 2500
-		Send, {s Up}
-		sleep 100
-		Send, {d Down}
-		sleep 3000
-		Send, {d Up}
-		sleep 100
-		Send, {s Down}
-		sleep 1500
-		Send, {s Up}
-		sleep 100
-		Send, {a Down}
-		sleep 10500
-		Send, {a Up}
-		sleep 100
-		Send, {w Down}
-		sleep 1500
-		Send, {w Up}
+    sleep 3500
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 2500
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 3000
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 1500
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 10500
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1500
+    Send, {w Up}
 
-        SetTimer, PressE, Off
-        SetTimer, ClearUI, Off
+    SetTimer, PressE, Off
+    SetTimer, ClearUI, Off
 
-        if (res = "1080p") {
+    if (res = "1080p") {
         SetTimer, MerchantClick2, Off
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, Off
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, Off
-        }
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, Off
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, Off
+    }
 
-        if (limitedPathing) {
-            MouseMove, %originalX%, %originalY%, 0
-            return
-        }
+    if (limitedPathing) {
+        MouseMove, %originalX%, %originalY%, 0
+        return
+    }
 
-        Send, {esc}
-        sleep 650
-        Send, {r}
-        sleep 650
-        Send, {enter}
-        sleep 2600
+    Send, {esc}
+    sleep 650
+    Send, {r}
+    sleep 650
+    Send, {enter}
+    sleep 2600
 
-        SetTimer, PressE, 100
-        SetTimer, ClearUI, 15000
+    SetTimer, PressE, 100
+    SetTimer, ClearUI, 15000
 
-        if (res = "1080p") {
+    if (res = "1080p") {
         SetTimer, MerchantClick2, 5000
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, 5000
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, 5000
-        }
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, 5000
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, 5000
+    }
 
-        Send, {w Down}
-        sleep 780
-        Send, {w Up}
-        sleep 100
-        Send, {s Down}
-        sleep 780
-        Send, {s Up}
-        sleep 100
-        Send, {a Down}
-        sleep 780
-        Send, {a Up}
-        sleep 100
-        Send, {d Down}
-        sleep 780
-        Send, {d Up}
-        sleep 100
-        Send, {d Down}
-        sleep 780
-        Send, {d Up}
-        sleep 100
-        Send, {a Down}
-        sleep 780
-        Send, {a Up}
-        sleep 100
-        Send, {a Down}
-        Send, {s Down}
-        sleep 3240
+    Send, {w Down}
+    sleep 780
+    Send, {w Up}
+    sleep 100
+    Send, {s Down}
+    sleep 780
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 780
+    Send, {a Up}
+    sleep 100
+    Send, {d Down}
+    sleep 780
+    Send, {d Up}
+    sleep 100
+    Send, {d Down}
+    sleep 780
+    Send, {d Up}
+    sleep 100
+    Send, {a Down}
+    sleep 780
+    Send, {a Up}
+    sleep 100
+    Send, {a Down}
+    Send, {s Down}
+    sleep 3240
 
-        Send, {a Up}
-        sleep 3900
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 1200
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        Send, {a Down}
-        sleep 100
-        Send, {w Up}
-        Send, {a Up}
-        sleep 100
-        Send, {space Down}
-        sleep 60
-        Send, {d Down}
-        sleep 60
-        Send, {space Up}
-        sleep 700
-        Send, {d Up}
-        sleep 100
-        Send, {a Down}
-        sleep 760
-        Send, {w Down}
-        sleep 1200
-        Send, {w Up}
-        Send, {a Up}
-        sleep 100
-        Send, {a Down}
-        sleep 1200
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1200
-        Send, {a Down}
-        sleep 1560
-        Send, {a Up}
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 10200
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 960
-        Send, {s Up}
-        sleep 100
-        Send, {a Down}
-        sleep 9000
-        Send, {a Up}
-        sleep 100
-        Send, {s Down}
-        sleep 900
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 960
-        Send, {s Down}
-        sleep 1200
-        Send, {s Up}
-        sleep 100
-        Send, {space Down}
-        sleep 120
-        Send, {space Up}
-        sleep 100
-        Send, {s Down}
-        sleep 480
-        Send, {s Up}
-        sleep 4250
-        Send, {s Down}
-        sleep 3000
-        Send, {s Up}
-        Send, {d Up}
-        Send, {w Down}
-        Send, {a Down}
-        sleep 150
-        Send, {w Up}
-        Send, {a Up}
-        sleep 100
-        Send, {space Down}
-        sleep 60
-        Send, {d Down}
-        sleep 60
-        Send, {space Up}
-        sleep 360
-        Send, {d Up}
-        sleep 100
-        Send, {space Down}
-        sleep 60
-        Send, {s Down}
-        sleep 60
-        Send, {space Up}
-        sleep 1300
-        Send, {a Down}
-        sleep 2600
-        Send, {a Up}
-        sleep 2160
-        Send, {d Down}
-        sleep 1680
-        Send, {d Up}
-        sleep 1800
-        Send, {s Up}
-        sleep 100
-        Send, {w Down}
-        sleep 120
-        Send, {w Up}
-        sleep 100
-        Send, {space Down}
-        sleep 120
-        Send, {space Up}
-        Send, {s Down}
-        sleep 250
-        Send, {s Up}
-        sleep 100
-        Send, {space Down}
-        sleep 60
-        Send, {s Down}
-        sleep 60
-        Send, {space Up}
-        sleep 60
-        Send, {a Down}
-        sleep 350
-        Send, {a Up}
-        sleep 500
-        Send, {space Down}
-        sleep 120
-        Send, {space Up}
-        sleep 6600
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 1080
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1200
-        Send, {d Down}
-        sleep 480
-        Send, {d Up}
-        sleep 3480
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 900
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 3360
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 1100
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1800
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 1150
-        Send, {space Down}
-        sleep 120
-        Send, {space Up}
-        sleep 960
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 5040
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 900
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 3840
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 900
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 2160
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 900
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 3000
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 900
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 3480
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 2400
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 900
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 2400
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 900
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 2000
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 2600
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 5650
-        Send, {a Up}
-        sleep 100
-        Send, {s Down}
-        sleep 1680
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 900
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        Send, {a Down}
-        sleep 210
-        Send, {w Up}
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1200
-        Send, {d Down}
-        sleep 960
-        Send, {d Up}
-        sleep 2520
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 2040
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 900
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 2880
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 900
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 3360
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 2700
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 3360
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 900
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 3360
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 600
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 3360
-        Send, {d Up}
+    Send, {a Up}
+    sleep 3900
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 1200
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    Send, {a Down}
+    sleep 100
+    Send, {w Up}
+    Send, {a Up}
+    sleep 100
+    Send, {space Down}
+    sleep 60
+    Send, {d Down}
+    sleep 60
+    Send, {space Up}
+    sleep 700
+    Send, {d Up}
+    sleep 100
+    Send, {a Down}
+    sleep 760
+    Send, {w Down}
+    sleep 1200
+    Send, {w Up}
+    Send, {a Up}
+    sleep 100
+    Send, {a Down}
+    sleep 1200
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1200
+    Send, {a Down}
+    sleep 1560
+    Send, {a Up}
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 10200
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 960
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 9000
+    Send, {a Up}
+    sleep 100
+    Send, {s Down}
+    sleep 900
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 960
+    Send, {s Down}
+    sleep 1200
+    Send, {s Up}
+    sleep 100
+    Send, {space Down}
+    sleep 120
+    Send, {space Up}
+    sleep 100
+    Send, {s Down}
+    sleep 480
+    Send, {s Up}
+    sleep 4250
+    Send, {s Down}
+    sleep 3000
+    Send, {s Up}
+    Send, {d Up}
+    Send, {w Down}
+    Send, {a Down}
+    sleep 150
+    Send, {w Up}
+    Send, {a Up}
+    sleep 100
+    Send, {space Down}
+    sleep 60
+    Send, {d Down}
+    sleep 60
+    Send, {space Up}
+    sleep 360
+    Send, {d Up}
+    sleep 100
+    Send, {space Down}
+    sleep 60
+    Send, {s Down}
+    sleep 60
+    Send, {space Up}
+    sleep 1300
+    Send, {a Down}
+    sleep 2600
+    Send, {a Up}
+    sleep 2160
+    Send, {d Down}
+    sleep 1680
+    Send, {d Up}
+    sleep 1800
+    Send, {s Up}
+    sleep 100
+    Send, {w Down}
+    sleep 120
+    Send, {w Up}
+    sleep 100
+    Send, {space Down}
+    sleep 120
+    Send, {space Up}
+    Send, {s Down}
+    sleep 250
+    Send, {s Up}
+    sleep 100
+    Send, {space Down}
+    sleep 60
+    Send, {s Down}
+    sleep 60
+    Send, {space Up}
+    sleep 60
+    Send, {a Down}
+    sleep 350
+    Send, {a Up}
+    sleep 500
+    Send, {space Down}
+    sleep 120
+    Send, {space Up}
+    sleep 6600
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 1080
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1200
+    Send, {d Down}
+    sleep 480
+    Send, {d Up}
+    sleep 3480
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 900
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 3360
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 1100
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1800
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 1150
+    Send, {space Down}
+    sleep 120
+    Send, {space Up}
+    sleep 960
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 5040
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 900
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 3840
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 900
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 2160
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 900
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 3000
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 900
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 3480
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 2400
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 900
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 2400
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 900
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 2000
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 2600
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 5650
+    Send, {a Up}
+    sleep 100
+    Send, {s Down}
+    sleep 1680
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 900
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    Send, {a Down}
+    sleep 210
+    Send, {w Up}
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1200
+    Send, {d Down}
+    sleep 960
+    Send, {d Up}
+    sleep 2520
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 2040
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 900
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 2880
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 900
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 3360
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 2700
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 3360
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 900
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 3360
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 600
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 3360
+    Send, {d Up}
 
-        SetTimer, PressE, Off
-        SetTimer, ClearUI, Off
+    SetTimer, PressE, Off
+    SetTimer, ClearUI, Off
 
-        if (res = "1080p") {
+    if (res = "1080p") {
         SetTimer, MerchantClick2, Off
-        } else if (res = "1440p") {
-            SetTimer, MerchantClick1, Off
-        } else if (res = "1366x768") {
-            SetTimer, MerchantClick3, Off
-        }
+    } else if (res = "1440p") {
+        SetTimer, MerchantClick1, Off
+    } else if (res = "1366x768") {
+        SetTimer, MerchantClick3, Off
+    }
 
     MouseMove, %originalX%, %originalY%, 0
+}
+
+; Clicks the Auto Roll button (used to pause and resume Auto Roll during Abyssal Easter pathing)
+ClickAutoRollButton() {
+    global res
+
+    if (res = "1080p") {
+        MouseMove, 752, 987, 3
+    } else if (res = "1440p") {
+        MouseMove, 1037, 1329, 3
+    } else if (res = "1366x768") {
+        MouseMove, 505, 690, 3
+    }
+    sleep 200
+    MouseClick, Left
 }
 
 ; Abyssal Easter Pathing
@@ -3532,19 +3538,7 @@ RunEasterPathingAbyssal() {
     global res, pauseAutoRoll, limitedPathing
 
     if (pauseAutoRoll) {
-        if (res = "1080p") {
-            MouseMove, 756, 1017, 3
-            sleep 200
-            MouseClick, Left
-        } else if (res = "1440p") {
-            MouseMove, 1043, 1362, 3
-            sleep 200
-            MouseClick, Left
-        } else if (res = "1366x768") {
-            MouseMove, 511, 717, 3
-            sleep 200
-            MouseClick, Left
-        }
+        ClickAutoRollButton()
     }
 
     if (res = "1080p") {
@@ -3568,7 +3562,7 @@ RunEasterPathingAbyssal() {
         MouseMove, 819, 434, 3
         sleep 200
         Loop, 100
-            {
+        {
             Click, WheelUp
             sleep 0
         }
@@ -3601,11 +3595,11 @@ RunEasterPathingAbyssal() {
         Send, {i down}
         Sleep 4000
         Send, {i up}
-		sleep 100
-		;switch from mousewheel to keyboard
-		Send, {o down}
-		Sleep 4000
-		Send, {o up}
+        sleep 100
+        ;switch from mousewheel to keyboard
+        Send, {o down}
+        Sleep 4000
+        Send, {o up}
 
     } else if (res = "1440p") {
         sleep 350
@@ -3628,7 +3622,7 @@ RunEasterPathingAbyssal() {
         MouseMove, 1092, 579, 3
         sleep 200
         Loop, 100
-            {
+        {
             Click, WheelUp
             sleep 0
         }
@@ -3661,12 +3655,11 @@ RunEasterPathingAbyssal() {
         Send, {i down}
         Sleep 4000
         Send, {i up}
-		sleep 100
-		;switch from mousewheel to keyboard
-		Send, {o down}
-		Sleep 4000
-		Send, {o up}
-
+        sleep 100
+        ;switch from mousewheel to keyboard
+        Send, {o down}
+        Sleep 4000
+        Send, {o up}
 
     } else if (res = "1366x768") {
         sleep 350
@@ -3725,555 +3718,546 @@ RunEasterPathingAbyssal() {
         Send, {i down}
         Sleep 4000
         Send, {i up}
-		sleep 100
-		;switch from mousewheel to keyboard
-		Send, {o down}
-		Sleep 4000
-		Send, {o up}
+        sleep 100
+        ;switch from mousewheel to keyboard
+        Send, {o down}
+        Sleep 4000
+        Send, {o up}
 
     }
-        SetTimer, PressE, 100
-        SetTimer, ClearUI, 15000
+    SetTimer, PressE, 100
+    SetTimer, ClearUI, 15000
 
-        SetTimer, MerchantClick1, 5000
+    SetTimer, MerchantClick1, 5000
 
-        Send, {w Down}
-        sleep 1350
-        Send, {a Down}
-        sleep 1350
-        Send, {w Up}
-        sleep 1350
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1500
-        Send, {w Up}
-        sleep 100
-        Send, {s Down}
-		Send, {d Down}
-        sleep 100
-        Send, {s Up}
-        sleep 200
-		Send, {d Up}
-        sleep 100
-        Send, {a Down}
-        sleep 50
+    Send, {w Down}
+    sleep 1350
+    Send, {a Down}
+    sleep 1350
+    Send, {w Up}
+    sleep 1350
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1500
+    Send, {w Up}
+    sleep 100
+    Send, {s Down}
+    Send, {d Down}
+    sleep 100
+    Send, {s Up}
+    sleep 200
+    Send, {d Up}
+    sleep 100
+    Send, {a Down}
+    sleep 50
 
-        Send, {space Down}
-        sleep 600
-        Send, {space Up}
-        sleep 400
-        Send, {a Up}
+    Send, {space Down}
+    sleep 600
+    Send, {space Up}
+    sleep 400
+    Send, {a Up}
 
-        Send, {w Down}
-		sleep 1675
-		Send, {w Up}
-		sleep 100
-		Send, {a Down}
-		sleep 1800
-		Send, {a Up}
-		sleep 100
-		Send, {s Down}
-		sleep 500
-		Send, {a Down}
-		sleep 550
-		Send, {a Up}
-		sleep 600
-		Send, {s Up}
-		sleep 100
-		Send, {a Down}
-		sleep 800
-		Send, {a Up}
-		sleep 100
-		Send, {s Down}
-		sleep 400
-		Send, {space Down}
-		sleep 100
-		Send, {space Up}
+    Send, {w Down}
+    sleep 1675
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 1800
+    Send, {a Up}
+    sleep 100
+    Send, {s Down}
+    sleep 500
+    Send, {a Down}
+    sleep 550
+    Send, {a Up}
+    sleep 600
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 800
+    Send, {a Up}
+    sleep 100
+    Send, {s Down}
+    sleep 400
+    Send, {space Down}
+    sleep 100
+    Send, {space Up}
 
-		sleep 3200
-		Send, {s Up}
-		sleep 100
-		Send, {d Down}
-		sleep 400
-		Send, {d Up}
-		sleep 100
-		Send, {w Down}
-		sleep 1600
-		Send, {d Down}
-		sleep 850
-		Send, {d Up}
-		sleep 300
-		Send, {w Up}
-		sleep 100
-		Send, {d Down}
-		sleep 300
-		Send, {d Up}
-		sleep 100
-		Send, {s Down}
-		sleep 750
-		Send, {d Down}
-		sleep 500
-		Send, {d Up}
-		Send, {a Down}
-		sleep 1400
-		Send, {a Up}
-		sleep 3200
-		Send, {s Up}
-		sleep 100
-		Send, {a Down}
-		sleep 250
-		Send, {a Up}
-		sleep 100
-		Send, {w Down}
-		sleep 750
-		Send, {a Down}
-		sleep 300
-		Send, {a Up}
-		sleep 800
-		Send, {w Up}
-		sleep 100
-		Send, {a Down}
-		sleep 700
-		Send, {a Up}
-		sleep 100
-		Send, {s Down}
-		sleep 2200
-        Send, {s Up}
+    sleep 3200
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 400
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1600
+    Send, {d Down}
+    sleep 850
+    Send, {d Up}
+    sleep 300
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 300
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 750
+    Send, {d Down}
+    sleep 500
+    Send, {d Up}
+    Send, {a Down}
+    sleep 1400
+    Send, {a Up}
+    sleep 3200
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 250
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 750
+    Send, {a Down}
+    sleep 300
+    Send, {a Up}
+    sleep 800
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 700
+    Send, {a Up}
+    sleep 100
+    Send, {s Down}
+    sleep 2200
+    Send, {s Up}
 
-        SetTimer, PressE, Off
-        SetTimer, ClearUI, Off
-        SetTimer, MerchantClick1, Off
+    SetTimer, PressE, Off
+    SetTimer, ClearUI, Off
+    SetTimer, MerchantClick1, Off
 
-        Send, {esc}
-        sleep 650
-        Send, {r}
-        sleep 650
-        Send, {enter}
-        sleep 2600
+    Send, {esc}
+    sleep 650
+    Send, {r}
+    sleep 650
+    Send, {enter}
+    sleep 2600
 
-        SetTimer, PressE, 100
-        SetTimer, ClearUI, 15000
-        SetTimer, MerchantClick1, 5000
+    SetTimer, PressE, 100
+    SetTimer, ClearUI, 15000
+    SetTimer, MerchantClick1, 5000
 
-        Send, {w Down}
-        sleep 1250
-        Send, {a Down}
-        sleep 1250
-        Send, {w Up}
-        sleep 1250
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 940
-        Send, {w Up}
-        sleep 100
-        Send, {s Down}
-        Send, {d Down}
-        sleep 190
-        Send, {s Up}
-        Send, {d Up}
-        sleep 100
-        Send, {d Down}
-        sleep 400
-        Send, {w Down}
-        sleep 300
-        Send, {w Up}
-        sleep 800
-        Send, {s Down}
-        sleep 750
-        Send, {s Up}
-        sleep 2300
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 1100
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 1700
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 440
-        Send, {s Up}
-        sleep 100
-        Send, {a Down}
-        sleep 5200
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 400
-        Send, {w Up}
-        sleep 125
+    Send, {w Down}
+    sleep 1250
+    Send, {a Down}
+    sleep 1250
+    Send, {w Up}
+    sleep 1250
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 940
+    Send, {w Up}
+    sleep 100
+    Send, {s Down}
+    Send, {d Down}
+    sleep 190
+    Send, {s Up}
+    Send, {d Up}
+    sleep 100
+    Send, {d Down}
+    sleep 400
+    Send, {w Down}
+    sleep 300
+    Send, {w Up}
+    sleep 800
+    Send, {s Down}
+    sleep 750
+    Send, {s Up}
+    sleep 2300
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 1100
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 1700
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 440
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 5200
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 400
+    Send, {w Up}
+    sleep 125
 
-        SetTimer, PressE, Off
-        SetTimer, ClearUI, Off
+    SetTimer, PressE, Off
+    SetTimer, ClearUI, Off
 
-        SetTimer, MerchantClick1, Off
+    SetTimer, MerchantClick1, Off
 
-        if (limitedPathing) {
-            MouseMove, %originalX%, %originalY%, 0
-            return
+    if (limitedPathing) {
+        if (pauseAutoRoll) {
+            ClickAutoRollButton()
         }
-
-        Send, {esc}
-        sleep 650
-        Send, {r}
-        sleep 650
-        Send, {enter}
-        sleep 2600
-
-        SetTimer, PressE, 100
-        SetTimer, ClearUI, 15000
-
-        SetTimer, MerchantClick1, 5000
-
-        sleep 1625
-        Send, {w Down}
-        sleep 410
-        Send, {w Up}
-        sleep 100
-        Send, {s Down}
-        sleep 410
-        Send, {s Up}
-        sleep 100
-        Send, {a Down}
-        sleep 410
-        Send, {a Up}
-        sleep 100
-        Send, {d Down}
-        sleep 410
-        Send, {d Up}
-        sleep 100
-        Send, {d Down}
-        sleep 410
-        Send, {d Up}
-        sleep 100
-        Send, {a Down}
-        sleep 410
-        Send, {a Up}
-        sleep 100
-        Send, {a Down}
-        Send, {s Down}
-        sleep 1900
-        Send, {a Up}
-        sleep 1875
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 625
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        Send, {a Down}
-        sleep 100
-        Send, {w Up}
-        Send, {a Up}
-        sleep 100
-        Send, {space Down}
-        sleep 50
-        Send, {d Down}
-        sleep 50
-        Send, {space Up}
-        sleep 160
-        Send, {d Up}
-        sleep 100
-        Send, {a Down}
-        sleep 190
-        Send, {w Down}
-        sleep 625
-        Send, {w Up}
-        sleep 600
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 625
-        Send, {a Down}
-        sleep 810
-        Send, {a Up}
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 5500
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 600
-        Send, {s Up}
-        sleep 100
-        Send, {a Down}
-        sleep 4700
-        Send, {a Up}
-        sleep 100
-        Send, {s Down}
-        sleep 470
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 200
-        Send, {s Down}
-        sleep 625
-        Send, {s Up}
-        sleep 100
-        Send, {space Down}
-        sleep 100
-        Send, {space Up}
-        sleep 2300
-        Send, {s Down}
-        sleep 2875
-        Send, {s Up}
-        Send, {d Up}
-        Send, {w Down}
-        Send, {a Down}
-        sleep 180
-        Send, {w Up}
-        sleep 150
-        Send, {a Up}
-        sleep 100
-        Send, {d Down}
-        sleep 100
-        Send, {space Down}
-        sleep 50
-        Send, {space Up}
-        sleep 150
-        Send, {d Up}
-        sleep 100
-        Send, {space Down}
-        sleep 100
-        Send, {s Down}
-        sleep 50
-        Send, {space Up}
-        sleep 800
-        Send, {a Down}
-        sleep 1188
-        Send, {a Up}
-        sleep 1000
-        Send, {d Down}
-        sleep 800
-        Send, {d Up}
-        sleep 900
-        Send, {s Up}
-        sleep 100
-
-		Send, {w Down}
-        sleep 100
-        Send, {w Up}
-        sleep 100
-        Send, {space Down}
-		sleep 50
-        Send, {s Down}
-        sleep 50
-        Send, {space Up}
-        sleep 100
-        Send, {s Up}
-		sleep 100
-		Send, {space Down}
-        sleep 50
-		Send, {s Down}
-		sleep 50
-        Send, {space Up}
-        sleep 200
-        Send, {a Down}
-        sleep 310
-        Send, {a Up}
-        sleep 100
-        Send, {space Down}
-        sleep 100
-        Send, {space Up}
-        sleep 3700
-        Send, {s Up}
-
-        sleep 100
-        Send, {d Down}
-        sleep 700
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 625
-        Send, {d Down}
-        sleep 280
-        Send, {d Up}
-        sleep 1850
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 500
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 1850
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 500
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 940
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 500
-        Send, {space Down}
-        sleep 100
-        Send, {space Up}
-        sleep 700
-
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 2625
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 500
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 1800
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 500
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1100
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 500
-        Send, {d Up}
-        sleep 100
-        Send, {s Down}
-        sleep 1400
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 500
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 2000
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 1400
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 500
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 1400
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 470
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 810
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 875
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 2875
-        Send, {a Up}
-        sleep 100
-        Send, {s Down}
-        sleep 1000
-        Send, {s Up}
-        sleep 100
-        Send, {d Down}
-        sleep 600
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        Send, {a Down}
-        sleep 110
-        Send, {w Up}
-        Send, {a Up}
-        sleep 100
-
-        Send, {w Down}
-        sleep 625
-        Send, {d Down}
-        sleep 500
-        Send, {d Up}
-        sleep 1500
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 1062
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 500
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 1500
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 500
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 1750
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 1350
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 1750
-        Send, {d Up}
-        sleep 100
-        Send, {w Down}
-        sleep 500
-        Send, {w Up}
-        sleep 100
-        Send, {a Down}
-        sleep 1750
-        Send, {a Up}
-        sleep 100
-        Send, {w Down}
-        sleep 312
-        Send, {w Up}
-        sleep 100
-        Send, {d Down}
-        sleep 1750
-        Send, {d Up}
-
-        SetTimer, PressE, Off
-        SetTimer, ClearUI, Off
-
-        SetTimer, MerchantClick3, Off
-
-    } if (pauseAutoRoll) {
-        if (res = "1080p") {
-            MouseMove, 756, 1017, 3
-            sleep 200
-            MouseClick, Left
-        } else if (res = "1440p") {
-            MouseMove, 1043, 1362, 3
-            sleep 200
-            MouseClick, Left
-        } else if (res = "1366x768") {
-            MouseMove, 511, 717, 3
-            sleep 200
-            MouseClick, Left
-        }
+        MouseMove, %originalX%, %originalY%, 0
+        return
     }
 
+    Send, {esc}
+    sleep 650
+    Send, {r}
+    sleep 650
+    Send, {enter}
+    sleep 2600
+
+    SetTimer, PressE, 100
+    SetTimer, ClearUI, 15000
+
+    SetTimer, MerchantClick1, 5000
+
+    sleep 1625
+    Send, {w Down}
+    sleep 410
+    Send, {w Up}
+    sleep 100
+    Send, {s Down}
+    sleep 410
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 410
+    Send, {a Up}
+    sleep 100
+    Send, {d Down}
+    sleep 410
+    Send, {d Up}
+    sleep 100
+    Send, {d Down}
+    sleep 410
+    Send, {d Up}
+    sleep 100
+    Send, {a Down}
+    sleep 410
+    Send, {a Up}
+    sleep 100
+    Send, {a Down}
+    Send, {s Down}
+    sleep 1900
+    Send, {a Up}
+    sleep 1875
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 625
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    Send, {a Down}
+    sleep 100
+    Send, {w Up}
+    Send, {a Up}
+    sleep 100
+    Send, {space Down}
+    sleep 50
+    Send, {d Down}
+    sleep 50
+    Send, {space Up}
+    sleep 160
+    Send, {d Up}
+    sleep 100
+    Send, {a Down}
+    sleep 190
+    Send, {w Down}
+    sleep 625
+    Send, {w Up}
+    sleep 600
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 625
+    Send, {a Down}
+    sleep 810
+    Send, {a Up}
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 5500
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 600
+    Send, {s Up}
+    sleep 100
+    Send, {a Down}
+    sleep 4700
+    Send, {a Up}
+    sleep 100
+    Send, {s Down}
+    sleep 470
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 200
+    Send, {s Down}
+    sleep 625
+    Send, {s Up}
+    sleep 100
+    Send, {space Down}
+    sleep 100
+    Send, {space Up}
+    sleep 2300
+    Send, {s Down}
+    sleep 2875
+    Send, {s Up}
+    Send, {d Up}
+    Send, {w Down}
+    Send, {a Down}
+    sleep 180
+    Send, {w Up}
+    sleep 150
+    Send, {a Up}
+    sleep 100
+    Send, {d Down}
+    sleep 100
+    Send, {space Down}
+    sleep 50
+    Send, {space Up}
+    sleep 150
+    Send, {d Up}
+    sleep 100
+    Send, {space Down}
+    sleep 100
+    Send, {s Down}
+    sleep 50
+    Send, {space Up}
+    sleep 800
+    Send, {a Down}
+    sleep 1188
+    Send, {a Up}
+    sleep 1000
+    Send, {d Down}
+    sleep 800
+    Send, {d Up}
+    sleep 900
+    Send, {s Up}
+    sleep 100
+
+    Send, {w Down}
+    sleep 100
+    Send, {w Up}
+    sleep 100
+    Send, {space Down}
+    sleep 50
+    Send, {s Down}
+    sleep 50
+    Send, {space Up}
+    sleep 100
+    Send, {s Up}
+    sleep 100
+    Send, {space Down}
+    sleep 50
+    Send, {s Down}
+    sleep 50
+    Send, {space Up}
+    sleep 200
+    Send, {a Down}
+    sleep 310
+    Send, {a Up}
+    sleep 100
+    Send, {space Down}
+    sleep 100
+    Send, {space Up}
+    sleep 3700
+    Send, {s Up}
+
+    sleep 100
+    Send, {d Down}
+    sleep 700
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 625
+    Send, {d Down}
+    sleep 280
+    Send, {d Up}
+    sleep 1850
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 500
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 1850
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 500
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 940
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 500
+    Send, {space Down}
+    sleep 100
+    Send, {space Up}
+    sleep 700
+
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 2625
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 500
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 1800
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 500
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1100
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 500
+    Send, {d Up}
+    sleep 100
+    Send, {s Down}
+    sleep 1400
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 500
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 2000
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 1400
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 500
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 1400
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 470
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 810
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 875
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 2875
+    Send, {a Up}
+    sleep 100
+    Send, {s Down}
+    sleep 1000
+    Send, {s Up}
+    sleep 100
+    Send, {d Down}
+    sleep 600
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    Send, {a Down}
+    sleep 110
+    Send, {w Up}
+    Send, {a Up}
+    sleep 100
+
+    Send, {w Down}
+    sleep 625
+    Send, {d Down}
+    sleep 500
+    Send, {d Up}
+    sleep 1500
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 1062
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 500
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 1500
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 500
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 1750
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 1350
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 1750
+    Send, {d Up}
+    sleep 100
+    Send, {w Down}
+    sleep 500
+    Send, {w Up}
+    sleep 100
+    Send, {a Down}
+    sleep 1750
+    Send, {a Up}
+    sleep 100
+    Send, {w Down}
+    sleep 312
+    Send, {w Up}
+    sleep 100
+    Send, {d Down}
+    sleep 1750
+    Send, {d Up}
+
+    SetTimer, PressE, Off
+    SetTimer, ClearUI, Off
+
+    SetTimer, MerchantClick3, Off
+
+    if (pauseAutoRoll) {
+        ClickAutoRollButton()
+    }
+}
 
 RunEasterPathingNow:
     global toggle, restartPathing, firstLoop, easterPathingLastRun, easterPathingInterval, easterPathingWebhook, res, pathingMode
@@ -4317,56 +4301,56 @@ RunEasterPathingNow:
     if (savedPathingState) {
         Suspend, On
     }
-    return
+return
 
 UpdatePrivateServer:
-Gui, Submit, nohide
-privateServerLink := PrivateServerInput
-IniWrite, %privateServerLink%, %iniFilePath%, "Macro", "privateServerLink"
+    Gui, Submit, nohide
+    privateServerLink := PrivateServerInput
+    IniWrite, %privateServerLink%, %iniFilePath%, "Macro", "privateServerLink"
 return
 
 UpdateFishingFailsafe:
-Gui, Submit, nohide
-if (FishingFailsafeInput > 0) {
-    fishingFailsafeTime := FishingFailsafeInput
-    IniWrite, %fishingFailsafeTime%, %iniFilePath%, "Macro", "fishingFailsafeTime"
-}
+    Gui, Submit, nohide
+    if (FishingFailsafeInput > 0) {
+        fishingFailsafeTime := FishingFailsafeInput
+        IniWrite, %fishingFailsafeTime%, %iniFilePath%, "Macro", "fishingFailsafeTime"
+    }
 return
 
 UpdatePathingFailsafe:
-Gui, Submit, nohide
-if (PathingFailsafeInput > 0) {
-    pathingFailsafeTime := PathingFailsafeInput
-    IniWrite, %pathingFailsafeTime%, %iniFilePath%, "Macro", "pathingFailsafeTime"
-}
+    Gui, Submit, nohide
+    if (PathingFailsafeInput > 0) {
+        pathingFailsafeTime := PathingFailsafeInput
+        IniWrite, %pathingFailsafeTime%, %iniFilePath%, "Macro", "pathingFailsafeTime"
+    }
 return
 
 UpdateAutoRejoinFailsafe:
-Gui, Submit, nohide
-if (AutoRejoinFailsafeInput > 0) {
-    autoRejoinFailsafeTime := AutoRejoinFailsafeInput
-    IniWrite, %autoRejoinFailsafeTime%, %iniFilePath%, "Macro", "autoRejoinFailsafeTime"
-}
+    Gui, Submit, nohide
+    if (AutoRejoinFailsafeInput > 0) {
+        autoRejoinFailsafeTime := AutoRejoinFailsafeInput
+        IniWrite, %autoRejoinFailsafeTime%, %iniFilePath%, "Macro", "autoRejoinFailsafeTime"
+    }
 return
 
 UpdateAdvancedThreshold:
-Gui, Submit, nohide
-if (AdvancedThresholdInput >= 0 && AdvancedThresholdInput <= 40) {
-    advancedFishingThreshold := AdvancedThresholdInput
-    IniWrite, %advancedFishingThreshold%, %iniFilePath%, "Macro", "advancedFishingThreshold"
-}
+    Gui, Submit, nohide
+    if (AdvancedThresholdInput >= 0 && AdvancedThresholdInput <= 40) {
+        advancedFishingThreshold := AdvancedThresholdInput
+        IniWrite, %advancedFishingThreshold%, %iniFilePath%, "Macro", "advancedFishingThreshold"
+    }
 return
 
 UpdateWebhook:
-Gui, Submit, nohide
-webhookURL := WebhookInput
-IniWrite, %webhookURL%, %iniFilePath%, "Macro", "webhookURL"
+    Gui, Submit, nohide
+    webhookURL := WebhookInput
+    IniWrite, %webhookURL%, %iniFilePath%, "Macro", "webhookURL"
 return
 
 UpdateBiomesPrivateServer:
-Gui, Submit, nohide
-biomesPrivateServerLink := BiomesPrivateServerInput
-IniWrite, %biomesPrivateServerLink%, %iniFilePath%, "Biomes", "privateServerLink"
+    Gui, Submit, nohide
+    biomesPrivateServerLink := BiomesPrivateServerInput
+    IniWrite, %biomesPrivateServerLink%, %iniFilePath%, "Biomes", "privateServerLink"
 return
 
 LoadBiomeToggles() {
@@ -4403,21 +4387,21 @@ LoadBiomeToggles() {
 }
 
 SaveBiomeToggles:
-Gui, Submit, NoHide
-IniWrite, %BiomeNormal%, %iniFilePath%, "Biomes", BiomeNormal
-IniWrite, %BiomeSandStorm%, %iniFilePath%, "Biomes", BiomeSandStorm
-IniWrite, %BiomeHell%, %iniFilePath%, "Biomes", BiomeHell
-IniWrite, %BiomeStarfall%, %iniFilePath%, "Biomes", BiomeStarfall
-IniWrite, %BiomeCorruption%, %iniFilePath%, "Biomes", BiomeCorruption
-IniWrite, %BiomeWindy%, %iniFilePath%, "Biomes", BiomeWindy
-IniWrite, %BiomeSnowy%, %iniFilePath%, "Biomes", BiomeSnowy
-IniWrite, %BiomeRainy%, %iniFilePath%, "Biomes", BiomeRainy
-IniWrite, %BiomeHeaven%, %iniFilePath%, "Biomes", BiomeHeaven
-IniWrite, %BiomeEgglan%, %iniFilePath%, "Biomes", BiomeEgglan
-IniWrite, %BiomePumpkinMoon%, %iniFilePath%, "Biomes", BiomePumpkinMoon
-IniWrite, %BiomeGraveyard%, %iniFilePath%, "Biomes", BiomeGraveyard
-IniWrite, %BiomeBloodRain%, %iniFilePath%, "Biomes", BiomeBloodRain
-IniWrite, %BiomeNull%, %iniFilePath%, "Biomes", BiomeNull
+    Gui, Submit, NoHide
+    IniWrite, %BiomeNormal%, %iniFilePath%, "Biomes", BiomeNormal
+    IniWrite, %BiomeSandStorm%, %iniFilePath%, "Biomes", BiomeSandStorm
+    IniWrite, %BiomeHell%, %iniFilePath%, "Biomes", BiomeHell
+    IniWrite, %BiomeStarfall%, %iniFilePath%, "Biomes", BiomeStarfall
+    IniWrite, %BiomeCorruption%, %iniFilePath%, "Biomes", BiomeCorruption
+    IniWrite, %BiomeWindy%, %iniFilePath%, "Biomes", BiomeWindy
+    IniWrite, %BiomeSnowy%, %iniFilePath%, "Biomes", BiomeSnowy
+    IniWrite, %BiomeRainy%, %iniFilePath%, "Biomes", BiomeRainy
+    IniWrite, %BiomeHeaven%, %iniFilePath%, "Biomes", BiomeHeaven
+    IniWrite, %BiomeEgglan%, %iniFilePath%, "Biomes", BiomeEgglan
+    IniWrite, %BiomePumpkinMoon%, %iniFilePath%, "Biomes", BiomePumpkinMoon
+    IniWrite, %BiomeGraveyard%, %iniFilePath%, "Biomes", BiomeGraveyard
+    IniWrite, %BiomeBloodRain%, %iniFilePath%, "Biomes", BiomeBloodRain
+    IniWrite, %BiomeNull%, %iniFilePath%, "Biomes", BiomeNull
 return
 
 ; webhooks!
@@ -4430,23 +4414,22 @@ SendWebhook(title, color := "16777215") {
     timestamp := SubStr(time,1,4) "-" SubStr(time,5,2) "-" SubStr(time,7,2) "T" SubStr(time,9,2) ":" SubStr(time,11,2) ":" SubStr(time,13,2) ".000Z"
 
     json := "{"
-    . """embeds"": ["
-    . "{"
-    . "    ""title"": """ title ""","
-    . "    ""color"": " color ","
-    . "    ""footer"": {""text"": ""EggSol v1.9.6-2"", ""icon_url"": ""https://maxstellar.github.io/fishSol%20icon.png""},"
-    . "    ""timestamp"": """ timestamp """"
-    . "  }"
-    . "],"
-    . """content"": """""
-    . "}"
+        . """embeds"": ["
+        . "{"
+        . "    ""title"": """ title ""","
+        . "    ""color"": " color ","
+        . "    ""footer"": {""text"": ""EggSol v1.9.6-2"", ""icon_url"": ""https://maxstellar.github.io/fishSol%20icon.png""},"
+        . "    ""timestamp"": """ timestamp """"
+        . "  }"
+        . "],"
+        . """content"": """""
+        . "}"
 
     http := ComObjCreate("WinHttp.WinHttpRequest.5.1")
     http.Open("POST", webhookURL, false)
     http.SetRequestHeader("Content-Type", "application/json")
     http.Send(json)
 }
-
 
 ; SC toggle
 RunStrangeController() {
@@ -4659,7 +4642,7 @@ RunBiomeRandomizer() {
         MouseMove, 1704, 452, 3
         sleep 300
         MouseClick, Left
-		sleep 300
+        sleep 300
         MouseMove, 1473, 489, 3
         sleep 300
         MouseClick, Left
@@ -4749,27 +4732,26 @@ RunBiomeRandomizer() {
 }
 
 UpdateGUI:
-if (toggle) {
-    GuiControl,, StatusText, Running
-    GuiControl, +c0x00DD00, StatusText
-    GuiControl,, ResStatusText, Active - %res%
+    if (toggle) {
+        GuiControl,, StatusText, Running
+        GuiControl, +c0x00DD00, StatusText
+        GuiControl,, ResStatusText, Active - %res%
 
-    elapsed := A_TickCount - startTick
-    hours := elapsed // 3600000
-    minutes := (elapsed - hours * 3600000) // 60000
-    seconds := (elapsed - hours * 3600000 - minutes * 60000) // 1000
-    timeStr := Format("{:02d}:{:02d}:{:02d}", hours, minutes, seconds)
-    GuiControl,, RuntimeText, %timeStr%
-    GuiControl, +c0x00DD00, RuntimeText
-    GuiControl,, CyclesText, %cycleCount%
-    GuiControl, +c0x00DD00, CyclesText
+        elapsed := A_TickCount - startTick
+        hours := elapsed // 3600000
+        minutes := (elapsed - hours * 3600000) // 60000
+        seconds := (elapsed - hours * 3600000 - minutes * 60000) // 1000
+        timeStr := Format("{:02d}:{:02d}:{:02d}", hours, minutes, seconds)
+        GuiControl,, RuntimeText, %timeStr%
+        GuiControl, +c0x00DD00, RuntimeText
+        GuiControl,, CyclesText, %cycleCount%
+        GuiControl, +c0x00DD00, CyclesText
 
-
-} else {
-    GuiControl,, StatusText, Stopped
-    GuiControl, +c0xFF4444, StatusText
-    GuiControl,, ResStatusText, Ready
-}
+    } else {
+        GuiControl,, StatusText, Stopped
+        GuiControl, +c0xFF4444, StatusText
+        GuiControl,, ResStatusText, Ready
+    }
 return
 
 ManualGUIUpdate() {
@@ -4788,7 +4770,6 @@ ManualGUIUpdate() {
         GuiControl,, CyclesText, %cycleCount%
         GuiControl, +c0x00DD00, CyclesText
 
-
     } else {
         GuiControl,, StatusText, Stopped
         GuiControl, +c0xFF4444, StatusText
@@ -4797,54 +4778,88 @@ ManualGUIUpdate() {
 }
 
 F1::
-if (!res) {
-    res := "1080p"
-}
-if (!toggle) {
-    Gui, Submit, nohide
-    if (MaxLoopInput > 0) {
-        maxLoopCount := MaxLoopInput
+    if (!res) {
+        res := "1080p"
     }
-    if (FishingLoopInput > 0) {
-        fishingLoopCount := FishingLoopInput
-    }
-    toggle := true
-    if (hasBiomesPlugin) {
-    Run, "%A_ScriptDir%\plugins\biomes.ahk"
-    biomeDetectionRunning := true
-    }
-    strangeControllerLastRun := 0
-    biomeRandomizerLastRun := 0
-    snowmanPathingLastRun := 0
-    if (startTick = "") {
-        startTick := A_TickCount
-    }
-    if (cycleCount = "") {
-        cycleCount := 0
-    }
-    strangeControllerLastRun := 0
-    biomeRandomizerLastRun := 0
-    snowmanPathingLastRun := 0
-    IniWrite, %res%, %iniFilePath%, "Macro", "resolution"
-    IniWrite, %maxLoopCount%, %iniFilePath%, "Macro", "maxLoopCount"
-    IniWrite, %fishingLoopCount%, %iniFilePath%, "Macro", "fishingLoopCount"
+    if (!toggle) {
+        Gui, Submit, nohide
+        if (MaxLoopInput > 0) {
+            maxLoopCount := MaxLoopInput
+        }
+        if (FishingLoopInput > 0) {
+            fishingLoopCount := FishingLoopInput
+        }
+        toggle := true
+        if (hasBiomesPlugin) {
+            Run, "%A_ScriptDir%\plugins\biomes.ahk"
+            biomeDetectionRunning := true
+        }
+        strangeControllerLastRun := 0
+        biomeRandomizerLastRun := 0
+        snowmanPathingLastRun := 0
+        if (startTick = "") {
+            startTick := A_TickCount
+        }
+        if (cycleCount = "") {
+            cycleCount := 0
+        }
+        strangeControllerLastRun := 0
+        biomeRandomizerLastRun := 0
+        snowmanPathingLastRun := 0
+        IniWrite, %res%, %iniFilePath%, "Macro", "resolution"
+        IniWrite, %maxLoopCount%, %iniFilePath%, "Macro", "maxLoopCount"
+        IniWrite, %fishingLoopCount%, %iniFilePath%, "Macro", "fishingLoopCount"
 
-    WinActivate, ahk_exe RobloxPlayerBeta.exe
-    ManualGUIUpdate()
-    SetTimer, UpdateGUI, 1000
-    if (res = "1080p") {
-        SetTimer, DoMouseMove, 100
-    } else if (res = "1440p") {
-    SetTimer, DoMouseMove2, 100
-    } else if (res = "1366x768") {
-        SetTimer, DoMouseMove3, 100
+        WinActivate, ahk_exe RobloxPlayerBeta.exe
+        ManualGUIUpdate()
+        SetTimer, UpdateGUI, 1000
+        if (res = "1080p") {
+            SetTimer, DoMouseMove, 100
+        } else if (res = "1440p") {
+            SetTimer, DoMouseMove2, 100
+        } else if (res = "1366x768") {
+            SetTimer, DoMouseMove3, 100
+        }
+        try SendWebhook(":green_circle: Macro Started!", "7909721")
     }
-    try SendWebhook(":green_circle: Macro Started!", "7909721")
-}
 Return
 
 F2::
-if (toggle) {
+    if (toggle) {
+        if (biomeDetectionRunning) {
+            DetectHiddenWindows, On
+            SetTitleMatchMode, 2
+
+            target := "biomes.ahk"
+            WinGet, id, ID, %target% ahk_class AutoHotkey
+            if (id) {
+                WinClose, ahk_id %id%
+            }
+            biomeDetectionRunning := false
+        }
+        toggle := false
+        firstLoop := true
+        SetTimer, DoMouseMove, Off
+        SetTimer, DoMouseMove2, Off
+        SetTimer, DoMouseMove3, Off
+        SetTimer, UpdateGUI, Off
+        ManualGUIUpdate()
+        ToolTip
+        try SendWebhook(":yellow_circle: Macro Paused", "16632664")
+    }
+Return
+
+F3::
+
+    Send, {w up}
+    Send, {a up}
+    Send, {s up}
+    Send, {d up}
+    Send, {space up}
+    Send, {e up}
+    Send, {esc up}
+    Send, {r up}
+
     if (biomeDetectionRunning) {
         DetectHiddenWindows, On
         SetTitleMatchMode, 2
@@ -4856,142 +4871,48 @@ if (toggle) {
         }
         biomeDetectionRunning := false
     }
-    toggle := false
-    firstLoop := true
-    SetTimer, DoMouseMove, Off
-    SetTimer, DoMouseMove2, Off
-    SetTimer, DoMouseMove3, Off
-    SetTimer, UpdateGUI, Off
-    ManualGUIUpdate()
-    ToolTip
-    try SendWebhook(":yellow_circle: Macro Paused", "16632664")
-}
-Return
-
-F3::
-
-Send, {w up}
-Send, {a up}
-Send, {s up}
-Send, {d up}
-Send, {space up}
-Send, {e up}
-Send, {esc up}
-Send, {r up}
-
-if (biomeDetectionRunning) {
-    DetectHiddenWindows, On
-    SetTitleMatchMode, 2
-
-    target := "biomes.ahk"
-    WinGet, id, ID, %target% ahk_class AutoHotkey
-    if (id) {
-        WinClose, ahk_id %id%
-    }
-    biomeDetectionRunning := false
-}
-try SendWebhook(":red_circle: Macro Stopped.", "14495300")
+    try SendWebhook(":red_circle: Macro Stopped.", "14495300")
 ExitApp
 
 ;1080p
 DoMouseMove:
-if (toggle) {
+    if (toggle) {
 
-    global pathingMode
-    global privateServerLink
-    global globalFailsafeTimer
-    global azertyPathing
-    global autoUnequip
-    global autoCloseChat
-    global code
-    global strangeController
-    global biomeRandomizer
-    global strangeControllerTime
-    global biomeRandomizerTime
-    global strangeControllerInterval
-    global biomeRandomizerInterval
-    global strangeControllerLastRun
-    global biomeRandomizerLastRun
-    global snowmanPathingLastRun
-    global startTick
-    global failsafeWebhook
-    global pathingWebhook
-    global hasCrafterPlugin
-    global crafterToggle
-    global autoCrafterDetection
-    global autoCrafterLastCheck
-    global autoCrafterCheckInterval
-    loopCount := 0
-    keyW := azertyPathing ? "z" : "w"
-    keyA := azertyPathing ? "q" : "a"
-    restartPathing := false
-    Loop {
-        if (!toggle) {
-            break
-        }
-        if (easterInterval = 0 and easterPathing) {
-            elapsed := A_TickCount - startTick
-            if ((easterPathingLastRun = 0 && elapsed >= easterPathingTime) || (easterPathingLastRun > 0 && (elapsed - easterPathingLastRun) >= easterPathingInterval)) {
-                PixelGetColor, fishingColor, 201, 924, RGB
-                if (fishingColor = 0xFFFFFF) {
-                    easterPathingPending := true
-                } else {
-                    Send, {Esc}
-                    Sleep, 650
-                    Send, R
-                    Sleep, 650
-                    Send, {Enter}
-                    sleep 2600
-
-                    RunEasterPathing()
-                    easterPathingLastRun := elapsed
-                    continue
-                }
+        global pathingMode
+        global privateServerLink
+        global globalFailsafeTimer
+        global azertyPathing
+        global autoUnequip
+        global autoCloseChat
+        global code
+        global strangeController
+        global biomeRandomizer
+        global strangeControllerTime
+        global biomeRandomizerTime
+        global strangeControllerInterval
+        global biomeRandomizerInterval
+        global strangeControllerLastRun
+        global biomeRandomizerLastRun
+        global snowmanPathingLastRun
+        global startTick
+        global failsafeWebhook
+        global pathingWebhook
+        global hasCrafterPlugin
+        global crafterToggle
+        global autoCrafterDetection
+        global autoCrafterLastCheck
+        global autoCrafterCheckInterval
+        loopCount := 0
+        keyW := azertyPathing ? "z" : "w"
+        keyA := azertyPathing ? "q" : "a"
+        restartPathing := false
+        Loop {
+            if (!toggle) {
+                break
             }
-        }
-        Else
-        {
-
-        ; SC Toggle
-        if (strangeController) {
-            elapsed := A_TickCount - startTick
-            if (strangeControllerLastRun = 0 && elapsed >= strangeControllerTime) {
-                RunStrangeController()
-                strangeControllerLastRun := elapsed
-            } else if (strangeControllerLastRun > 0 && (elapsed - strangeControllerLastRun) >= strangeControllerInterval) {
-                RunStrangeController()
-                strangeControllerLastRun := elapsed
-            }
-        }
-
-        ; Snowman Pathing Toggle
-        if (snowmanPathing) {
-            elapsed := A_TickCount - startTick
-            if ((snowmanPathingLastRun = 0 && elapsed >= snowmanPathingTime) || (snowmanPathingLastRun > 0 && (elapsed - snowmanPathingLastRun) >= snowmanPathingInterval)) {
-                Send, {Esc}
-                Sleep, 650
-                Send, R
-                Sleep, 650
-                Send, {Enter}
-                sleep 2600
-
-                if (snowmanPathingWebhook) {
-                    try SendWebhook(":snowman: Starting snowman pathing...", "16636040")
-                }
-                RunSnowmanPathing()
-                snowmanPathingLastRun := elapsed
-
-                restartPathing := true
-                continue
-            }
-        }
-
-        if (easterPathing) {
-            elapsed := A_TickCount - startTick
-            if ((easterPathingLastRun = 0 && elapsed >= easterPathingTime) || (easterPathingLastRun > 0 && (elapsed - easterPathingLastRun) >= easterPathingInterval)) {
-                if (loopCount > maxLoopCount || restartPathing) {
-                    easterPathingSkipFishing := true
-                } else {
+            if (easterInterval = 0 and easterPathing) {
+                elapsed := A_TickCount - startTick
+                if ((easterPathingLastRun = 0 && elapsed >= easterPathingTime) || (easterPathingLastRun > 0 && (elapsed - easterPathingLastRun) >= easterPathingInterval)) {
                     PixelGetColor, fishingColor, 201, 924, RGB
                     if (fishingColor = 0xFFFFFF) {
                         easterPathingPending := true
@@ -5005,658 +4926,29 @@ if (toggle) {
 
                         RunEasterPathing()
                         easterPathingLastRun := elapsed
-
-                        restartPathing := true
                         continue
                     }
                 }
             }
-        }
-
-        ; BR Toggle
-        if (biomeRandomizer) {
-            elapsed := A_TickCount - startTick
-            if (biomeRandomizerLastRun = 0 && elapsed >= biomeRandomizerTime) {
-                RunBiomeRandomizer()
-                biomeRandomizerLastRun := elapsed
-            } else if (biomeRandomizerLastRun > 0 && (elapsed - biomeRandomizerLastRun) >= biomeRandomizerInterval) {
-                RunBiomeRandomizer()
-                biomeRandomizerLastRun := elapsed
-            }
-        }
-
-        ; Auto Crafter Detection (copy and pasted, need to change the coords)
-        if (hasCrafterPlugin && crafterToggle && autoCrafterDetection) {
-            currentTime := A_TickCount
-            if (currentTime - autoCrafterLastCheck >= autoCrafterCheckInterval) {
-                autoCrafterLastCheck := currentTime
-                PixelSearch, Px, Py, 2203, 959, 2203, 959, 0x6eb4ff, 3, RGB
-                if (!ErrorLevel) {
-                    RunAutoCrafter()
-                }
-            }
-        }
-
-        ; More snowman pathing
-        loopCount++
-        if (loopCount > maxLoopCount || restartPathing) {
-            restartPathing := false
-
-            if (snowmanPathing) {
-            Sleep, 2000
-
-        }
-
-            if (pathingWebhook) {
-                try SendWebhook(":moneybag: Starting Auto-Sell Pathing...", "16636040")
-            }
-
-            if (autoUnequip) {
-            MouseMove, 45, 412, 3
-            sleep 300
-            Click, Left
-            sleep 300
-            MouseMove, 830, 441, 3
-            sleep 300
-            Click, Left
-            sleep 300
-            MouseMove, 634, 638, 3
-            sleep 300
-            Click, Left
-            sleep 1200
-            Click, Left
-            sleep 300
-            MouseMove, 1425, 303, 3
-            sleep 300
-            Click, Left
-            sleep 300
-        }
-        if (autoCloseChat) {
-            sleep 300
-            Send {/}
-            sleep 300
-            MouseMove, 149, 40, 3
-            sleep 300
-            MouseClick, Left
-            sleep 300
-        }
-
-        Send, {Esc}
-        Sleep, 650
-        Send, R
-        Sleep, 650
-        Send, {Enter}
-        sleep 2600
-        MouseMove, 47, 467, 3
-        sleep 220
-        Click, Left
-        sleep 220
-        MouseMove, 382, 126, 3
-        sleep 220
-        Click, Left
-        sleep 220
-        Loop, 80
+            Else
             {
-            Click, WheelUp
-            sleep 25
-        }
-        sleep 500
-        Loop, 45
-            {
-            Click, WheelDown
-            sleep 25
-        }
-        sleep 300
 
-        if (pathingMode = "Non Vip Pathing") {
-            ; Non VIP Pathing
-            Send, {%keyW% Down}
-            Send, {%keyA% Down}
-            sleep 5190
-            Send, {%keyW% Up}
-            sleep 800
-            Send {%keyA% Up}
-            sleep 200
-            Send {%keyW% Down}
-            sleep 550
-            Send {%keyW% Up}
-            sleep 300
-            Send {d Down}
-            sleep 240
-            Send {d Up}
-            sleep 150
-            Send {%keyW% Down}
-            sleep 1450
-            Send {%keyW% Up}
-            sleep 300
-            Send {s Down}
-            sleep 300
-            Send {s Up}
-            sleep 300
-            Send {Space Down}
-            sleep 25
-            Send {%keyW% Down}
-            sleep 1100
-            Send {Space Up}
-            sleep 520
-            Send {%keyW% Up}
-            sleep 300
-            Send {e Down}
-            sleep 300
-            Send {e Up}
-            sleep 300
-            MouseMove, 956, 803, 3
-            sleep 50
-            MouseClick, Left
-            sleep 50
-            MouseClick, Left
-            sleep 200
-            MouseMove, 956, 938, 3
-            sleep 200
-            MouseClick, Left
-            sleep 800
-            loopCount := 0
-
-            while (loopCount < fishingLoopCount) {
-                MouseMove, 828, 404, 3
-                sleep 200
-                MouseClick, Left
-                sleep 200
-                if (sellAllToggle) {
-                    MouseMove, 680, 804, 3
-                } else {
-                    MouseMove, 512, 804, 3
-                }
-                sleep 200
-                MouseClick, Left
-                sleep 300
-                MouseMove, 801, 626, 3
-                sleep 200
-                MouseClick, Left
-                sleep 1000
-                PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
-                if (ErrorLevel = 1) {
-                    break
-                }
-                loopCount++
-            }
-
-            MouseMove, 1458, 266, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-            Send, {%keyA% Down}
-            sleep 1400
-            Send, {%keyA% Up}
-            sleep 75
-            Send, {%keyW% Down}
-            sleep 3300
-            Send, {%keyW% Up}
-            loopCount := 0
-        } else if (pathingMode = "Vip Pathing") {
-            ; VIP Pathing
-            Send, {%keyW% Down}
-            Send, {%keyA% Down}
-            sleep 4150
-            Send, {%keyW% Up}
-            sleep 600
-            Send {%keyA% Up}
-            sleep 200
-            Send {%keyW% Down}
-            sleep 400
-            Send {%keyW% Up}
-            sleep 300
-            Send {d Down}
-            sleep 180
-            Send {d Up}
-            sleep 150
-            Send {%keyW% Down}
-            sleep 1100
-            Send {%keyW% Up}
-            sleep 300
-            Send {s Down}
-            sleep 300
-            Send {s Up}
-            sleep 300
-            Send {Space Down}
-            sleep 25
-            Send {%keyW% Down}
-            sleep 1200
-            Send {Space Up}
-            sleep 200
-            Send {%keyW% Up}
-            sleep 300
-            Send {e Down}
-            sleep 300
-            Send {e Up}
-            sleep 300
-            MouseMove, 956, 803, 3
-            sleep 50
-            MouseClick, Left
-            sleep 50
-            MouseClick, Left
-            sleep 200
-            MouseMove, 956, 938, 3
-            sleep 200
-            MouseClick, Left
-            sleep 800
-            loopCount := 0
-
-            while (loopCount < fishingLoopCount) {
-                MouseMove, 828, 404, 3
-                sleep 200
-                MouseClick, Left
-                sleep 200
-                if (sellAllToggle) {
-                    MouseMove, 680, 804, 3
-                } else {
-                    MouseMove, 512, 804, 3
-                }
-                sleep 200
-                MouseClick, Left
-                sleep 300
-                MouseMove, 801, 626, 3
-                sleep 200
-                MouseClick, Left
-                sleep 1000
-                PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
-                if (ErrorLevel = 1) {
-                    break
-                }
-                loopCount++
-
-            }
-
-            MouseMove, 1458, 266, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-            Send, {%keyA% Down}
-            sleep 1400
-            Send, {%keyA% Up}
-            sleep 75
-            Send, {%keyW% Down}
-            sleep 2670
-            Send, {%keyW% Up}
-            loopCount := 0
-        } else if (pathingMode = "Abyssal Pathing") {
-            ; Abyssal Pathing
-            MouseMove, 30, 406, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-            MouseMove, 947, 335, 3
-            sleep 200
-            MouseClick, Left
-            sleep 100
-            MouseMove, 1102, 367, 3
-            sleep 100
-            MouseClick, Left
-            sleep 100
-            ClipBoard := "Abyssal Hunter"
-            sleep 100
-            Send, ^v
-            sleep 200
-            MouseMove, 819, 434, 3
-            sleep 200
-            Loop, 100
-                {
-                Click, WheelUp
-                sleep 0
-            }
-            sleep 200
-            MouseClick, Left
-            sleep 200
-
-            ErrorLevel := 0
-            PixelSearch, px, py, 576, 626, 666, 645, 0xfc7f98, 3, Fast RGB
-            if (ErrorLevel != 0) {
-                MouseMove, 623, 634, 3
-                sleep 200
-                MouseClick, Left
-            }
-
-            sleep 200
-            MouseMove, 1412, 296, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-
-            Send, {%keyW% Down}
-            sleep 500
-            Send, {%keyA% Down}
-            sleep 2650
-            Send, {%keyW% Up}
-            sleep 600
-            Send {%keyA% Up}
-            sleep 200
-            Send {%keyW% Down}
-            sleep 500
-            Send {%keyW% Up}
-            sleep 200
-            Send {s Down}
-            sleep 120
-            Send {s Up}
-            sleep 100
-            Send {d Down}
-            sleep 280
-            Send {d Up}
-            sleep 200
-            Send {%keyA% Down}
-            sleep 50
-            Send {Space Down}
-            sleep 730
-            Send {Space Up}
-            sleep 200
-            Send {%keyA% Up}
-            sleep 100
-            Send {%keyW% Down}
-            sleep 810
-            Send {%keyW% Up}
-            sleep 150
-            Send {space Down}
-            sleep 15
-            Send {d Down}
-            sleep 150
-            Send {space Up}
-            sleep 580
-            Send {d Up}
-            sleep 100
-            Send {e Down}
-            sleep 300
-            Send {e Up}
-            sleep 300
-
-            MouseMove, 981, 805, 3
-            sleep 50
-            MouseClick, Left
-            sleep 50
-            MouseClick, Left
-            sleep 200
-            MouseMove, 967, 948, 3
-            sleep 200
-            MouseClick, Left
-            sleep 800
-            loopCount := 0
-
-            while (loopCount < fishingLoopCount) {
-                MouseMove, 838, 413, 3
-                sleep 200
-                MouseClick, Left
-                sleep 200
-                if (sellAllToggle) {
-                    MouseMove, 678, 810, 3
-                } else {
-                    MouseMove, 525, 809, 3
-                }
-                sleep 200
-                MouseClick, Left
-                sleep 300
-                MouseMove, 801, 626, 3
-                sleep 200
-                MouseClick, Left
-                sleep 1000
-                PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
-                if (ErrorLevel = 1) {
-                    break
-                }
-                loopCount++
-
-            }
-
-            MouseMove, 1469, 271, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-            Send, {%keyA% Down}
-            sleep 800
-            Send, {%keyA% Up}
-            sleep 100
-            Send, {%keyW% Down}
-            sleep 1760
-            Send, {%keyW% Up}
-            loopCount := 0
-
-            if (easterPathingSkipFishing) {
-                Send, {Esc}
-                Sleep, 650
-                Send, R
-                Sleep, 650
-                Send, {Enter}
-                sleep 2600
-                RunEasterPathing()
-                easterPathingLastRun := A_TickCount - startTick
-                easterPathingSkipFishing := false
-                restartPathing := true
-                continue
-            }
-        }
-    }
-
-        MouseMove, 862, 843, 3
-        Sleep 300
-        MouseClick, Left
-        sleep 300
-        barColor := 0
-        otherBarColor := 0
-
-        ; Check for white pixel
-        startWhitePixelSearch := A_TickCount
-        if (globalFailsafeTimer = 0) {
-        globalFailsafeTimer := A_TickCount
-        }
-        fishingFailsafeRan := false
-        Loop {
-        PixelGetColor, color, 1176, 836, RGB
-        if (color = 0xFFFFFF) {
-        MouseMove, 950, 880, 3
-        ; Get randomized bar color
-        Sleep 50
-        PixelGetColor, barColor, 955, 767, RGB
-        SetTimer, DoMouseMove, Off
-        globalFailsafeTimer := 0
-        break
-        }
-
-        ; Auto Rejoin Failsafe
-        if (A_TickCount - globalFailsafeTimer > (autoRejoinFailsafeTime * 1000) && privateServerLink != "") {
-        PixelGetColor, checkColor, 1175, 837, RGB
-        if (checkColor != 0xFFFFFF) {
-        Process, Close, RobloxPlayerBeta.exe
-        sleep 500
-        Run, % "powershell -NoProfile -Command ""Start-Process 'roblox://navigation/share_links?code=" code "&type=Server'"""
-        sleep 5000
-        WinActivate, ahk_exe RobloxPlayerBeta.exe
-        sleep 7000
-        MouseMove, 960, 540, 3
-        sleep 200
-        MouseClick, Left
-        sleep 6000
-
-        ; Start button
-        sleep 1000
-        Loop {
-        ErrorLevel := 0
-        PixelSearch, px, py, 205, 1019, 325, 978, 0x82ff95, 5, Fast RGB
-        if (ErrorLevel = 0) {
-        sleep 1000
-        MouseMove, 267, 1000, 3
-        sleep 350
-        MouseClick, Left
-        break
-        }
-        }
-
-        sleep 3000
-        restartPathing := true
-        try SendWebhook(":repeat: Auto Rejoin failsafe was triggered.", "3426654")
-        break
-        }
-        }
-
-        ; Fishing Failsafe
-        if (A_TickCount - startWhitePixelSearch > (fishingFailsafeTime * 1000) && !fishingFailsafeRan) {
-        MouseMove, 1268, 941, 3
-        sleep 300
-        MouseClick, Left
-        sleep 300
-        MouseMove, 1167, 476, 3
-        sleep 300
-        MouseClick, Left
-        sleep 300
-        MouseMove, 1113, 342, 3
-        sleep 300
-        MouseClick, left
-        sleep 300
-        MouseMove, 851, 832, 3
-        sleep 300
-        MouseClick, Left
-        fishingFailsafeRan := true
-        if (failsafeWebhook) {
-            try SendWebhook(":grey_question: Fishing failsafe was triggered.", "13424349")
-        }
-        }
-        ; Pathing Failsafe
-        if (A_TickCount - startWhitePixelSearch > (pathingFailsafeTime * 1000)) {
-        restartPathing := true
-        if (failsafeWebhook) {
-            try SendWebhook(":feet: Pathing failsafe was triggered.", "6693139")
-        }
-        break
-        }
-        if (!toggle) {
-        Return
-        }
-        }
-
-        if (easterPathingPending) {
-            Send, {Esc}
-            Sleep, 650
-            Send, R
-            Sleep, 650
-            Send, {Enter}
-            sleep 2600
-            RunEasterPathing()
-            easterPathingLastRun := A_TickCount - startTick
-            easterPathingPending := false
-            restartPathing := true
-            continue
-        }
-
-        if (restartPathing) {
-        continue
-        }
-
-        ; PixelSearch loop
-        startTime := A_TickCount
-        Loop {
-        if (!toggle)
-        break
-        if (A_TickCount - startTime > 9000)
-        break
-
-        ; Advanced detection
-        if (advancedFishingDetection) {
-            ErrorLevel := 0
-            PixelSearch, leftX, leftY, 757, 767, 1161, 767, barColor, 5, Fast RGB
-            if (ErrorLevel = 0) {
-                rightX := leftX
-                Loop {
-                    testX := rightX + 1
-                    if (testX > 1161)
-                        break
-                    PixelGetColor, testColor, %testX%, 767, RGB
-                    if (Abs((testColor & 0xFF) - (barColor & 0xFF)) <= 10 && Abs(((testColor >> 8) & 0xFF) - ((barColor >> 8) & 0xFF)) <= 10 && Abs(((testColor >> 16) & 0xFF) - ((barColor >> 16) & 0xFF)) <= 10) {
-                        rightX := testX
-                    } else {
-                        break
+                ; SC Toggle
+                if (strangeController) {
+                    elapsed := A_TickCount - startTick
+                    if (strangeControllerLastRun = 0 && elapsed >= strangeControllerTime) {
+                        RunStrangeController()
+                        strangeControllerLastRun := elapsed
+                    } else if (strangeControllerLastRun > 0 && (elapsed - strangeControllerLastRun) >= strangeControllerInterval) {
+                        RunStrangeController()
+                        strangeControllerLastRun := elapsed
                     }
                 }
-                barWidth := rightX - leftX
-                if (barWidth < advancedFishingThreshold) {
-                    MouseClick, left
-                    sleep 25
-                }
-            } else {
-                MouseClick, left
-            }
-            sleep 10
-        } else {
-            ; Normal detection
-            ErrorLevel := 0
-            PixelSearch, FoundX, FoundY, 757, 762, 1161, 782, barColor, 5, Fast RGB
-            if (ErrorLevel = 0) {
-            } else {
-                MouseClick, left
-            }
-        }
-        }
-        sleep 300
-        MouseMove, 1113, 342, 3
-        Sleep 700
-        /*
-        Loop {
-        PixelGetColor, color, 1112, 342, RGB
-        if (color = 0xFFFFFF) {
-        break
-        }
-        if (!toggle) {
-        Return
-        }
-        }
-        */
-        MouseClick, Left
-        sleep 300
-        cycleCount++
-    }
-}
-}
-Return
 
-;1440p
-DoMouseMove2:
-if (toggle) {
-
-    global pathingMode
-    global privateServerLink
-    global globalFailsafeTimer
-    global azertyPathing
-    global autoUnequip
-    global autoCloseChat
-    global code
-    global strangeController
-    global biomeRandomizer
-    global strangeControllerTime
-    global biomeRandomizerTime
-    global strangeControllerInterval
-    global biomeRandomizerInterval
-    global strangeControllerLastRun
-    global biomeRandomizerLastRun
-    global snowmanPathingLastRun
-    global startTick
-    global failsafeWebhook
-    global pathingWebhook
-    global hasCrafterPlugin
-    global crafterToggle
-    global autoCrafterDetection
-    global autoCrafterLastCheck
-    global autoCrafterCheckInterval
-    loopCount := 0
-    keyW := azertyPathing ? "z" : "w"
-    keyA := azertyPathing ? "q" : "a"
-    restartPathing := false
-    Loop {
-        if (!toggle) {
-            break
-        }
-
-        if (easterInterval = 0 and easterPathing) {
-            elapsed := A_TickCount - startTick
-            if ((easterPathingLastRun = 0 && elapsed >= easterPathingTime) || (easterPathingLastRun > 0 && (elapsed - easterPathingLastRun) >= easterPathingInterval)) {
-                    PixelGetColor, fishingColor, 265, 1236, RGB
-                    if (fishingColor = 0xFFFFFF) {
-                        easterPathingPending := true
-                    } else {
+                ; Snowman Pathing Toggle
+                if (snowmanPathing) {
+                    elapsed := A_TickCount - startTick
+                    if ((snowmanPathingLastRun = 0 && elapsed >= snowmanPathingTime) || (snowmanPathingLastRun > 0 && (elapsed - snowmanPathingLastRun) >= snowmanPathingInterval)) {
                         Send, {Esc}
                         Sleep, 650
                         Send, R
@@ -5664,786 +4956,1408 @@ if (toggle) {
                         Send, {Enter}
                         sleep 2600
 
-                        RunEasterPathing()
-                        easterPathingLastRun := elapsed
+                        if (snowmanPathingWebhook) {
+                            try SendWebhook(":snowman: Starting snowman pathing...", "16636040")
+                        }
+                        RunSnowmanPathing()
+                        snowmanPathingLastRun := elapsed
 
+                        restartPathing := true
                         continue
                     }
-            }
-        }
-        Else
-        {
-        ; SC Toggle
-        if (strangeController) {
-            elapsed := A_TickCount - startTick
-            if (strangeControllerLastRun = 0 && elapsed >= strangeControllerTime) {
-                RunStrangeController()
-                strangeControllerLastRun := elapsed
-            } else if (strangeControllerLastRun > 0 && (elapsed - strangeControllerLastRun) >= strangeControllerInterval) {
-                RunStrangeController()
-                strangeControllerLastRun := elapsed
-            }
-        }
-
-        ; Snowman Pathing Toggle
-        if (snowmanPathing) {
-            elapsed := A_TickCount - startTick
-            if ((snowmanPathingLastRun = 0 && elapsed >= snowmanPathingTime) || (snowmanPathingLastRun > 0 && (elapsed - snowmanPathingLastRun) >= snowmanPathingInterval)) {
-                Send, {Esc}
-                Sleep, 650
-                Send, R
-                Sleep, 650
-                Send, {Enter}
-                sleep 2600
-
-                if (snowmanPathingWebhook) {
-                    try SendWebhook(":snowman: Starting snowman pathing...", "16636040")
                 }
-                RunSnowmanPathing()
-                snowmanPathingLastRun := elapsed
 
-                restartPathing := true
-                continue
-            }
-        }
+                if (easterPathing) {
+                    elapsed := A_TickCount - startTick
+                    if ((easterPathingLastRun = 0 && elapsed >= easterPathingTime) || (easterPathingLastRun > 0 && (elapsed - easterPathingLastRun) >= easterPathingInterval)) {
+                        if (loopCount > maxLoopCount || restartPathing) {
+                            easterPathingSkipFishing := true
+                        } else {
+                            PixelGetColor, fishingColor, 201, 924, RGB
+                            if (fishingColor = 0xFFFFFF) {
+                                easterPathingPending := true
+                            } else {
+                                Send, {Esc}
+                                Sleep, 650
+                                Send, R
+                                Sleep, 650
+                                Send, {Enter}
+                                sleep 2600
 
-        if (easterPathing) {
-            elapsed := A_TickCount - startTick
-            if ((easterPathingLastRun = 0 && elapsed >= easterPathingTime) || (easterPathingLastRun > 0 && (elapsed - easterPathingLastRun) >= easterPathingInterval)) {
+                                RunEasterPathing()
+                                easterPathingLastRun := elapsed
+
+                                restartPathing := true
+                                continue
+                            }
+                        }
+                    }
+                }
+
+                ; BR Toggle
+                if (biomeRandomizer) {
+                    elapsed := A_TickCount - startTick
+                    if (biomeRandomizerLastRun = 0 && elapsed >= biomeRandomizerTime) {
+                        RunBiomeRandomizer()
+                        biomeRandomizerLastRun := elapsed
+                    } else if (biomeRandomizerLastRun > 0 && (elapsed - biomeRandomizerLastRun) >= biomeRandomizerInterval) {
+                        RunBiomeRandomizer()
+                        biomeRandomizerLastRun := elapsed
+                    }
+                }
+
+                ; Auto Crafter Detection (copy and pasted, need to change the coords)
+                if (hasCrafterPlugin && crafterToggle && autoCrafterDetection) {
+                    currentTime := A_TickCount
+                    if (currentTime - autoCrafterLastCheck >= autoCrafterCheckInterval) {
+                        autoCrafterLastCheck := currentTime
+                        PixelSearch, Px, Py, 2203, 959, 2203, 959, 0x6eb4ff, 3, RGB
+                        if (!ErrorLevel) {
+                            RunAutoCrafter()
+                        }
+                    }
+                }
+
+                ; More snowman pathing
+                loopCount++
                 if (loopCount > maxLoopCount || restartPathing) {
-                    easterPathingSkipFishing := true
-                } else {
-                    PixelGetColor, fishingColor, 265, 1236, RGB
-                    if (fishingColor = 0xFFFFFF) {
-                        easterPathingPending := true
-                    } else {
-                        Send, {Esc}
-                        Sleep, 650
-                        Send, R
-                        Sleep, 650
-                        Send, {Enter}
-                        sleep 2600
+                    restartPathing := false
 
-                        RunEasterPathing()
-                        easterPathingLastRun := elapsed
+                    if (snowmanPathing) {
+                        Sleep, 2000
 
-                        restartPathing := true
-                        continue
                     }
-                }
-            }
-        }
 
-        ; BR Toggle
-        if (biomeRandomizer) {
-            elapsed := A_TickCount - startTick
-            if (biomeRandomizerLastRun = 0 && elapsed >= biomeRandomizerTime) {
-                RunBiomeRandomizer()
-                biomeRandomizerLastRun := elapsed
-            } else if (biomeRandomizerLastRun > 0 && (elapsed - biomeRandomizerLastRun) >= biomeRandomizerInterval) {
-                RunBiomeRandomizer()
-                biomeRandomizerLastRun := elapsed
-            }
-        }
-
-        ; Auto Crafter Detection
-        if (hasCrafterPlugin && crafterToggle && autoCrafterDetection) {
-            currentTime := A_TickCount
-            if (currentTime - autoCrafterLastCheck >= autoCrafterCheckInterval) {
-                autoCrafterLastCheck := currentTime
-                PixelSearch, Px, Py, 2203, 959, 2203, 959, 0x6eb4ff, 3, RGB
-                if (!ErrorLevel) {
-                    RunAutoCrafter()
-                }
-            }
-        }
-
-        ; More snowman pathing
-        loopCount++
-        if (loopCount > maxLoopCount || restartPathing) {
-            restartPathing := false
-
-            if (snowmanPathing) {
-            Sleep, 2000
-
-        }
-
-            if (pathingWebhook) {
-                try SendWebhook(":moneybag: Starting Auto-Sell Pathing...", "16636040")
-            }
-
-            if (autoUnequip) {
-            MouseMove, 41, 538, 3
-            sleep 300
-            Click, Left
-            sleep 300
-            MouseMove, 1089, 575, 3
-            sleep 300
-            Click, Left
-            sleep 300
-            MouseMove, 835, 845, 3
-            sleep 300
-            Click, Left
-            sleep 1200
-            Click, Left
-            sleep 300
-            MouseMove, 1882, 395, 3
-            sleep 300
-            Click, Left
-            sleep 300
-        }
-        if (autoCloseChat) {
-            sleep 300
-            Send {/}
-            sleep 300
-            MouseMove, 151, 38, 3
-            sleep 300
-            MouseClick, Left
-            sleep 300
-        }
-        sleep 500
-        Send, {Esc}
-        sleep 650
-        Send, {r}
-        sleep 650
-        Send, {Enter}
-        sleep 2600
-        MouseMove, 52, 621, 3
-        sleep 220
-        Click, Left
-        sleep 220
-        MouseMove, 525, 158, 3
-        sleep 220
-        Click, Left
-        sleep 220
-		Loop, 80
-            {
-            Click, WheelUp
-            sleep 25
-        }
-		sleep 500
-		Loop, 35
-            {
-            Click, WheelDown
-            sleep 25
-        }
-		sleep 300
-
-        if (pathingMode = "Non Vip Pathing") {
-            ; Non VIP Pathing
-            Send, {%keyW% Down}
-            Send, {%keyA% Down}
-            sleep 5190
-            Send, {%keyW% Up}
-            sleep 800
-            Send {%keyA% Up}
-            sleep 200
-            Send {%keyW% Down}
-            sleep 550
-            Send {%keyW% Up}
-            sleep 300
-            Send {d Down}
-            sleep 240
-            Send {d Up}
-            sleep 150
-            Send {%keyW% Down}
-            sleep 1450
-            Send {%keyW% Up}
-            sleep 300
-            Send {s Down}
-            sleep 300
-            Send {s Up}
-            sleep 300
-            Send {Space Down}
-            sleep 25
-            Send {%keyW% Down}
-            sleep 1100
-            Send {Space Up}
-            sleep 520
-            Send {%keyW% Up}
-            sleep 300
-            Send {e Down}
-            sleep 300
-            Send {e Up}
-            sleep 300
-            MouseMove, 1308, 1073, 3
-            sleep 50
-            MouseClick, Left
-            sleep 50
-            MouseClick, Left
-            sleep 200
-            MouseMove, 1289, 1264, 3
-            sleep 200
-            MouseClick, Left
-            sleep 800
-            loopCount := 0
-
-            while (loopCount < fishingLoopCount) {
-                MouseMove, 1117, 550, 3
-                sleep 200
-                MouseClick, Left
-                sleep 200
-                if (sellAllToggle) {
-                    MouseMove, 904, 1080, 3
-                } else {
-                    MouseMove, 700, 1078, 3
-                }
-                sleep 200
-                MouseClick, Left
-                sleep 300
-                MouseMove, 1002, 831, 3
-                sleep 200
-                MouseClick, Left
-                sleep 1000
-                loopCount++
-                PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
-                if (ErrorLevel = 1) {
-                    break
-                }
-            }
-
-            MouseMove, 1958, 361, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-            Send, {%keyA% Down}
-            sleep 1400
-            Send, {%keyA% Up}
-            sleep 75
-            Send, {%keyW% Down}
-            sleep 3300
-            Send, {%keyW% Up}
-            loopCount := 0
-        } else if (pathingMode = "Vip Pathing") {
-            ; VIP Pathing
-            Send, {%keyW% Down}
-            Send, {%keyA% Down}
-            sleep 4150
-            Send, {%keyW% Up}
-            sleep 600
-            Send {%keyA% Up}
-            sleep 200
-            Send {%keyW% Down}
-            sleep 400
-            Send {%keyW% Up}
-            sleep 300
-            Send {d Down}
-            sleep 180
-            Send {d Up}
-            sleep 150
-            Send {%keyW% Down}
-            sleep 1100
-            Send {%keyW% Up}
-            sleep 300
-            Send {s Down}
-            sleep 300
-            Send {s Up}
-            sleep 300
-            Send {Space Down}
-            sleep 25
-            Send {%keyW% Down}
-            sleep 1200
-            Send {Space Up}
-            sleep 200
-            Send {%keyW% Up}
-            sleep 300
-            Send {e Down}
-            sleep 300
-            Send {e Up}
-            sleep 300
-            MouseMove, 1308, 1073, 3
-            sleep 50
-            MouseClick, Left
-            sleep 50
-            MouseClick, Left
-            sleep 200
-            MouseMove, 1289, 1264, 3
-            sleep 200
-            MouseClick, Left
-            sleep 800
-            loopCount := 0
-
-            while (loopCount < fishingLoopCount) {
-                MouseMove, 1117, 550, 3
-                sleep 200
-                MouseClick, Left
-                sleep 200
-                if (sellAllToggle) {
-                    MouseMove, 904, 1080, 3
-                } else {
-                    MouseMove, 700, 1078, 3
-                }
-                sleep 200
-                MouseClick, Left
-                sleep 300
-                MouseMove, 1002, 831, 3
-                sleep 200
-                MouseClick, Left
-                sleep 1000
-                loopCount++
-                PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
-                if (ErrorLevel = 1) {
-                    break
-                }
-            }
-
-            MouseMove, 1958, 361, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-            Send, {%keyA% Down}
-            sleep 1400
-            Send, {%keyA% Up}
-            sleep 75
-            Send, {%keyW% Down}
-            sleep 2670
-            Send, {%keyW% Up}
-            loopCount := 0
-        } else if (pathingMode = "Abyssal Pathing") {
-            ; Abyssal Pathing
-            MouseMove, 40, 541, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-            MouseMove, 1262, 447, 3
-            sleep 200
-            MouseClick, Left
-            sleep 100
-            MouseMove, 1469, 489, 3
-            sleep 100
-            MouseClick, Left
-            sleep 100
-            ClipBoard := "Abyssal Hunter"
-            sleep 100
-            Send, ^v
-            sleep 200
-            MouseMove, 1092, 579, 3
-            sleep 200
-            Loop, 100
-                {
-                Click, WheelUp
-                sleep 0
-            }
-            sleep 200
-            MouseClick, Left
-            sleep 200
-
-            ErrorLevel := 0
-            PixelSearch, px, py, 768, 835, 888, 860, 0xfc7f98, 3, Fast RGB
-            if (ErrorLevel != 0) {
-                MouseMove, 830, 845, 3
-                sleep 200
-                MouseClick, Left
-            }
-
-            sleep 200
-            MouseMove, 1883, 395, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-
-            Send, {%keyW% Down}
-            sleep 500
-            Send, {%keyA% Down}
-            sleep 2650
-            Send, {%keyW% Up}
-            sleep 600
-            Send {%keyA% Up}
-            sleep 200
-            Send {%keyW% Down}
-            sleep 500
-            Send {%keyW% Up}
-            sleep 200
-            Send {s Down}
-            sleep 120
-            Send {s Up}
-            sleep 100
-            Send {d Down}
-            sleep 280
-            Send {d Up}
-            sleep 200
-            Send {%keyA% Down}
-            sleep 50
-            Send {Space Down}
-            sleep 730
-            Send {Space Up}
-            sleep 200
-            Send {%keyA% Up}
-            sleep 100
-            Send {%keyW% Down}
-            sleep 810
-            Send {%keyW% Up}
-            sleep 150
-            Send {space Down}
-            sleep 15
-            Send {d Down}
-            sleep 150
-            Send {space Up}
-            sleep 580
-            Send {d Up}
-            sleep 100
-            Send {e Down}
-            sleep 300
-            Send {e Up}
-            sleep 300
-
-            MouseMove, 1308, 1073, 3
-            sleep 50
-            MouseClick, Left
-            sleep 50
-            MouseClick, Left
-            sleep 200
-            MouseMove, 1289, 1264, 3
-            sleep 200
-            MouseClick, Left
-            sleep 800
-            loopCount := 0
-
-            while (loopCount < fishingLoopCount) {
-                MouseMove, 1117, 550, 3
-                sleep 200
-                MouseClick, Left
-                sleep 200
-                if (sellAllToggle) {
-                    MouseMove, 904, 1080, 3
-                } else {
-                    MouseMove, 700, 1078, 3
-                }
-                sleep 200
-                MouseClick, Left
-                sleep 300
-                MouseMove, 1002, 831, 3
-                sleep 200
-                MouseClick, Left
-                sleep 1000
-                loopCount++
-                PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
-                if (ErrorLevel = 1) {
-                    break
-                }
-            }
-
-            MouseMove, 1958, 361, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-            Send, {%keyA% Down}
-            sleep 800
-            Send, {%keyA% Up}
-            sleep 100
-            Send, {%keyW% Down}
-            sleep 1760
-            Send, {%keyW% Up}
-            loopCount := 0
-
-            if (easterPathingSkipFishing) {
-                Send, {Esc}
-                Sleep, 650
-                Send, R
-                Sleep, 650
-                Send, {Enter}
-                sleep 2600
-                RunEasterPathing()
-                easterPathingLastRun := A_TickCount - startTick
-                easterPathingSkipFishing := false
-                restartPathing := true
-                continue
-            }
-        }
-    }
-        ; Fishing Minigame
-        MouseMove, 1161, 1124, 3
-        Sleep 30
-        MouseClick, Left
-        sleep 300
-        barColor := 0
-        otherBarColor := 0
-
-        ; Check for white pixel
-        startWhitePixelSearch := A_TickCount
-        if (globalFailsafeTimer = 0) {
-        globalFailsafeTimer := A_TickCount
-        }
-        fishingFailsafeRan := false
-        Loop {
-        PixelGetColor, color, 1536, 1119, RGB
-        if (color = 0xFFFFFF) {
-        MouseMove, 1263, 1177, 3
-        ; Get randomized bar color
-        Sleep 50
-        PixelGetColor, barColor, 1261, 1033, RGB
-        SetTimer, DoMouseMove2, Off
-        globalFailsafeTimer := 0
-        break
-        }
-
-        ; Auto Rejoin Failsafe
-        if (A_TickCount - globalFailsafeTimer > (autoRejoinFailsafeTime * 1000) && privateServerLink != "") {
-        PixelGetColor, checkColor, 1535, 1120, RGB
-        if (checkColor != 0xFFFFFF) {
-        Process, Close, RobloxPlayerBeta.exe
-        sleep 500
-        Run, % "powershell -NoProfile -Command ""Start-Process 'roblox://navigation/share_links?code=" code "&type=Server'"""
-        sleep 5000
-        WinActivate, ahk_exe RobloxPlayerBeta.exe
-        sleep 6000
-
-        ; Skip button
-        sleep 1000
-        MouseMove, 1280, 720, 3
-        sleep 200
-        MouseClick, Left
-        sleep 6000
-
-        ; Start button
-        sleep 1000
-        Loop {
-        ErrorLevel := 0
-        PixelSearch, px, py, 295, 1364, 445, 1311, 0x82ff95, 5, Fast RGB
-        if (ErrorLevel = 0) {
-        sleep 1000
-        MouseMove, 347, 1329, 3
-        sleep 350
-        MouseClick, Left
-        break
-        }
-        sleep 100
-        }
-
-        sleep 3000
-        restartPathing := true
-        try SendWebhook(":repeat: Auto Rejoin failsafe was triggered.", "3426654")
-        break
-        }
-        }
-
-        ; Fishing Failsafe
-        if (A_TickCount - startWhitePixelSearch > (fishingFailsafeTime * 1000) && !fishingFailsafeRan) {
-        MouseMove, 1690, 1224, 3
-        sleep 300
-        MouseClick, Left
-        sleep 300
-        MouseMove, 1523, 649, 3
-        sleep 300
-        MouseClick, Left
-        sleep 300
-        MouseMove, 1457, 491, 3
-        sleep 300
-        MouseClick, left
-        sleep 300
-        MouseMove, 1163, 1126, 3
-        sleep 300
-        MouseClick, Left
-        fishingFailsafeRan := true
-        if (failsafeWebhook) {
-            try SendWebhook(":grey_question: Fishing failsafe was triggered.", "13424349")
-        }
-        }
-
-        ; Pathing Failsafe
-        if (A_TickCount - startWhitePixelSearch > (pathingFailsafeTime * 1000)) {
-        restartPathing := true
-        if (failsafeWebhook) {
-            try SendWebhook(":feet: Pathing failsafe was triggered.", "6693139")
-        }
-        break
-        }
-
-        if (!toggle) {
-        Return
-        }
-        }
-
-        if (easterPathingPending) {
-            Send, {Esc}
-            Sleep, 650
-            Send, R
-            Sleep, 650
-            Send, {Enter}
-            sleep 2600
-            RunEasterPathing()
-            easterPathingLastRun := A_TickCount - startTick
-            easterPathingPending := false
-            restartPathing := true
-            continue
-        }
-
-        if (restartPathing) {
-        continue
-        }
-
-
-        ; PixelSearch loop
-        startTime := A_TickCount
-        Loop {
-        if (!toggle)
-        break
-        if (A_TickCount - startTime > 9000)
-        break
-
-        ; Advanced detection
-        if (advancedFishingDetection) {
-            ErrorLevel := 0
-            PixelSearch, leftX, leftY, 1043, 1033, 1519, 1033, barColor, 5, Fast RGB
-            if (ErrorLevel = 0) {
-                rightX := leftX
-                Loop {
-                    testX := rightX + 1
-                    if (testX > 1519)
-                        break
-                    PixelGetColor, testColor, %testX%, 1033, RGB
-                    if (Abs((testColor & 0xFF) - (barColor & 0xFF)) <= 10 && Abs(((testColor >> 8) & 0xFF) - ((barColor >> 8) & 0xFF)) <= 10 && Abs(((testColor >> 16) & 0xFF) - ((barColor >> 16) & 0xFF)) <= 10) {
-                        rightX := testX
-                    } else {
-                        break
+                    if (pathingWebhook) {
+                        try SendWebhook(":moneybag: Starting Auto-Sell Pathing...", "16636040")
                     }
-                }
-                barWidth := rightX - leftX
-                if (barWidth < advancedFishingThreshold) {
-                    MouseClick, left
-                    sleep 25
-                }
-            } else {
-                MouseClick, left
-            }
-        } else {
-            ; Normal detection
-            ErrorLevel := 0
-            PixelSearch, FoundX, FoundY, 1043, 1033, 1519, 1058, barColor, 5, Fast RGB
-            if (ErrorLevel = 0) {
-            } else {
-                MouseClick, left
-            }
-        }
-        }
-        sleep 300
-        MouseMove, 1457, 491, 3
-        sleep 700
-        /*
-        Loop {
-        PixelGetColor, color, 1455, 492, RGB
-        if (color = 0xFFFFFF) {
-        break
-        }
-        if (!toggle) {
-        Return
-        }
-        }
-        */
-        MouseClick, Left
-        sleep 300
-        cycleCount++
-    }
-}
-}
-Return
 
-;786p
-DoMouseMove3:
-if (toggle) {
+                    if (autoUnequip) {
+                        MouseMove, 45, 412, 3
+                        sleep 300
+                        Click, Left
+                        sleep 300
+                        MouseMove, 830, 441, 3
+                        sleep 300
+                        Click, Left
+                        sleep 300
+                        MouseMove, 634, 638, 3
+                        sleep 300
+                        Click, Left
+                        sleep 1200
+                        Click, Left
+                        sleep 300
+                        MouseMove, 1425, 303, 3
+                        sleep 300
+                        Click, Left
+                        sleep 300
+                    }
+                    if (autoCloseChat) {
+                        sleep 300
+                        Send {/}
+                        sleep 300
+                        MouseMove, 149, 40, 3
+                        sleep 300
+                        MouseClick, Left
+                        sleep 300
+                    }
 
-    global pathingMode
-    global privateServerLink
-    global globalFailsafeTimer
-    global azertyPathing
-    global autoUnequip
-    global autoCloseChat
-    global code
-    global strangeController
-    global biomeRandomizer
-    global strangeControllerTime
-    global biomeRandomizerTime
-    global strangeControllerInterval
-    global biomeRandomizerInterval
-    global strangeControllerLastRun
-    global biomeRandomizerLastRun
-    global snowmanPathingLastRun
-    global startTick
-    global failsafeWebhook
-    global pathingWebhook
-    global hasCrafterPlugin
-    global crafterToggle
-    global autoCrafterDetection
-    global autoCrafterLastCheck
-    global autoCrafterCheckInterval
-    loopCount := 0
-    keyW := azertyPathing ? "z" : "w"
-    keyA := azertyPathing ? "q" : "a"
-    restartPathing := false
-    Loop {
-        if (!toggle) {
-            break
-        }
-
-
-        if (easterInterval = 0 and easterPathing) {
-            elapsed := A_TickCount - startTick
-            if ((easterPathingLastRun = 0 && elapsed >= easterPathingTime) || (easterPathingLastRun > 0 && (elapsed - easterPathingLastRun) >= easterPathingInterval)) {
-                PixelGetColor, fishingColor, 146, 654, RGB
-                if (fishingColor = 0xFFFFFF) {
-                    easterPathingPending := true
-                } else {
                     Send, {Esc}
                     Sleep, 650
                     Send, R
                     Sleep, 650
                     Send, {Enter}
                     sleep 2600
+                    MouseMove, 47, 467, 3
+                    sleep 220
+                    Click, Left
+                    sleep 220
+                    MouseMove, 382, 126, 3
+                    sleep 220
+                    Click, Left
+                    sleep 220
+                    Loop, 80
+                    {
+                        Click, WheelUp
+                        sleep 25
+                    }
+                    sleep 500
+                    Loop, 45
+                    {
+                        Click, WheelDown
+                        sleep 25
+                    }
+                    sleep 300
 
+                    if (pathingMode = "Non Vip Pathing") {
+                        ; Non VIP Pathing
+                        Send, {%keyW% Down}
+                        Send, {%keyA% Down}
+                        sleep 5190
+                        Send, {%keyW% Up}
+                        sleep 800
+                        Send {%keyA% Up}
+                        sleep 200
+                        Send {%keyW% Down}
+                        sleep 550
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {d Down}
+                        sleep 240
+                        Send {d Up}
+                        sleep 150
+                        Send {%keyW% Down}
+                        sleep 1450
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {s Down}
+                        sleep 300
+                        Send {s Up}
+                        sleep 300
+                        Send {Space Down}
+                        sleep 25
+                        Send {%keyW% Down}
+                        sleep 1100
+                        Send {Space Up}
+                        sleep 520
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {e Down}
+                        sleep 300
+                        Send {e Up}
+                        sleep 300
+                        MouseMove, 956, 803, 3
+                        sleep 50
+                        MouseClick, Left
+                        sleep 50
+                        MouseClick, Left
+                        sleep 200
+                        MouseMove, 956, 938, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 800
+                        loopCount := 0
+
+                        while (loopCount < fishingLoopCount) {
+                            MouseMove, 828, 404, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 200
+                            if (sellAllToggle) {
+                                MouseMove, 680, 804, 3
+                            } else {
+                                MouseMove, 512, 804, 3
+                            }
+                            sleep 200
+                            MouseClick, Left
+                            sleep 300
+                            MouseMove, 801, 626, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 1000
+                            PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
+                            if (ErrorLevel = 1) {
+                                break
+                            }
+                            loopCount++
+                        }
+
+                        MouseMove, 1458, 266, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+                        Send, {%keyA% Down}
+                        sleep 1400
+                        Send, {%keyA% Up}
+                        sleep 75
+                        Send, {%keyW% Down}
+                        sleep 3300
+                        Send, {%keyW% Up}
+                        loopCount := 0
+                    } else if (pathingMode = "Vip Pathing") {
+                        ; VIP Pathing
+                        Send, {%keyW% Down}
+                        Send, {%keyA% Down}
+                        sleep 4150
+                        Send, {%keyW% Up}
+                        sleep 600
+                        Send {%keyA% Up}
+                        sleep 200
+                        Send {%keyW% Down}
+                        sleep 400
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {d Down}
+                        sleep 180
+                        Send {d Up}
+                        sleep 150
+                        Send {%keyW% Down}
+                        sleep 1100
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {s Down}
+                        sleep 300
+                        Send {s Up}
+                        sleep 300
+                        Send {Space Down}
+                        sleep 25
+                        Send {%keyW% Down}
+                        sleep 1200
+                        Send {Space Up}
+                        sleep 200
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {e Down}
+                        sleep 300
+                        Send {e Up}
+                        sleep 300
+                        MouseMove, 956, 803, 3
+                        sleep 50
+                        MouseClick, Left
+                        sleep 50
+                        MouseClick, Left
+                        sleep 200
+                        MouseMove, 956, 938, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 800
+                        loopCount := 0
+
+                        while (loopCount < fishingLoopCount) {
+                            MouseMove, 828, 404, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 200
+                            if (sellAllToggle) {
+                                MouseMove, 680, 804, 3
+                            } else {
+                                MouseMove, 512, 804, 3
+                            }
+                            sleep 200
+                            MouseClick, Left
+                            sleep 300
+                            MouseMove, 801, 626, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 1000
+                            PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
+                            if (ErrorLevel = 1) {
+                                break
+                            }
+                            loopCount++
+
+                        }
+
+                        MouseMove, 1458, 266, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+                        Send, {%keyA% Down}
+                        sleep 1400
+                        Send, {%keyA% Up}
+                        sleep 75
+                        Send, {%keyW% Down}
+                        sleep 2670
+                        Send, {%keyW% Up}
+                        loopCount := 0
+                    } else if (pathingMode = "Abyssal Pathing") {
+                        ; Abyssal Pathing
+                        MouseMove, 30, 406, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+                        MouseMove, 947, 335, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 100
+                        MouseMove, 1102, 367, 3
+                        sleep 100
+                        MouseClick, Left
+                        sleep 100
+                        ClipBoard := "Abyssal Hunter"
+                        sleep 100
+                        Send, ^v
+                        sleep 200
+                        MouseMove, 819, 434, 3
+                        sleep 200
+                        Loop, 100
+                        {
+                            Click, WheelUp
+                            sleep 0
+                        }
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+
+                        ErrorLevel := 0
+                        PixelSearch, px, py, 576, 626, 666, 645, 0xfc7f98, 3, Fast RGB
+                        if (ErrorLevel != 0) {
+                            MouseMove, 623, 634, 3
+                            sleep 200
+                            MouseClick, Left
+                        }
+
+                        sleep 200
+                        MouseMove, 1412, 296, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+
+                        Send, {%keyW% Down}
+                        sleep 500
+                        Send, {%keyA% Down}
+                        sleep 2650
+                        Send, {%keyW% Up}
+                        sleep 600
+                        Send {%keyA% Up}
+                        sleep 200
+                        Send {%keyW% Down}
+                        sleep 500
+                        Send {%keyW% Up}
+                        sleep 200
+                        Send {s Down}
+                        sleep 120
+                        Send {s Up}
+                        sleep 100
+                        Send {d Down}
+                        sleep 280
+                        Send {d Up}
+                        sleep 200
+                        Send {%keyA% Down}
+                        sleep 50
+                        Send {Space Down}
+                        sleep 730
+                        Send {Space Up}
+                        sleep 200
+                        Send {%keyA% Up}
+                        sleep 100
+                        Send {%keyW% Down}
+                        sleep 810
+                        Send {%keyW% Up}
+                        sleep 150
+                        Send {space Down}
+                        sleep 15
+                        Send {d Down}
+                        sleep 150
+                        Send {space Up}
+                        sleep 580
+                        Send {d Up}
+                        sleep 100
+                        Send {e Down}
+                        sleep 300
+                        Send {e Up}
+                        sleep 300
+
+                        MouseMove, 981, 805, 3
+                        sleep 50
+                        MouseClick, Left
+                        sleep 50
+                        MouseClick, Left
+                        sleep 200
+                        MouseMove, 967, 948, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 800
+                        loopCount := 0
+
+                        while (loopCount < fishingLoopCount) {
+                            MouseMove, 838, 413, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 200
+                            if (sellAllToggle) {
+                                MouseMove, 678, 810, 3
+                            } else {
+                                MouseMove, 525, 809, 3
+                            }
+                            sleep 200
+                            MouseClick, Left
+                            sleep 300
+                            MouseMove, 801, 626, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 1000
+                            PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
+                            if (ErrorLevel = 1) {
+                                break
+                            }
+                            loopCount++
+
+                        }
+
+                        MouseMove, 1469, 271, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+                        Send, {%keyA% Down}
+                        sleep 800
+                        Send, {%keyA% Up}
+                        sleep 100
+                        Send, {%keyW% Down}
+                        sleep 1760
+                        Send, {%keyW% Up}
+                        loopCount := 0
+
+                        if (easterPathingSkipFishing) {
+                            Send, {Esc}
+                            Sleep, 650
+                            Send, R
+                            Sleep, 650
+                            Send, {Enter}
+                            sleep 2600
+                            RunEasterPathing()
+                            easterPathingLastRun := A_TickCount - startTick
+                            easterPathingSkipFishing := false
+                            restartPathing := true
+                            continue
+                        }
+                    }
+                }
+
+                MouseMove, 862, 843, 3
+                Sleep 300
+                MouseClick, Left
+                sleep 300
+                barColor := 0
+                otherBarColor := 0
+
+                ; Check for white pixel
+                startWhitePixelSearch := A_TickCount
+                if (globalFailsafeTimer = 0) {
+                    globalFailsafeTimer := A_TickCount
+                }
+                fishingFailsafeRan := false
+                Loop {
+                    PixelGetColor, color, 1176, 836, RGB
+                    if (color = 0xFFFFFF) {
+                        MouseMove, 950, 880, 3
+                        ; Get randomized bar color
+                        Sleep 50
+                        PixelGetColor, barColor, 955, 767, RGB
+                        SetTimer, DoMouseMove, Off
+                        globalFailsafeTimer := 0
+                        break
+                    }
+
+                    ; Auto Rejoin Failsafe
+                    if (A_TickCount - globalFailsafeTimer > (autoRejoinFailsafeTime * 1000) && privateServerLink != "") {
+                        PixelGetColor, checkColor, 1175, 837, RGB
+                        if (checkColor != 0xFFFFFF) {
+                            Process, Close, RobloxPlayerBeta.exe
+                            sleep 500
+                            Run, % "powershell -NoProfile -Command ""Start-Process 'roblox://navigation/share_links?code=" code "&type=Server'"""
+                            sleep 5000
+                            WinActivate, ahk_exe RobloxPlayerBeta.exe
+                            sleep 7000
+                            MouseMove, 960, 540, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 6000
+
+                            ; Start button
+                            sleep 1000
+                            Loop {
+                                ErrorLevel := 0
+                                PixelSearch, px, py, 205, 1019, 325, 978, 0x82ff95, 5, Fast RGB
+                                if (ErrorLevel = 0) {
+                                    sleep 1000
+                                    MouseMove, 267, 1000, 3
+                                    sleep 350
+                                    MouseClick, Left
+                                    break
+                                }
+                            }
+
+                            sleep 3000
+                            restartPathing := true
+                            try SendWebhook(":repeat: Auto Rejoin failsafe was triggered.", "3426654")
+                            break
+                        }
+                    }
+
+                    ; Fishing Failsafe
+                    if (A_TickCount - startWhitePixelSearch > (fishingFailsafeTime * 1000) && !fishingFailsafeRan) {
+                        MouseMove, 1268, 941, 3
+                        sleep 300
+                        MouseClick, Left
+                        sleep 300
+                        MouseMove, 1167, 476, 3
+                        sleep 300
+                        MouseClick, Left
+                        sleep 300
+                        MouseMove, 1113, 342, 3
+                        sleep 300
+                        MouseClick, left
+                        sleep 300
+                        MouseMove, 851, 832, 3
+                        sleep 300
+                        MouseClick, Left
+                        fishingFailsafeRan := true
+                        if (failsafeWebhook) {
+                            try SendWebhook(":grey_question: Fishing failsafe was triggered.", "13424349")
+                        }
+                    }
+                    ; Pathing Failsafe
+                    if (A_TickCount - startWhitePixelSearch > (pathingFailsafeTime * 1000)) {
+                        restartPathing := true
+                        if (failsafeWebhook) {
+                            try SendWebhook(":feet: Pathing failsafe was triggered.", "6693139")
+                        }
+                        break
+                    }
+                    if (!toggle) {
+                        Return
+                    }
+                }
+
+                if (easterPathingPending) {
+                    Send, {Esc}
+                    Sleep, 650
+                    Send, R
+                    Sleep, 650
+                    Send, {Enter}
+                    sleep 2600
                     RunEasterPathing()
-                    easterPathingLastRun := elapsed
-
+                    easterPathingLastRun := A_TickCount - startTick
+                    easterPathingPending := false
                     restartPathing := true
                     continue
                 }
-            }
-        }
-        Else
-        {
 
-        ; SC Toggle
-        if (strangeController) {
-            elapsed := A_TickCount - startTick
-            if (strangeControllerLastRun = 0 && elapsed >= strangeControllerTime) {
-                RunStrangeController()
-                strangeControllerLastRun := elapsed
-            } else if (strangeControllerLastRun > 0 && (elapsed - strangeControllerLastRun) >= strangeControllerInterval) {
-                RunStrangeController()
-                strangeControllerLastRun := elapsed
-            }
-        }
-
-        ; Snowman Pathing
-        if (snowmanPathing) {
-            elapsed := A_TickCount - startTick
-            if ((snowmanPathingLastRun = 0 && elapsed >= snowmanPathingTime) || (snowmanPathingLastRun > 0 && (elapsed - snowmanPathingLastRun) >= snowmanPathingInterval)) {
-                if (snowmanPathingWebhook) {
-                    try SendWebhook(":moneybag: Resetting character after snowman pathing...", "16636040")
+                if (restartPathing) {
+                    continue
                 }
-                Send, {Esc}
-                Sleep, 650
-                Send, R
-                Sleep, 650
-                Send, {Enter}
-                sleep 2600
 
-                if (snowmanPathingWebhook) {
-                    try SendWebhook(":snowman: Starting snowman pathing...", "16636040")
+                ; PixelSearch loop
+                startTime := A_TickCount
+                Loop {
+                    if (!toggle)
+                        break
+                    if (A_TickCount - startTime > 9000)
+                        break
+
+                    ; Advanced detection
+                    if (advancedFishingDetection) {
+                        ErrorLevel := 0
+                        PixelSearch, leftX, leftY, 757, 767, 1161, 767, barColor, 5, Fast RGB
+                        if (ErrorLevel = 0) {
+                            rightX := leftX
+                            Loop {
+                                testX := rightX + 1
+                                if (testX > 1161)
+                                    break
+                                PixelGetColor, testColor, %testX%, 767, RGB
+                                if (Abs((testColor & 0xFF) - (barColor & 0xFF)) <= 10 && Abs(((testColor >> 8) & 0xFF) - ((barColor >> 8) & 0xFF)) <= 10 && Abs(((testColor >> 16) & 0xFF) - ((barColor >> 16) & 0xFF)) <= 10) {
+                                    rightX := testX
+                                } else {
+                                    break
+                                }
+                            }
+                            barWidth := rightX - leftX
+                            if (barWidth < advancedFishingThreshold) {
+                                MouseClick, left
+                                sleep 25
+                            }
+                        } else {
+                            MouseClick, left
+                        }
+                        sleep 10
+                    } else {
+                        ; Normal detection
+                        ErrorLevel := 0
+                        PixelSearch, FoundX, FoundY, 757, 762, 1161, 782, barColor, 5, Fast RGB
+                        if (ErrorLevel = 0) {
+                        } else {
+                            MouseClick, left
+                        }
+                    }
                 }
-                RunSnowmanPathing()
-                snowmanPathingLastRun := elapsed
-
-                restartPathing := true
-                continue
+                sleep 300
+                MouseMove, 1113, 342, 3
+                Sleep 700
+                /*
+                Loop {
+                PixelGetColor, color, 1112, 342, RGB
+                if (color = 0xFFFFFF) {
+                break
+                }
+                if (!toggle) {
+                Return
+                }
+                }
+                */
+                MouseClick, Left
+                sleep 300
+                cycleCount++
             }
         }
+    }
+Return
 
-        if (easterPathing) {
-            elapsed := A_TickCount - startTick
-            if ((easterPathingLastRun = 0 && elapsed >= easterPathingTime) || (easterPathingLastRun > 0 && (elapsed - easterPathingLastRun) >= easterPathingInterval)) {
+;1440p
+DoMouseMove2:
+    if (toggle) {
+
+        global pathingMode
+        global privateServerLink
+        global globalFailsafeTimer
+        global azertyPathing
+        global autoUnequip
+        global autoCloseChat
+        global code
+        global strangeController
+        global biomeRandomizer
+        global strangeControllerTime
+        global biomeRandomizerTime
+        global strangeControllerInterval
+        global biomeRandomizerInterval
+        global strangeControllerLastRun
+        global biomeRandomizerLastRun
+        global snowmanPathingLastRun
+        global startTick
+        global failsafeWebhook
+        global pathingWebhook
+        global hasCrafterPlugin
+        global crafterToggle
+        global autoCrafterDetection
+        global autoCrafterLastCheck
+        global autoCrafterCheckInterval
+        loopCount := 0
+        keyW := azertyPathing ? "z" : "w"
+        keyA := azertyPathing ? "q" : "a"
+        restartPathing := false
+        Loop {
+            if (!toggle) {
+                break
+            }
+
+            if (easterInterval = 0 and easterPathing) {
+                elapsed := A_TickCount - startTick
+                if ((easterPathingLastRun = 0 && elapsed >= easterPathingTime) || (easterPathingLastRun > 0 && (elapsed - easterPathingLastRun) >= easterPathingInterval)) {
+                    PixelGetColor, fishingColor, 265, 1236, RGB
+                    if (fishingColor = 0xFFFFFF) {
+                        easterPathingPending := true
+                    } else {
+                        Send, {Esc}
+                        Sleep, 650
+                        Send, R
+                        Sleep, 650
+                        Send, {Enter}
+                        sleep 2600
+
+                        RunEasterPathing()
+                        easterPathingLastRun := elapsed
+
+                        continue
+                    }
+                }
+            }
+            Else
+            {
+                ; SC Toggle
+                if (strangeController) {
+                    elapsed := A_TickCount - startTick
+                    if (strangeControllerLastRun = 0 && elapsed >= strangeControllerTime) {
+                        RunStrangeController()
+                        strangeControllerLastRun := elapsed
+                    } else if (strangeControllerLastRun > 0 && (elapsed - strangeControllerLastRun) >= strangeControllerInterval) {
+                        RunStrangeController()
+                        strangeControllerLastRun := elapsed
+                    }
+                }
+
+                ; Snowman Pathing Toggle
+                if (snowmanPathing) {
+                    elapsed := A_TickCount - startTick
+                    if ((snowmanPathingLastRun = 0 && elapsed >= snowmanPathingTime) || (snowmanPathingLastRun > 0 && (elapsed - snowmanPathingLastRun) >= snowmanPathingInterval)) {
+                        Send, {Esc}
+                        Sleep, 650
+                        Send, R
+                        Sleep, 650
+                        Send, {Enter}
+                        sleep 2600
+
+                        if (snowmanPathingWebhook) {
+                            try SendWebhook(":snowman: Starting snowman pathing...", "16636040")
+                        }
+                        RunSnowmanPathing()
+                        snowmanPathingLastRun := elapsed
+
+                        restartPathing := true
+                        continue
+                    }
+                }
+
+                if (easterPathing) {
+                    elapsed := A_TickCount - startTick
+                    if ((easterPathingLastRun = 0 && elapsed >= easterPathingTime) || (easterPathingLastRun > 0 && (elapsed - easterPathingLastRun) >= easterPathingInterval)) {
+                        if (loopCount > maxLoopCount || restartPathing) {
+                            easterPathingSkipFishing := true
+                        } else {
+                            PixelGetColor, fishingColor, 265, 1236, RGB
+                            if (fishingColor = 0xFFFFFF) {
+                                easterPathingPending := true
+                            } else {
+                                Send, {Esc}
+                                Sleep, 650
+                                Send, R
+                                Sleep, 650
+                                Send, {Enter}
+                                sleep 2600
+
+                                RunEasterPathing()
+                                easterPathingLastRun := elapsed
+
+                                restartPathing := true
+                                continue
+                            }
+                        }
+                    }
+                }
+
+                ; BR Toggle
+                if (biomeRandomizer) {
+                    elapsed := A_TickCount - startTick
+                    if (biomeRandomizerLastRun = 0 && elapsed >= biomeRandomizerTime) {
+                        RunBiomeRandomizer()
+                        biomeRandomizerLastRun := elapsed
+                    } else if (biomeRandomizerLastRun > 0 && (elapsed - biomeRandomizerLastRun) >= biomeRandomizerInterval) {
+                        RunBiomeRandomizer()
+                        biomeRandomizerLastRun := elapsed
+                    }
+                }
+
+                ; Auto Crafter Detection
+                if (hasCrafterPlugin && crafterToggle && autoCrafterDetection) {
+                    currentTime := A_TickCount
+                    if (currentTime - autoCrafterLastCheck >= autoCrafterCheckInterval) {
+                        autoCrafterLastCheck := currentTime
+                        PixelSearch, Px, Py, 2203, 959, 2203, 959, 0x6eb4ff, 3, RGB
+                        if (!ErrorLevel) {
+                            RunAutoCrafter()
+                        }
+                    }
+                }
+
+                ; More snowman pathing
+                loopCount++
                 if (loopCount > maxLoopCount || restartPathing) {
-                    easterPathingSkipFishing := true
-                } else {
+                    restartPathing := false
+
+                    if (snowmanPathing) {
+                        Sleep, 2000
+
+                    }
+
+                    if (pathingWebhook) {
+                        try SendWebhook(":moneybag: Starting Auto-Sell Pathing...", "16636040")
+                    }
+
+                    if (autoUnequip) {
+                        MouseMove, 41, 538, 3
+                        sleep 300
+                        Click, Left
+                        sleep 300
+                        MouseMove, 1089, 575, 3
+                        sleep 300
+                        Click, Left
+                        sleep 300
+                        MouseMove, 835, 845, 3
+                        sleep 300
+                        Click, Left
+                        sleep 1200
+                        Click, Left
+                        sleep 300
+                        MouseMove, 1882, 395, 3
+                        sleep 300
+                        Click, Left
+                        sleep 300
+                    }
+                    if (autoCloseChat) {
+                        sleep 300
+                        Send {/}
+                        sleep 300
+                        MouseMove, 151, 38, 3
+                        sleep 300
+                        MouseClick, Left
+                        sleep 300
+                    }
+                    sleep 500
+                    Send, {Esc}
+                    sleep 650
+                    Send, {r}
+                    sleep 650
+                    Send, {Enter}
+                    sleep 2600
+                    MouseMove, 52, 621, 3
+                    sleep 220
+                    Click, Left
+                    sleep 220
+                    MouseMove, 525, 158, 3
+                    sleep 220
+                    Click, Left
+                    sleep 220
+                    Loop, 80
+                    {
+                        Click, WheelUp
+                        sleep 25
+                    }
+                    sleep 500
+                    Loop, 35
+                    {
+                        Click, WheelDown
+                        sleep 25
+                    }
+                    sleep 300
+
+                    if (pathingMode = "Non Vip Pathing") {
+                        ; Non VIP Pathing
+                        Send, {%keyW% Down}
+                        Send, {%keyA% Down}
+                        sleep 5190
+                        Send, {%keyW% Up}
+                        sleep 800
+                        Send {%keyA% Up}
+                        sleep 200
+                        Send {%keyW% Down}
+                        sleep 550
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {d Down}
+                        sleep 240
+                        Send {d Up}
+                        sleep 150
+                        Send {%keyW% Down}
+                        sleep 1450
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {s Down}
+                        sleep 300
+                        Send {s Up}
+                        sleep 300
+                        Send {Space Down}
+                        sleep 25
+                        Send {%keyW% Down}
+                        sleep 1100
+                        Send {Space Up}
+                        sleep 520
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {e Down}
+                        sleep 300
+                        Send {e Up}
+                        sleep 300
+                        MouseMove, 1308, 1073, 3
+                        sleep 50
+                        MouseClick, Left
+                        sleep 50
+                        MouseClick, Left
+                        sleep 200
+                        MouseMove, 1289, 1264, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 800
+                        loopCount := 0
+
+                        while (loopCount < fishingLoopCount) {
+                            MouseMove, 1117, 550, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 200
+                            if (sellAllToggle) {
+                                MouseMove, 904, 1080, 3
+                            } else {
+                                MouseMove, 700, 1078, 3
+                            }
+                            sleep 200
+                            MouseClick, Left
+                            sleep 300
+                            MouseMove, 1002, 831, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 1000
+                            loopCount++
+                            PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
+                            if (ErrorLevel = 1) {
+                                break
+                            }
+                        }
+
+                        MouseMove, 1958, 361, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+                        Send, {%keyA% Down}
+                        sleep 1400
+                        Send, {%keyA% Up}
+                        sleep 75
+                        Send, {%keyW% Down}
+                        sleep 3300
+                        Send, {%keyW% Up}
+                        loopCount := 0
+                    } else if (pathingMode = "Vip Pathing") {
+                        ; VIP Pathing
+                        Send, {%keyW% Down}
+                        Send, {%keyA% Down}
+                        sleep 4150
+                        Send, {%keyW% Up}
+                        sleep 600
+                        Send {%keyA% Up}
+                        sleep 200
+                        Send {%keyW% Down}
+                        sleep 400
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {d Down}
+                        sleep 180
+                        Send {d Up}
+                        sleep 150
+                        Send {%keyW% Down}
+                        sleep 1100
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {s Down}
+                        sleep 300
+                        Send {s Up}
+                        sleep 300
+                        Send {Space Down}
+                        sleep 25
+                        Send {%keyW% Down}
+                        sleep 1200
+                        Send {Space Up}
+                        sleep 200
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {e Down}
+                        sleep 300
+                        Send {e Up}
+                        sleep 300
+                        MouseMove, 1308, 1073, 3
+                        sleep 50
+                        MouseClick, Left
+                        sleep 50
+                        MouseClick, Left
+                        sleep 200
+                        MouseMove, 1289, 1264, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 800
+                        loopCount := 0
+
+                        while (loopCount < fishingLoopCount) {
+                            MouseMove, 1117, 550, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 200
+                            if (sellAllToggle) {
+                                MouseMove, 904, 1080, 3
+                            } else {
+                                MouseMove, 700, 1078, 3
+                            }
+                            sleep 200
+                            MouseClick, Left
+                            sleep 300
+                            MouseMove, 1002, 831, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 1000
+                            loopCount++
+                            PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
+                            if (ErrorLevel = 1) {
+                                break
+                            }
+                        }
+
+                        MouseMove, 1958, 361, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+                        Send, {%keyA% Down}
+                        sleep 1400
+                        Send, {%keyA% Up}
+                        sleep 75
+                        Send, {%keyW% Down}
+                        sleep 2670
+                        Send, {%keyW% Up}
+                        loopCount := 0
+                    } else if (pathingMode = "Abyssal Pathing") {
+                        ; Abyssal Pathing
+                        MouseMove, 40, 541, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+                        MouseMove, 1262, 447, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 100
+                        MouseMove, 1469, 489, 3
+                        sleep 100
+                        MouseClick, Left
+                        sleep 100
+                        ClipBoard := "Abyssal Hunter"
+                        sleep 100
+                        Send, ^v
+                        sleep 200
+                        MouseMove, 1092, 579, 3
+                        sleep 200
+                        Loop, 100
+                        {
+                            Click, WheelUp
+                            sleep 0
+                        }
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+
+                        ErrorLevel := 0
+                        PixelSearch, px, py, 768, 835, 888, 860, 0xfc7f98, 3, Fast RGB
+                        if (ErrorLevel != 0) {
+                            MouseMove, 830, 845, 3
+                            sleep 200
+                            MouseClick, Left
+                        }
+
+                        sleep 200
+                        MouseMove, 1883, 395, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+
+                        Send, {%keyW% Down}
+                        sleep 500
+                        Send, {%keyA% Down}
+                        sleep 2650
+                        Send, {%keyW% Up}
+                        sleep 600
+                        Send {%keyA% Up}
+                        sleep 200
+                        Send {%keyW% Down}
+                        sleep 500
+                        Send {%keyW% Up}
+                        sleep 200
+                        Send {s Down}
+                        sleep 120
+                        Send {s Up}
+                        sleep 100
+                        Send {d Down}
+                        sleep 280
+                        Send {d Up}
+                        sleep 200
+                        Send {%keyA% Down}
+                        sleep 50
+                        Send {Space Down}
+                        sleep 730
+                        Send {Space Up}
+                        sleep 200
+                        Send {%keyA% Up}
+                        sleep 100
+                        Send {%keyW% Down}
+                        sleep 810
+                        Send {%keyW% Up}
+                        sleep 150
+                        Send {space Down}
+                        sleep 15
+                        Send {d Down}
+                        sleep 150
+                        Send {space Up}
+                        sleep 580
+                        Send {d Up}
+                        sleep 100
+                        Send {e Down}
+                        sleep 300
+                        Send {e Up}
+                        sleep 300
+
+                        MouseMove, 1308, 1073, 3
+                        sleep 50
+                        MouseClick, Left
+                        sleep 50
+                        MouseClick, Left
+                        sleep 200
+                        MouseMove, 1289, 1264, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 800
+                        loopCount := 0
+
+                        while (loopCount < fishingLoopCount) {
+                            MouseMove, 1117, 550, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 200
+                            if (sellAllToggle) {
+                                MouseMove, 904, 1080, 3
+                            } else {
+                                MouseMove, 700, 1078, 3
+                            }
+                            sleep 200
+                            MouseClick, Left
+                            sleep 300
+                            MouseMove, 1002, 831, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 1000
+                            loopCount++
+                            PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
+                            if (ErrorLevel = 1) {
+                                break
+                            }
+                        }
+
+                        MouseMove, 1958, 361, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+                        Send, {%keyA% Down}
+                        sleep 800
+                        Send, {%keyA% Up}
+                        sleep 100
+                        Send, {%keyW% Down}
+                        sleep 1760
+                        Send, {%keyW% Up}
+                        loopCount := 0
+
+                        if (easterPathingSkipFishing) {
+                            Send, {Esc}
+                            Sleep, 650
+                            Send, R
+                            Sleep, 650
+                            Send, {Enter}
+                            sleep 2600
+                            RunEasterPathing()
+                            easterPathingLastRun := A_TickCount - startTick
+                            easterPathingSkipFishing := false
+                            restartPathing := true
+                            continue
+                        }
+                    }
+                }
+                ; Fishing Minigame
+                MouseMove, 1161, 1124, 3
+                Sleep 30
+                MouseClick, Left
+                sleep 300
+                barColor := 0
+                otherBarColor := 0
+
+                ; Check for white pixel
+                startWhitePixelSearch := A_TickCount
+                if (globalFailsafeTimer = 0) {
+                    globalFailsafeTimer := A_TickCount
+                }
+                fishingFailsafeRan := false
+                Loop {
+                    PixelGetColor, color, 1536, 1119, RGB
+                    if (color = 0xFFFFFF) {
+                        MouseMove, 1263, 1177, 3
+                        ; Get randomized bar color
+                        Sleep 50
+                        PixelGetColor, barColor, 1261, 1033, RGB
+                        SetTimer, DoMouseMove2, Off
+                        globalFailsafeTimer := 0
+                        break
+                    }
+
+                    ; Auto Rejoin Failsafe
+                    if (A_TickCount - globalFailsafeTimer > (autoRejoinFailsafeTime * 1000) && privateServerLink != "") {
+                        PixelGetColor, checkColor, 1535, 1120, RGB
+                        if (checkColor != 0xFFFFFF) {
+                            Process, Close, RobloxPlayerBeta.exe
+                            sleep 500
+                            Run, % "powershell -NoProfile -Command ""Start-Process 'roblox://navigation/share_links?code=" code "&type=Server'"""
+                            sleep 5000
+                            WinActivate, ahk_exe RobloxPlayerBeta.exe
+                            sleep 6000
+
+                            ; Skip button
+                            sleep 1000
+                            MouseMove, 1280, 720, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 6000
+
+                            ; Start button
+                            sleep 1000
+                            Loop {
+                                ErrorLevel := 0
+                                PixelSearch, px, py, 295, 1364, 445, 1311, 0x82ff95, 5, Fast RGB
+                                if (ErrorLevel = 0) {
+                                    sleep 1000
+                                    MouseMove, 347, 1329, 3
+                                    sleep 350
+                                    MouseClick, Left
+                                    break
+                                }
+                                sleep 100
+                            }
+
+                            sleep 3000
+                            restartPathing := true
+                            try SendWebhook(":repeat: Auto Rejoin failsafe was triggered.", "3426654")
+                            break
+                        }
+                    }
+
+                    ; Fishing Failsafe
+                    if (A_TickCount - startWhitePixelSearch > (fishingFailsafeTime * 1000) && !fishingFailsafeRan) {
+                        MouseMove, 1690, 1224, 3
+                        sleep 300
+                        MouseClick, Left
+                        sleep 300
+                        MouseMove, 1523, 649, 3
+                        sleep 300
+                        MouseClick, Left
+                        sleep 300
+                        MouseMove, 1457, 491, 3
+                        sleep 300
+                        MouseClick, left
+                        sleep 300
+                        MouseMove, 1163, 1126, 3
+                        sleep 300
+                        MouseClick, Left
+                        fishingFailsafeRan := true
+                        if (failsafeWebhook) {
+                            try SendWebhook(":grey_question: Fishing failsafe was triggered.", "13424349")
+                        }
+                    }
+
+                    ; Pathing Failsafe
+                    if (A_TickCount - startWhitePixelSearch > (pathingFailsafeTime * 1000)) {
+                        restartPathing := true
+                        if (failsafeWebhook) {
+                            try SendWebhook(":feet: Pathing failsafe was triggered.", "6693139")
+                        }
+                        break
+                    }
+
+                    if (!toggle) {
+                        Return
+                    }
+                }
+
+                if (easterPathingPending) {
+                    Send, {Esc}
+                    Sleep, 650
+                    Send, R
+                    Sleep, 650
+                    Send, {Enter}
+                    sleep 2600
+                    RunEasterPathing()
+                    easterPathingLastRun := A_TickCount - startTick
+                    easterPathingPending := false
+                    restartPathing := true
+                    continue
+                }
+
+                if (restartPathing) {
+                    continue
+                }
+
+                ; PixelSearch loop
+                startTime := A_TickCount
+                Loop {
+                    if (!toggle)
+                        break
+                    if (A_TickCount - startTime > 9000)
+                        break
+
+                    ; Advanced detection
+                    if (advancedFishingDetection) {
+                        ErrorLevel := 0
+                        PixelSearch, leftX, leftY, 1043, 1033, 1519, 1033, barColor, 5, Fast RGB
+                        if (ErrorLevel = 0) {
+                            rightX := leftX
+                            Loop {
+                                testX := rightX + 1
+                                if (testX > 1519)
+                                    break
+                                PixelGetColor, testColor, %testX%, 1033, RGB
+                                if (Abs((testColor & 0xFF) - (barColor & 0xFF)) <= 10 && Abs(((testColor >> 8) & 0xFF) - ((barColor >> 8) & 0xFF)) <= 10 && Abs(((testColor >> 16) & 0xFF) - ((barColor >> 16) & 0xFF)) <= 10) {
+                                    rightX := testX
+                                } else {
+                                    break
+                                }
+                            }
+                            barWidth := rightX - leftX
+                            if (barWidth < advancedFishingThreshold) {
+                                MouseClick, left
+                                sleep 25
+                            }
+                        } else {
+                            MouseClick, left
+                        }
+                    } else {
+                        ; Normal detection
+                        ErrorLevel := 0
+                        PixelSearch, FoundX, FoundY, 1043, 1033, 1519, 1058, barColor, 5, Fast RGB
+                        if (ErrorLevel = 0) {
+                        } else {
+                            MouseClick, left
+                        }
+                    }
+                }
+                sleep 300
+                MouseMove, 1457, 491, 3
+                sleep 700
+                /*
+                Loop {
+                PixelGetColor, color, 1455, 492, RGB
+                if (color = 0xFFFFFF) {
+                break
+                }
+                if (!toggle) {
+                Return
+                }
+                }
+                */
+                MouseClick, Left
+                sleep 300
+                cycleCount++
+            }
+        }
+    }
+Return
+
+;786p
+DoMouseMove3:
+    if (toggle) {
+
+        global pathingMode
+        global privateServerLink
+        global globalFailsafeTimer
+        global azertyPathing
+        global autoUnequip
+        global autoCloseChat
+        global code
+        global strangeController
+        global biomeRandomizer
+        global strangeControllerTime
+        global biomeRandomizerTime
+        global strangeControllerInterval
+        global biomeRandomizerInterval
+        global strangeControllerLastRun
+        global biomeRandomizerLastRun
+        global snowmanPathingLastRun
+        global startTick
+        global failsafeWebhook
+        global pathingWebhook
+        global hasCrafterPlugin
+        global crafterToggle
+        global autoCrafterDetection
+        global autoCrafterLastCheck
+        global autoCrafterCheckInterval
+        loopCount := 0
+        keyW := azertyPathing ? "z" : "w"
+        keyA := azertyPathing ? "q" : "a"
+        restartPathing := false
+        Loop {
+            if (!toggle) {
+                break
+            }
+
+            if (easterInterval = 0 and easterPathing) {
+                elapsed := A_TickCount - startTick
+                if ((easterPathingLastRun = 0 && elapsed >= easterPathingTime) || (easterPathingLastRun > 0 && (elapsed - easterPathingLastRun) >= easterPathingInterval)) {
                     PixelGetColor, fishingColor, 146, 654, RGB
                     if (fishingColor = 0xFFFFFF) {
                         easterPathingPending := true
@@ -6463,651 +6377,716 @@ if (toggle) {
                     }
                 }
             }
-        }
-
-        ; BR Toggle
-        if (biomeRandomizer) {
-            elapsed := A_TickCount - startTick
-            if (biomeRandomizerLastRun = 0 && elapsed >= biomeRandomizerTime) {
-                RunBiomeRandomizer()
-                biomeRandomizerLastRun := elapsed
-            } else if (biomeRandomizerLastRun > 0 && (elapsed - biomeRandomizerLastRun) >= biomeRandomizerInterval) {
-                RunBiomeRandomizer()
-                biomeRandomizerLastRun := elapsed
-            }
-        }
-
-        ; Auto Crafter Detection (copy and pasted, need to change the coords)
-        if (hasCrafterPlugin && crafterToggle && autoCrafterDetection) {
-            currentTime := A_TickCount
-            if (currentTime - autoCrafterLastCheck >= autoCrafterCheckInterval) {
-                autoCrafterLastCheck := currentTime
-                PixelSearch, Px, Py, 2203, 959, 2203, 959, 0x6eb4ff, 3, RGB
-                if (!ErrorLevel) {
-                    RunAutoCrafter()
-                }
-            }
-        }
-
-        ; More snowman pathing
-        loopCount++
-        if (loopCount > maxLoopCount || restartPathing) {
-            restartPathing := false
-
-            if (snowmanPathing) {
-            Sleep, 2000
-
-        }
-
-            if (pathingWebhook) {
-                try SendWebhook(":moneybag: Starting Auto-Sell Pathing...", "16636040")
-            }
-
-            if (autoUnequip) {
-            MouseMove, 38, 292, 3
-            sleep 300
-            Click, Left
-            sleep 300
-            MouseMove, 594, 314, 3
-            sleep 300
-            Click, Left
-            sleep 300
-            MouseMove, 458, 457, 3
-            sleep 300
-            Click, Left
-            sleep 1200
-            Click, Left
-            sleep 300
-            MouseMove, 1016, 218, 3
-            sleep 300
-            Click, Left
-            sleep 300
-        }
-        if (autoCloseChat) {
-            sleep 300
-            Send {/}
-            sleep 300
-            MouseMove, 151, 42, 3
-            sleep 300
-            MouseClick, Left
-            sleep 300
-        }
-        Send, {Esc}
-        Sleep, 650
-        Send, R
-        Sleep, 650
-        Send, {Enter}
-        sleep 2600
-        MouseMove, 26, 325, 3
-        sleep 220
-        Click, Left
-        sleep 220
-        MouseMove, 273, 106, 3
-        sleep 220
-        Click, Left
-        sleep 220
-		Loop, 80
+            Else
             {
-            Click, WheelUp
-            sleep 25
-        }
-		sleep 500
-		Loop, 90
-            {
-            Click, WheelDown
-            sleep 25
-        }
-		sleep 300
 
-        if (pathingMode = "Non Vip Pathing") {
-            ; Non VIP Pathing
-            Send, {%keyW% Down}
-            Send, {%keyA% Down}
-            sleep 5190
-            Send, {%keyW% Up}
-            sleep 800
-            Send {%keyA% Up}
-            sleep 200
-            Send {%keyW% Down}
-            sleep 550
-            Send {%keyW% Up}
-            sleep 300
-            Send {d Down}
-            sleep 240
-            Send {d Up}
-            sleep 150
-            Send {%keyW% Down}
-            sleep 1450
-            Send {%keyW% Up}
-            sleep 300
-            Send {s Down}
-            sleep 300
-            Send {s Up}
-            sleep 300
-            Send {Space Down}
-            sleep 25
-            Send {%keyW% Down}
-            sleep 1100
-            Send {Space Up}
-            sleep 520
-            Send {%keyW% Up}
-            sleep 300
-            Send {e Down}
-            sleep 300
-            Send {e Up}
-            sleep 300
-            MouseMove, 682, 563, 3
-            sleep 50
-            MouseClick, Left
-            sleep 50
-            MouseClick, Left
-            sleep 200
-            MouseMove, 682, 667, 3
-            sleep 200
-            MouseClick, Left
-            sleep 800
-            loopCount := 0
-
-            while (loopCount < fishingLoopCount) {
-                MouseMove, 586, 287, 3
-                sleep 200
-                MouseClick, Left
-                sleep 200
-                if (sellAllToggle) {
-                    MouseMove, 486, 570, 3
-                } else {
-                    MouseMove, 365, 570, 3
+                ; SC Toggle
+                if (strangeController) {
+                    elapsed := A_TickCount - startTick
+                    if (strangeControllerLastRun = 0 && elapsed >= strangeControllerTime) {
+                        RunStrangeController()
+                        strangeControllerLastRun := elapsed
+                    } else if (strangeControllerLastRun > 0 && (elapsed - strangeControllerLastRun) >= strangeControllerInterval) {
+                        RunStrangeController()
+                        strangeControllerLastRun := elapsed
+                    }
                 }
-                sleep 200
+
+                ; Snowman Pathing
+                if (snowmanPathing) {
+                    elapsed := A_TickCount - startTick
+                    if ((snowmanPathingLastRun = 0 && elapsed >= snowmanPathingTime) || (snowmanPathingLastRun > 0 && (elapsed - snowmanPathingLastRun) >= snowmanPathingInterval)) {
+                        if (snowmanPathingWebhook) {
+                            try SendWebhook(":moneybag: Resetting character after snowman pathing...", "16636040")
+                        }
+                        Send, {Esc}
+                        Sleep, 650
+                        Send, R
+                        Sleep, 650
+                        Send, {Enter}
+                        sleep 2600
+
+                        if (snowmanPathingWebhook) {
+                            try SendWebhook(":snowman: Starting snowman pathing...", "16636040")
+                        }
+                        RunSnowmanPathing()
+                        snowmanPathingLastRun := elapsed
+
+                        restartPathing := true
+                        continue
+                    }
+                }
+
+                if (easterPathing) {
+                    elapsed := A_TickCount - startTick
+                    if ((easterPathingLastRun = 0 && elapsed >= easterPathingTime) || (easterPathingLastRun > 0 && (elapsed - easterPathingLastRun) >= easterPathingInterval)) {
+                        if (loopCount > maxLoopCount || restartPathing) {
+                            easterPathingSkipFishing := true
+                        } else {
+                            PixelGetColor, fishingColor, 146, 654, RGB
+                            if (fishingColor = 0xFFFFFF) {
+                                easterPathingPending := true
+                            } else {
+                                Send, {Esc}
+                                Sleep, 650
+                                Send, R
+                                Sleep, 650
+                                Send, {Enter}
+                                sleep 2600
+
+                                RunEasterPathing()
+                                easterPathingLastRun := elapsed
+
+                                restartPathing := true
+                                continue
+                            }
+                        }
+                    }
+                }
+
+                ; BR Toggle
+                if (biomeRandomizer) {
+                    elapsed := A_TickCount - startTick
+                    if (biomeRandomizerLastRun = 0 && elapsed >= biomeRandomizerTime) {
+                        RunBiomeRandomizer()
+                        biomeRandomizerLastRun := elapsed
+                    } else if (biomeRandomizerLastRun > 0 && (elapsed - biomeRandomizerLastRun) >= biomeRandomizerInterval) {
+                        RunBiomeRandomizer()
+                        biomeRandomizerLastRun := elapsed
+                    }
+                }
+
+                ; Auto Crafter Detection (copy and pasted, need to change the coords)
+                if (hasCrafterPlugin && crafterToggle && autoCrafterDetection) {
+                    currentTime := A_TickCount
+                    if (currentTime - autoCrafterLastCheck >= autoCrafterCheckInterval) {
+                        autoCrafterLastCheck := currentTime
+                        PixelSearch, Px, Py, 2203, 959, 2203, 959, 0x6eb4ff, 3, RGB
+                        if (!ErrorLevel) {
+                            RunAutoCrafter()
+                        }
+                    }
+                }
+
+                ; More snowman pathing
+                loopCount++
+                if (loopCount > maxLoopCount || restartPathing) {
+                    restartPathing := false
+
+                    if (snowmanPathing) {
+                        Sleep, 2000
+
+                    }
+
+                    if (pathingWebhook) {
+                        try SendWebhook(":moneybag: Starting Auto-Sell Pathing...", "16636040")
+                    }
+
+                    if (autoUnequip) {
+                        MouseMove, 38, 292, 3
+                        sleep 300
+                        Click, Left
+                        sleep 300
+                        MouseMove, 594, 314, 3
+                        sleep 300
+                        Click, Left
+                        sleep 300
+                        MouseMove, 458, 457, 3
+                        sleep 300
+                        Click, Left
+                        sleep 1200
+                        Click, Left
+                        sleep 300
+                        MouseMove, 1016, 218, 3
+                        sleep 300
+                        Click, Left
+                        sleep 300
+                    }
+                    if (autoCloseChat) {
+                        sleep 300
+                        Send {/}
+                        sleep 300
+                        MouseMove, 151, 42, 3
+                        sleep 300
+                        MouseClick, Left
+                        sleep 300
+                    }
+                    Send, {Esc}
+                    Sleep, 650
+                    Send, R
+                    Sleep, 650
+                    Send, {Enter}
+                    sleep 2600
+                    MouseMove, 26, 325, 3
+                    sleep 220
+                    Click, Left
+                    sleep 220
+                    MouseMove, 273, 106, 3
+                    sleep 220
+                    Click, Left
+                    sleep 220
+                    Loop, 80
+                    {
+                        Click, WheelUp
+                        sleep 25
+                    }
+                    sleep 500
+                    Loop, 90
+                    {
+                        Click, WheelDown
+                        sleep 25
+                    }
+                    sleep 300
+
+                    if (pathingMode = "Non Vip Pathing") {
+                        ; Non VIP Pathing
+                        Send, {%keyW% Down}
+                        Send, {%keyA% Down}
+                        sleep 5190
+                        Send, {%keyW% Up}
+                        sleep 800
+                        Send {%keyA% Up}
+                        sleep 200
+                        Send {%keyW% Down}
+                        sleep 550
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {d Down}
+                        sleep 240
+                        Send {d Up}
+                        sleep 150
+                        Send {%keyW% Down}
+                        sleep 1450
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {s Down}
+                        sleep 300
+                        Send {s Up}
+                        sleep 300
+                        Send {Space Down}
+                        sleep 25
+                        Send {%keyW% Down}
+                        sleep 1100
+                        Send {Space Up}
+                        sleep 520
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {e Down}
+                        sleep 300
+                        Send {e Up}
+                        sleep 300
+                        MouseMove, 682, 563, 3
+                        sleep 50
+                        MouseClick, Left
+                        sleep 50
+                        MouseClick, Left
+                        sleep 200
+                        MouseMove, 682, 667, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 800
+                        loopCount := 0
+
+                        while (loopCount < fishingLoopCount) {
+                            MouseMove, 586, 287, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 200
+                            if (sellAllToggle) {
+                                MouseMove, 486, 570, 3
+                            } else {
+                                MouseMove, 365, 570, 3
+                            }
+                            sleep 200
+                            MouseClick, Left
+                            sleep 300
+                            MouseMove, 573, 447, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 1000
+                            loopCount++
+                            ; Check for white color at coordinates 1027, 595, 1183, 604
+                            PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
+                            if (ErrorLevel = 1) {
+                                ; White color not found, break out of selling loop early
+                                break
+                            }
+                        }
+
+                        MouseMove, 1050, 197, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+                        Send, {%keyA% Down}
+                        sleep 1400
+                        Send, {%keyA% Up}
+                        sleep 75
+                        Send, {%keyW% Down}
+                        sleep 3300
+                        Send, {%keyW% Up}
+                        loopCount := 0
+                    } else if (pathingMode = "Vip Pathing") {
+                        ; VIP Pathing
+                        Send, {%keyW% Down}
+                        Send, {%keyA% Down}
+                        sleep 4150
+                        Send, {%keyW% Up}
+                        sleep 600
+                        Send {%keyA% Up}
+                        sleep 200
+                        Send {%keyW% Down}
+                        sleep 400
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {d Down}
+                        sleep 180
+                        Send {d Up}
+                        sleep 150
+                        Send {%keyW% Down}
+                        sleep 1100
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {s Down}
+                        sleep 300
+                        Send {s Up}
+                        sleep 300
+                        Send {Space Down}
+                        sleep 25
+                        Send {%keyW% Down}
+                        sleep 1200
+                        Send {Space Up}
+                        sleep 200
+                        Send {%keyW% Up}
+                        sleep 300
+                        Send {e Down}
+                        sleep 300
+                        Send {e Up}
+                        sleep 300
+                        MouseMove, 682, 563, 3
+                        sleep 50
+                        MouseClick, Left
+                        sleep 50
+                        MouseClick, Left
+                        sleep 200
+                        MouseMove, 682, 667, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 800
+                        loopCount := 0
+
+                        while (loopCount < fishingLoopCount) {
+                            MouseMove, 586, 287, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 200
+                            if (sellAllToggle) {
+                                MouseMove, 486, 570, 3
+                            } else {
+                                MouseMove, 365, 570, 3
+                            }
+                            sleep 200
+                            MouseClick, Left
+                            sleep 300
+                            MouseMove, 573, 447, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 1000
+                            loopCount++
+                            ; Check for white color at coordinates 1027, 595, 1183, 604
+                            PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
+                            if (ErrorLevel = 1) {
+                                ; White color not found, break out of selling loop early
+                                break
+                            }
+                        }
+
+                        MouseMove, 1050, 197, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+                        Send, {%keyA% Down}
+                        sleep 1400
+                        Send, {%keyA% Up}
+                        sleep 75
+                        Send, {%keyW% Down}
+                        sleep 2670
+                        Send, {%keyW% Up}
+                        loopCount := 0
+                    } else if (pathingMode = "Abyssal Pathing") {
+                        ; Abyssal Pathing
+                        MouseMove, 21, 289, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+                        MouseMove, 675, 239, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 100
+                        MouseMove, 786, 261, 3
+                        sleep 100
+                        MouseClick, Left
+                        sleep 100
+                        ClipBoard := "Abyssal Hunter"
+                        sleep 100
+                        Send, ^v
+                        sleep 200
+                        MouseMove, 584, 310, 3
+                        sleep 200
+                        Loop, 100
+                        {
+                            Click, WheelUp
+                            sleep 0
+                        }
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+
+                        ErrorLevel := 0
+                        PixelSearch, px, py, 411, 446, 475, 460, 0xed7389, 3, Fast RGB
+                        if (ErrorLevel != 0) {
+                            MouseMove, 444, 452, 3
+                            sleep 200
+                            MouseClick, Left
+                        }
+
+                        sleep 200
+                        MouseMove, 1007, 211, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+
+                        Send, {%keyW% Down}
+                        sleep 500
+                        Send, {%keyA% Down}
+                        sleep 2650
+                        Send, {%keyW% Up}
+                        sleep 600
+                        Send {%keyA% Up}
+                        sleep 200
+                        Send {%keyW% Down}
+                        sleep 500
+                        Send {%keyW% Up}
+                        sleep 200
+                        Send {s Down}
+                        sleep 120
+                        Send {s Up}
+                        sleep 100
+                        Send {d Down}
+                        sleep 280
+                        Send {d Up}
+                        sleep 200
+                        Send {%keyA% Down}
+                        sleep 50
+                        Send {Space Down}
+                        sleep 730
+                        Send {Space Up}
+                        sleep 200
+                        Send {%keyA% Up}
+                        sleep 100
+                        Send {%keyW% Down}
+                        sleep 810
+                        Send {%keyW% Up}
+                        sleep 150
+                        Send {space Down}
+                        sleep 15
+                        Send {d Down}
+                        sleep 150
+                        Send {space Up}
+                        sleep 580
+                        Send {d Up}
+                        sleep 100
+                        Send {e Down}
+                        sleep 300
+                        Send {e Up}
+                        sleep 300
+
+                        MouseMove, 699, 574, 3
+                        sleep 50
+                        MouseClick, Left
+                        sleep 50
+                        MouseClick, Left
+                        sleep 200
+                        MouseMove, 689, 676, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 800
+                        loopCount := 0
+
+                        while (loopCount < fishingLoopCount) {
+                            MouseMove, 597, 294, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 200
+                            if (sellAllToggle) {
+                                MouseMove, 484, 577, 3
+                            } else {
+                                MouseMove, 374, 576, 3
+                            }
+                            sleep 200
+                            MouseClick, Left
+                            sleep 300
+                            MouseMove, 573, 447, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 1000
+                            ; Check for white color at coordinates 1027, 595, 1183, 604
+                            PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
+                            if (ErrorLevel = 0) {
+                                ; White color found, break out of selling loop early
+                                break
+                            }
+                            loopCount++
+                        }
+
+                        MouseMove, 1047, 193, 3
+                        sleep 200
+                        MouseClick, Left
+                        sleep 200
+                        Send, {%keyA% Down}
+                        sleep 800
+                        Send, {%keyA% Up}
+                        sleep 100
+                        Send, {%keyW% Down}
+                        sleep 1760
+                        Send, {%keyW% Up}
+                        loopCount := 0
+
+                        if (easterPathingSkipFishing) {
+                            if (easterPathingWebhook) {
+                                try SendWebhook(":egg: Starting Easter egg pathing (sell cycle finished)...", "16636040")
+                            }
+                            Send, {Esc}
+                            Sleep, 650
+                            Send, R
+                            Sleep, 650
+                            Send, {Enter}
+                            sleep 2600
+                            RunEasterPathing()
+                            easterPathingLastRun := A_TickCount - startTick
+                            easterPathingSkipFishing := false
+                            restartPathing := true
+                            continue
+                        }
+                    }
+                }
+
+                MouseMove, 603, 597, 3
+                Sleep 300
                 MouseClick, Left
                 sleep 300
-                MouseMove, 573, 447, 3
-                sleep 200
-                MouseClick, Left
-                sleep 1000
-                loopCount++
-                ; Check for white color at coordinates 1027, 595, 1183, 604
-                PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
-                if (ErrorLevel = 1) {
-                    ; White color not found, break out of selling loop early
-                    break
+                barColor := 0
+                otherBarColor := 0
+
+                ; Check for white pixel
+                startWhitePixelSearch := A_TickCount
+                if (globalFailsafeTimer = 0) {
+                    globalFailsafeTimer := A_TickCount
                 }
-            }
-
-            MouseMove, 1050, 197, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-            Send, {%keyA% Down}
-            sleep 1400
-            Send, {%keyA% Up}
-            sleep 75
-            Send, {%keyW% Down}
-            sleep 3300
-            Send, {%keyW% Up}
-            loopCount := 0
-        } else if (pathingMode = "Vip Pathing") {
-            ; VIP Pathing
-            Send, {%keyW% Down}
-            Send, {%keyA% Down}
-            sleep 4150
-            Send, {%keyW% Up}
-            sleep 600
-            Send {%keyA% Up}
-            sleep 200
-            Send {%keyW% Down}
-            sleep 400
-            Send {%keyW% Up}
-            sleep 300
-            Send {d Down}
-            sleep 180
-            Send {d Up}
-            sleep 150
-            Send {%keyW% Down}
-            sleep 1100
-            Send {%keyW% Up}
-            sleep 300
-            Send {s Down}
-            sleep 300
-            Send {s Up}
-            sleep 300
-            Send {Space Down}
-            sleep 25
-            Send {%keyW% Down}
-            sleep 1200
-            Send {Space Up}
-            sleep 200
-            Send {%keyW% Up}
-            sleep 300
-            Send {e Down}
-            sleep 300
-            Send {e Up}
-            sleep 300
-            MouseMove, 682, 563, 3
-            sleep 50
-            MouseClick, Left
-            sleep 50
-            MouseClick, Left
-            sleep 200
-            MouseMove, 682, 667, 3
-            sleep 200
-            MouseClick, Left
-            sleep 800
-            loopCount := 0
-
-            while (loopCount < fishingLoopCount) {
-                MouseMove, 586, 287, 3
-                sleep 200
-                MouseClick, Left
-                sleep 200
-                if (sellAllToggle) {
-                    MouseMove, 486, 570, 3
-                } else {
-                    MouseMove, 365, 570, 3
-                }
-                sleep 200
-                MouseClick, Left
-                sleep 300
-                MouseMove, 573, 447, 3
-                sleep 200
-                MouseClick, Left
-                sleep 1000
-                loopCount++
-                ; Check for white color at coordinates 1027, 595, 1183, 604
-                PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
-                if (ErrorLevel = 1) {
-                    ; White color not found, break out of selling loop early
-                    break
-                }
-            }
-
-            MouseMove, 1050, 197, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-            Send, {%keyA% Down}
-            sleep 1400
-            Send, {%keyA% Up}
-            sleep 75
-            Send, {%keyW% Down}
-            sleep 2670
-            Send, {%keyW% Up}
-            loopCount := 0
-        } else if (pathingMode = "Abyssal Pathing") {
-            ; Abyssal Pathing
-            MouseMove, 21, 289, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-            MouseMove, 675, 239, 3
-            sleep 200
-            MouseClick, Left
-            sleep 100
-            MouseMove, 786, 261, 3
-            sleep 100
-            MouseClick, Left
-            sleep 100
-            ClipBoard := "Abyssal Hunter"
-            sleep 100
-            Send, ^v
-            sleep 200
-            MouseMove, 584, 310, 3
-            sleep 200
-            Loop, 100
-                {
-                Click, WheelUp
-                sleep 0
-            }
-            sleep 200
-            MouseClick, Left
-            sleep 200
-
-            ErrorLevel := 0
-            PixelSearch, px, py, 411, 446, 475, 460, 0xed7389, 3, Fast RGB
-            if (ErrorLevel != 0) {
-                MouseMove, 444, 452, 3
-                sleep 200
-                MouseClick, Left
-            }
-
-            sleep 200
-            MouseMove, 1007, 211, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-
-            Send, {%keyW% Down}
-            sleep 500
-            Send, {%keyA% Down}
-            sleep 2650
-            Send, {%keyW% Up}
-            sleep 600
-            Send {%keyA% Up}
-            sleep 200
-            Send {%keyW% Down}
-            sleep 500
-            Send {%keyW% Up}
-            sleep 200
-            Send {s Down}
-            sleep 120
-            Send {s Up}
-            sleep 100
-            Send {d Down}
-            sleep 280
-            Send {d Up}
-            sleep 200
-            Send {%keyA% Down}
-            sleep 50
-            Send {Space Down}
-            sleep 730
-            Send {Space Up}
-            sleep 200
-            Send {%keyA% Up}
-            sleep 100
-            Send {%keyW% Down}
-            sleep 810
-            Send {%keyW% Up}
-            sleep 150
-            Send {space Down}
-            sleep 15
-            Send {d Down}
-            sleep 150
-            Send {space Up}
-            sleep 580
-            Send {d Up}
-            sleep 100
-            Send {e Down}
-            sleep 300
-            Send {e Up}
-            sleep 300
-
-            MouseMove, 699, 574, 3
-            sleep 50
-            MouseClick, Left
-            sleep 50
-            MouseClick, Left
-            sleep 200
-            MouseMove, 689, 676, 3
-            sleep 200
-            MouseClick, Left
-            sleep 800
-            loopCount := 0
-
-            while (loopCount < fishingLoopCount) {
-                MouseMove, 597, 294, 3
-                sleep 200
-                MouseClick, Left
-                sleep 200
-                if (sellAllToggle) {
-                    MouseMove, 484, 577, 3
-                } else {
-                    MouseMove, 374, 576, 3
-                }
-                sleep 200
-                MouseClick, Left
-                sleep 300
-                MouseMove, 573, 447, 3
-                sleep 200
-                MouseClick, Left
-                sleep 1000
-                ; Check for white color at coordinates 1027, 595, 1183, 604
-                PixelSearch, Px, Py, 1027, 595, 1183, 604, 0xFFFFFF, 3, Fast RGB
-                if (ErrorLevel = 0) {
-                    ; White color found, break out of selling loop early
-                    break
-                }
-                loopCount++
-            }
-
-            MouseMove, 1047, 193, 3
-            sleep 200
-            MouseClick, Left
-            sleep 200
-            Send, {%keyA% Down}
-            sleep 800
-            Send, {%keyA% Up}
-            sleep 100
-            Send, {%keyW% Down}
-            sleep 1760
-            Send, {%keyW% Up}
-            loopCount := 0
-
-            if (easterPathingSkipFishing) {
-                if (easterPathingWebhook) {
-                    try SendWebhook(":egg: Starting Easter egg pathing (sell cycle finished)...", "16636040")
-                }
-                Send, {Esc}
-                Sleep, 650
-                Send, R
-                Sleep, 650
-                Send, {Enter}
-                sleep 2600
-                RunEasterPathing()
-                easterPathingLastRun := A_TickCount - startTick
-                easterPathingSkipFishing := false
-                restartPathing := true
-                continue
-            }
-        }
-    }
-
-        MouseMove, 603, 597, 3
-        Sleep 300
-        MouseClick, Left
-        sleep 300
-        barColor := 0
-        otherBarColor := 0
-
-        ; Check for white pixel
-        startWhitePixelSearch := A_TickCount
-        if (globalFailsafeTimer = 0) {
-        globalFailsafeTimer := A_TickCount
-        }
-        fishingFailsafeRan := false
-        Loop {
-        ErrorLevel := 0
-        PixelSearch, px, py, 866, 593, 865, 593, 0xFFFFFF, 10, Fast RGB
-        if (ErrorLevel = 0) {
-        MouseMove, 676, 638, 3
-        ; Determine randomized bar color
-        Sleep 50
-        PixelGetColor, barColor, 674, 533, RGB
-        SetTimer, DoMouseMove, Off
-        break
-        }
-
-        ; Auto Rejoin Failsafe
-        if (A_TickCount - globalFailsafeTimer > (autoRejoinFailsafeTime * 1000) && privateServerLink != "") {
-        PixelGetColor, checkColor, 865, 593, RGB
-        if (checkColor != 0xFFFFFF) {
-        Process, Close, RobloxPlayerBeta.exe
-        sleep 500
-        Run, % "powershell -NoProfile -Command ""Start-Process 'roblox://navigation/share_links?code=" code "&type=Server'"""
-        sleep 5000
-        WinActivate, ahk_exe RobloxPlayerBeta.exe
-        sleep 7000
-        MouseMove, 683, 384, 3
-        sleep 200
-        MouseClick, Left
-        sleep 6000
-
-        ; Start button
-        sleep 1000
-        Loop {
-        ErrorLevel := 0
-        PixelSearch, px, py, 160, 734, 244, 708, 0x82ff95, 5, Fast RGB
-        if (ErrorLevel = 0) {
-        sleep 1000
-        MouseMove, 200, 715, 3
-        sleep 350
-        MouseClick, Left
-        break
-        }
-        }
-
-        sleep 3000
-        restartPathing := true
-        try SendWebhook(":repeat: Auto Rejoin failsafe was triggered.", "3426654")
-        break
-        }
-        }
-
-        ; Fishing Failsafe
-        if (A_TickCount - startWhitePixelSearch > (fishingFailsafeTime * 1000) && !fishingFailsafeRan) {
-        MouseMove, 902, 668, 3
-        sleep 300
-        MouseClick, Left
-        sleep 300
-        MouseMove, 858, 331, 3
-        sleep 300
-        MouseClick, Left
-        sleep 300
-        MouseMove, 817, 210, 3
-        sleep 300
-        MouseClick, left
-        sleep 300
-        MouseMove, 588, 588, 3
-        sleep 300
-        MouseClick, Left
-        fishingFailsafeRan := true
-        if (failsafeWebhook) {
-            try SendWebhook(":grey_question: Fishing failsafe was triggered.", "13424349")
-        }
-        }
-        ; Pathing Failsafe
-        if (A_TickCount - startWhitePixelSearch > (pathingFailsafeTime * 1000)) {
-        restartPathing := true
-        if (failsafeWebhook) {
-            try SendWebhook(":feet: Pathing failsafe was triggered.", "6693139")
-        }
-        break
-        }
-        if (!toggle) {
-        Return
-        }
-        }
-
-        if (easterPathingPending) {
-            if (easterPathingWebhook) {
-                try SendWebhook(":egg: Starting Easter egg pathing (fishing minigame finished)...", "16636040")
-            }
-            Send, {Esc}
-            Sleep, 650
-            Send, R
-            Sleep, 650
-            Send, {Enter}
-            sleep 2600
-            RunEasterPathing()
-            easterPathingLastRun := A_TickCount - startTick
-            easterPathingPending := false
-            restartPathing := true
-            continue
-        }
-
-        if (restartPathing) {
-        continue
-        }
-
-        ; PixelSearch loop
-        startTime := A_TickCount
-        Loop {
-        if (!toggle)
-        break
-        if (A_TickCount - startTime > 9000)
-        break
-
-        ; Advanced detection
-        if (advancedFishingDetection) {
-            ErrorLevel := 0
-            PixelSearch, leftX, leftY, 513, 531, 856, 549, barColor, 5, Fast RGB
-            if (ErrorLevel = 0) {
-                rightX := leftX
+                fishingFailsafeRan := false
                 Loop {
-                    testX := rightX + 1
-                    if (testX > 856)
-                        break
-                    PixelGetColor, testColor, %testX%, 531, RGB
-                    if (Abs((testColor & 0xFF) - (barColor & 0xFF)) <= 10 && Abs(((testColor >> 8) & 0xFF) - ((barColor >> 8) & 0xFF)) <= 10 && Abs(((testColor >> 16) & 0xFF) - ((barColor >> 16) & 0xFF)) <= 10) {
-                        rightX := testX
-                    } else {
+                    ErrorLevel := 0
+                    PixelSearch, px, py, 866, 593, 865, 593, 0xFFFFFF, 10, Fast RGB
+                    if (ErrorLevel = 0) {
+                        MouseMove, 676, 638, 3
+                        ; Determine randomized bar color
+                        Sleep 50
+                        PixelGetColor, barColor, 674, 533, RGB
+                        SetTimer, DoMouseMove, Off
                         break
                     }
 
+                    ; Auto Rejoin Failsafe
+                    if (A_TickCount - globalFailsafeTimer > (autoRejoinFailsafeTime * 1000) && privateServerLink != "") {
+                        PixelGetColor, checkColor, 865, 593, RGB
+                        if (checkColor != 0xFFFFFF) {
+                            Process, Close, RobloxPlayerBeta.exe
+                            sleep 500
+                            Run, % "powershell -NoProfile -Command ""Start-Process 'roblox://navigation/share_links?code=" code "&type=Server'"""
+                            sleep 5000
+                            WinActivate, ahk_exe RobloxPlayerBeta.exe
+                            sleep 7000
+                            MouseMove, 683, 384, 3
+                            sleep 200
+                            MouseClick, Left
+                            sleep 6000
+
+                            ; Start button
+                            sleep 1000
+                            Loop {
+                                ErrorLevel := 0
+                                PixelSearch, px, py, 160, 734, 244, 708, 0x82ff95, 5, Fast RGB
+                                if (ErrorLevel = 0) {
+                                    sleep 1000
+                                    MouseMove, 200, 715, 3
+                                    sleep 350
+                                    MouseClick, Left
+                                    break
+                                }
+                            }
+
+                            sleep 3000
+                            restartPathing := true
+                            try SendWebhook(":repeat: Auto Rejoin failsafe was triggered.", "3426654")
+                            break
+                        }
+                    }
+
+                    ; Fishing Failsafe
+                    if (A_TickCount - startWhitePixelSearch > (fishingFailsafeTime * 1000) && !fishingFailsafeRan) {
+                        MouseMove, 902, 668, 3
+                        sleep 300
+                        MouseClick, Left
+                        sleep 300
+                        MouseMove, 858, 331, 3
+                        sleep 300
+                        MouseClick, Left
+                        sleep 300
+                        MouseMove, 817, 210, 3
+                        sleep 300
+                        MouseClick, left
+                        sleep 300
+                        MouseMove, 588, 588, 3
+                        sleep 300
+                        MouseClick, Left
+                        fishingFailsafeRan := true
+                        if (failsafeWebhook) {
+                            try SendWebhook(":grey_question: Fishing failsafe was triggered.", "13424349")
+                        }
+                    }
+                    ; Pathing Failsafe
+                    if (A_TickCount - startWhitePixelSearch > (pathingFailsafeTime * 1000)) {
+                        restartPathing := true
+                        if (failsafeWebhook) {
+                            try SendWebhook(":feet: Pathing failsafe was triggered.", "6693139")
+                        }
+                        break
+                    }
+                    if (!toggle) {
+                        Return
+                    }
                 }
-                barWidth := rightX - leftX
-                if (barWidth < advancedFishingThreshold) {
-                    MouseClick, left
-                    sleep 25
+
+                if (easterPathingPending) {
+                    if (easterPathingWebhook) {
+                        try SendWebhook(":egg: Starting Easter egg pathing (fishing minigame finished)...", "16636040")
+                    }
+                    Send, {Esc}
+                    Sleep, 650
+                    Send, R
+                    Sleep, 650
+                    Send, {Enter}
+                    sleep 2600
+                    RunEasterPathing()
+                    easterPathingLastRun := A_TickCount - startTick
+                    easterPathingPending := false
+                    restartPathing := true
+                    continue
                 }
-            } else {
-                MouseClick, left
+
+                if (restartPathing) {
+                    continue
+                }
+
+                ; PixelSearch loop
+                startTime := A_TickCount
+                Loop {
+                    if (!toggle)
+                        break
+                    if (A_TickCount - startTime > 9000)
+                        break
+
+                    ; Advanced detection
+                    if (advancedFishingDetection) {
+                        ErrorLevel := 0
+                        PixelSearch, leftX, leftY, 513, 531, 856, 549, barColor, 5, Fast RGB
+                        if (ErrorLevel = 0) {
+                            rightX := leftX
+                            Loop {
+                                testX := rightX + 1
+                                if (testX > 856)
+                                    break
+                                PixelGetColor, testColor, %testX%, 531, RGB
+                                if (Abs((testColor & 0xFF) - (barColor & 0xFF)) <= 10 && Abs(((testColor >> 8) & 0xFF) - ((barColor >> 8) & 0xFF)) <= 10 && Abs(((testColor >> 16) & 0xFF) - ((barColor >> 16) & 0xFF)) <= 10) {
+                                    rightX := testX
+                                } else {
+                                    break
+                                }
+
+                            }
+                            barWidth := rightX - leftX
+                            if (barWidth < advancedFishingThreshold) {
+                                MouseClick, left
+                                sleep 25
+                            }
+                        } else {
+                            MouseClick, left
+                        }
+                        sleep 10
+                    } else {
+                        ; Normal detection
+                        ErrorLevel := 0
+                        PixelSearch, FoundX, FoundY, 513, 531, 856, 549, barColor, 5, Fast RGB
+                        if (ErrorLevel = 0) {
+                        } else {
+                            MouseClick, left
+                        }
+                    }
+                }
+                sleep 300
+                MouseMove, 829, 218, 3
+                Sleep 700
+                /*
+                Loop {
+                ErrorLevel := 0
+                PixelSearch, px, py, 816, 211, 8616, 211, 0xFEFEFE, 10, Fast RGB
+                if (ErrorLevel = 0) {
+                break
+                }
+                if (!toggle) {
+                Return
+                }
+                }
+                */
+                MouseClick, Left
+                sleep 300
+                cycleCount++
             }
-            sleep 10
-        } else {
-            ; Normal detection
-            ErrorLevel := 0
-            PixelSearch, FoundX, FoundY, 513, 531, 856, 549, barColor, 5, Fast RGB
-            if (ErrorLevel = 0) {
-            } else {
-                MouseClick, left
-            }
         }
-        }
-        sleep 300
-        MouseMove, 829, 218, 3
-        Sleep 700
-        /*
-        Loop {
-        ErrorLevel := 0
-        PixelSearch, px, py, 816, 211, 8616, 211, 0xFEFEFE, 10, Fast RGB
-        if (ErrorLevel = 0) {
-        break
-        }
-        if (!toggle) {
-        Return
-        }
-        }
-        */
-        MouseClick, Left
-        sleep 300
-        cycleCount++
     }
-}
-}
 Return
 
 StartScript:
-if (!toggle) {
-    Gui, Submit, nohide
-    if (MaxLoopInput > 0) {
-        maxLoopCount := MaxLoopInput
+    if (!toggle) {
+        Gui, Submit, nohide
+        if (MaxLoopInput > 0) {
+            maxLoopCount := MaxLoopInput
+        }
+        if (FishingLoopInput > 0) {
+            fishingLoopCount := FishingLoopInput
+        }
+        toggle := true
+        if (hasBiomesPlugin) {
+            Run, "%A_ScriptDir%\plugins\biomes.ahk"
+            biomeDetectionRunning := true
+        }
+        if (startTick = "") {
+            startTick := A_TickCount
+        }
+        if (cycleCount = "") {
+            cycleCount := 0
+        }
+        WinActivate, ahk_exe RobloxPlayerBeta.exe
+        ManualGUIUpdate()
+        SetTimer, UpdateGUI, 1000
+        if (res = "1080p") {
+            SetTimer, DoMouseMove, 100
+        } else if (res = "1440p") {
+            SetTimer, DoMouseMove2, 100
+        } else if (res = "1366x768") {
+            SetTimer, DoMouseMove3, 100
+        }
+        try SendWebhook(":green_circle: Macro Started!", "7909721")
     }
-    if (FishingLoopInput > 0) {
-        fishingLoopCount := FishingLoopInput
-    }
-    toggle := true
-    if (hasBiomesPlugin) {
-        Run, "%A_ScriptDir%\plugins\biomes.ahk"
-        biomeDetectionRunning := true
-    }
-    if (startTick = "") {
-        startTick := A_TickCount
-    }
-    if (cycleCount = "") {
-        cycleCount := 0
-    }
-    WinActivate, ahk_exe RobloxPlayerBeta.exe
-    ManualGUIUpdate()
-    SetTimer, UpdateGUI, 1000
-    if (res = "1080p") {
-        SetTimer, DoMouseMove, 100
-    } else if (res = "1440p") {
-    SetTimer, DoMouseMove2, 100
-    } else if (res = "1366x768") {
-        SetTimer, DoMouseMove3, 100
-    }
-    try SendWebhook(":green_circle: Macro Started!", "7909721")
-}
 return
 
 StartScript(res) {
@@ -7146,117 +7125,117 @@ StartScript(res) {
 }
 
 PauseScript:
-if (toggle) {
-if (biomeDetectionRunning) {
-    DetectHiddenWindows, On
-    SetTitleMatchMode, 2
+    if (toggle) {
+        if (biomeDetectionRunning) {
+            DetectHiddenWindows, On
+            SetTitleMatchMode, 2
 
-    target := "biomes.ahk"
-    WinGet, id, ID, %target% ahk_class AutoHotkey
-    if (id) {
-        WinClose, ahk_id %id%
+            target := "biomes.ahk"
+            WinGet, id, ID, %target% ahk_class AutoHotkey
+            if (id) {
+                WinClose, ahk_id %id%
+            }
+            biomeDetectionRunning := false
+        }
+        toggle := false
+        firstLoop := true
+        SetTimer, DoMouseMove, Off
+        SetTimer, DoMouseMove2, Off
+        SetTimer, DoMouseMove3, Off
+        SetTimer, UpdateGUI, Off
+        ManualGUIUpdate()
+        ToolTip
+        try SendWebhook(":yellow_circle: Macro Paused", "16632664")
     }
-    biomeDetectionRunning := false
-}
-toggle := false
-firstLoop := true
-SetTimer, DoMouseMove, Off
-SetTimer, DoMouseMove2, Off
-SetTimer, DoMouseMove3, Off
-SetTimer, UpdateGUI, Off
-ManualGUIUpdate()
-ToolTip
-try SendWebhook(":yellow_circle: Macro Paused", "16632664")
-}
 return
 
 CloseScript:
-if (biomeDetectionRunning) {
-    DetectHiddenWindows, On
-    SetTitleMatchMode, 2
+    if (biomeDetectionRunning) {
+        DetectHiddenWindows, On
+        SetTitleMatchMode, 2
 
-    target := "biomes.ahk"
-    WinGet, id, ID, %target% ahk_class AutoHotkey
-    if (id) {
-        WinClose, ahk_id %id%
+        target := "biomes.ahk"
+        WinGet, id, ID, %target% ahk_class AutoHotkey
+        if (id) {
+            WinClose, ahk_id %id%
+        }
+        biomeDetectionRunning := false
     }
-    biomeDetectionRunning := false
-}
-try SendWebhook(":red_circle: Macro Stopped.", "14495300")
+    try SendWebhook(":red_circle: Macro Stopped.", "14495300")
 ExitApp
 return
 
 SelectRes:
-Gui, Submit, nohide
-res := Resolution
-IniWrite, %res%, %iniFilePath%, "Macro", "resolution"
-ManualGUIUpdate()
+    Gui, Submit, nohide
+    res := Resolution
+    IniWrite, %res%, %iniFilePath%, "Macro", "resolution"
+    ManualGUIUpdate()
 return
 
 SelectPathing:
-Gui, Submit, nohide
-IniWrite, %PathingMode%, %iniFilePath%, "Macro", "pathingMode"
-pathingMode := PathingMode
+    Gui, Submit, nohide
+    IniWrite, %PathingMode%, %iniFilePath%, "Macro", "pathingMode"
+    pathingMode := PathingMode
 return
 
 Dev1NameClick:
-if (dev1_name = "cresqnt") {
-    Run, https://cresqnt.com
-}
+    if (dev1_name = "cresqnt") {
+        Run, https://cresqnt.com
+    }
 return
 
 Dev1LinkClick:
-if (dev1_name = "maxstellar") {
-    Run, https://www.twitch.tv/maxstellar
-} else if (dev1_name = "cresqnt") {
-    Run, https://scopedevelopment.tech
-} else if (dev1_name = "ivelchampion249") {
-    Run, https://www.youtube.com/@ivelchampion
-}
+    if (dev1_name = "maxstellar") {
+        Run, https://www.twitch.tv/maxstellar
+    } else if (dev1_name = "cresqnt") {
+        Run, https://scopedevelopment.tech
+    } else if (dev1_name = "ivelchampion249") {
+        Run, https://www.youtube.com/@ivelchampion
+    }
 return
 
 Dev2NameClick:
-if (dev2_name = "cresqnt") {
-    Run, https://cresqnt.com
-}
+    if (dev2_name = "cresqnt") {
+        Run, https://cresqnt.com
+    }
 return
 
 Dev2LinkClick:
-if (dev2_name = "maxstellar") {
-    Run, https://www.twitch.tv/maxstellar
-} else if (dev2_name = "cresqnt") {
-    Run, https://scopedevelopment.tech
-} else if (dev2_name = "ivelchampion249") {
-    Run, https://www.youtube.com/@ivelchampion
-}
+    if (dev2_name = "maxstellar") {
+        Run, https://www.twitch.tv/maxstellar
+    } else if (dev2_name = "cresqnt") {
+        Run, https://scopedevelopment.tech
+    } else if (dev2_name = "ivelchampion249") {
+        Run, https://www.youtube.com/@ivelchampion
+    }
 return
 
 Dev3NameClick:
-if (dev3_name = "cresqnt") {
-    Run, https://cresqnt.com
-}
+    if (dev3_name = "cresqnt") {
+        Run, https://cresqnt.com
+    }
 return
 
 Dev3LinkClick:
-if (dev3_name = "maxstellar") {
-    Run, https://www.twitch.tv/maxstellar
-} else if (dev3_name = "cresqnt") {
-    Run, https://scopedevelopment.tech
-} else if (dev3_name = "ivelchampion249") {
-    Run, https://www.youtube.com/@ivelchampion
-}
+    if (dev3_name = "maxstellar") {
+        Run, https://www.twitch.tv/maxstellar
+    } else if (dev3_name = "cresqnt") {
+        Run, https://scopedevelopment.tech
+    } else if (dev3_name = "ivelchampion249") {
+        Run, https://www.youtube.com/@ivelchampion
+    }
 return
 
 DonateClick:
-Run, https://www.roblox.com/games/106268429577845/fishSol-Donations#!/store
+    Run, https://www.roblox.com/games/106268429577845/fishSol-Donations#!/store
 return
 
 NeedHelpClick:
-Run, https://discord.gg/nPvA54ShTm
+    Run, https://discord.gg/nPvA54ShTm
 return
 
 OpenPluginsFolder:
-Run, %A_ScriptDir%\plugins
+    Run, %A_ScriptDir%\plugins
 return
 
 PressE:

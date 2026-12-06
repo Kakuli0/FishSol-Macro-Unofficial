@@ -10,7 +10,7 @@
 
 <div align="center" style="text-align: center;">
 <h1><img src="icon.ico" height="30px">&nbsp;&nbsp;fishSol Macro - Unofficial Fork</h1>
-<p>A macro for the Roblox game Sol's RNG, specifically to automate its fishing minigame.<br>This fork exists to <b>learn</b> how macros work and to fix and improve the original.</p>
+<p>A macro for the Roblox game Sol's RNG, specifically to automate its fishing minigame.<br>This fork exists to fix and improve the original.</p>
 
 <!-- Badges below point to the ORIGINAL project, not to this fork -->
 ![GitHub Downloads (original project)](https://img.shields.io/github/downloads/ivelchampion249/fishSol-Macro/total)
