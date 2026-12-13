@@ -19,7 +19,6 @@ pathingMode := "Vip Pathing"
 azertyPathing := false
 autoUnequip := false
 strangeController := false
-limitedPathing := false
 biomeRandomizer := false
 biomeSelector := false
 selectedBiome := "Windy"
@@ -204,8 +203,6 @@ if (FileExist(iniFilePath)) {
     {
         forcedRespawnCheck := (tempForcedRespawnCheck = "true" || tempForcedRespawnCheck = "1")
     }
-    IniRead, tempLimitedPathing, %iniFilePath%, "Macro", "limitedPathing", 0
-    limitedPathing := (tempLimitedPathing= "1" || tempLimitedPathing= "true")
 }
 
 ; checks plugin folder
@@ -1164,19 +1161,6 @@ if (SpeedPotionAmountInput > 0) {
 }
 return
 
-
-ToggleLimitedPathing:
-limitedPathing := !limitedPathing
-if (limitedPathing) {
-    GuiControl,, LimitedPathingStatus, ON
-    GuiControl, +c0x00DD00, LimitedPathingStatus
-    IniWrite, true, %iniFilePath%, "Macro", "limitedPathing"
-} else {
-    GuiControl,, LimitedPathingStatus, OFF
-    GuiControl, +c0xFF4444, LimitedPathingStatus
-    IniWrite, false, %iniFilePath%, "Macro", "limitedPathing"
-}
-return
 
 ; Biome Detection Function
 ProcessExist(Name) {
