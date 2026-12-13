@@ -1197,29 +1197,6 @@ if (limitedPathing) {
 }
 return
 
-
-
-
-
-
-
-; VIP Minigame Pathing
-
-
-; Non-VIP Minigame Pathing
-
-; Abyssal Minigame Pathing
-
-; VIP Summer Pathing
-
-
-; Non-VIP Summer Pathing
-
-; Abyssal Summer Pathing
-
-
-
-
 ; Biome Detection Function
 ProcessExist(Name) {
     IfWinActive, ahk_exe %name%
