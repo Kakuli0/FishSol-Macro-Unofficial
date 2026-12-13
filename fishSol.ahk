@@ -3524,6 +3524,7 @@ ClickAutoRollButton() {
     if (res = "1080p") {
         MouseMove, 752, 987, 3
     } else if (res = "1440p") {
+        ; ESTIMATED (not measured): extrapolated from the 1080p and 1366x768 values
         MouseMove, 1037, 1329, 3
     } else if (res = "1366x768") {
         MouseMove, 505, 690, 3
@@ -5470,6 +5471,7 @@ DoMouseMove:
 
                             sleep 3000
                             restartPathing := true
+                            globalFailsafeTimer := 0
                             try SendWebhook(":repeat: Auto Rejoin failsafe was triggered.", "3426654")
                             break
                         }
@@ -6193,6 +6195,7 @@ DoMouseMove2:
 
                             sleep 3000
                             restartPathing := true
+                            globalFailsafeTimer := 0
                             try SendWebhook(":repeat: Auto Rejoin failsafe was triggered.", "3426654")
                             break
                         }
@@ -6892,6 +6895,7 @@ DoMouseMove3:
                         Sleep 50
                         PixelGetColor, barColor, 674, 533, RGB
                         SetTimer, DoMouseMove, Off
+                        globalFailsafeTimer := 0
                         break
                     }
 
@@ -6926,6 +6930,7 @@ DoMouseMove3:
 
                             sleep 3000
                             restartPathing := true
+                            globalFailsafeTimer := 0
                             try SendWebhook(":repeat: Auto Rejoin failsafe was triggered.", "3426654")
                             break
                         }
