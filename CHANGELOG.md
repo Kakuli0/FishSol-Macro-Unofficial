@@ -35,6 +35,12 @@ branch of the original repository is not updated with each release.
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux
   picture controls on the Main tab. No visible change.
 - Empty Minigame and Summer pathing comment headers.
+- Unused leftovers from the Easter pathing and the Auto Rejoin failsafe: the Pause
+  Auto Roll and Limited Pathing settings, the `PressE`/`UnPressE` labels, and the
+  Auto Rejoin private server link (`UpdatePrivateServer`, `code`). The Biomes
+  private server link is kept. Old `pauseAutoRoll`, `limitedPathing` and
+  `privateServerLink` keys in the `[Macro]` section of `settings.ini` are simply
+  ignored.
 - Comments above the Forced Respawn check functions said "Auto Crafter"; they now
   say "Forced Respawn Check".
 
