@@ -1772,6 +1772,8 @@ SendWebhook(title, color := "16777215") {
     . "}"
 
     http := ComObjCreate("WinHttp.WinHttpRequest.5.1")
+    ; Time limits (ms) so a bad connection cannot hang the macro, e.g. on close
+    http.SetTimeouts(2000, 2000, 2000, 3000)
     http.Open("POST", webhookURL, false)
     http.SetRequestHeader("Content-Type", "application/json")
     http.Send(json)
