@@ -1,4 +1,4 @@
-;#Requires AutoHotkey v1.1 ;lmao you can tell nadir was here
+#Requires AutoHotkey v1.1
 #NoEnv
 #SingleInstance Force
 SetWorkingDir %A_ScriptDir%
