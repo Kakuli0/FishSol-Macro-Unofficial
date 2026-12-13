@@ -53,7 +53,6 @@ biomeSelectorLastRun := 0
 elapsed := 0
 strangeControllerLastRun := 0
 biomeRandomizerLastRun := 0
-privateServerLink := ""
 globalFailsafeTimer := 0
 fishingFailsafeTime := 31
 pathingFailsafeTime := 61
@@ -100,11 +99,6 @@ if (FileExist(iniFilePath)) {
     if (tempAzerty != "ERROR")
     {
         azertyPathing := (tempAzerty = "true" || tempAzerty = "1")
-    }
-    IniRead, tempPrivateServer, %iniFilePath%, "Macro", "privateServerLink"
-    if (tempPrivateServer != "ERROR")
-    {
-        privateServerLink := tempPrivateServer
     }
     IniRead, tempAdvancedDetection, %iniFilePath%, "Macro", "advancedFishingDetection"
     if (tempAdvancedDetection != "ERROR")
@@ -208,12 +202,6 @@ if (FileExist(iniFilePath)) {
 ; checks plugin folder
 hasBiomesPlugin := FileExist(A_ScriptDir "\plugins\biomes.ahk")
 hasAutoCraftPlugin := FileExist(A_ScriptDir "\plugins\auto.crafter.ahk")
-
-code := ""
-if RegExMatch(privateServerLink, "code=([^&]+)", m)
-{
-    code := m1
-}
 
 Random,, A_TickCount
 Random, shuffle, 1, 6
@@ -970,12 +958,6 @@ if (FishingLoopInput > 0) {
     fishingLoopCount := FishingLoopInput
     IniWrite, %fishingLoopCount%, %iniFilePath%, "Macro", "fishingLoopCount"
 }
-return
-
-UpdatePrivateServer:
-Gui, Submit, nohide
-privateServerLink := PrivateServerInput
-IniWrite, %privateServerLink%, %iniFilePath%, "Macro", "privateServerLink"
 return
 
 UpdateFishingFailsafe:
@@ -3362,11 +3344,9 @@ DoMouseMove:
 if (toggle) {
 
     global pathingMode
-    global privateServerLink
     global globalFailsafeTimer
     global azertyPathing
     global autoUnequip
-    global code
     global strangeController
     global biomeRandomizer
     global strangeControllerTime
@@ -3947,11 +3927,9 @@ DoMouseMove2:
 if (toggle) {
 
     global pathingMode
-    global privateServerLink
     global globalFailsafeTimer
     global azertyPathing
     global autoUnequip
-    global code
     global strangeController
     global biomeRandomizer
     global strangeControllerTime
@@ -4533,11 +4511,9 @@ DoMouseMove3:
 if (toggle) {
 
     global pathingMode
-    global privateServerLink
     global globalFailsafeTimer
     global azertyPathing
     global autoUnequip
-    global code
     global strangeController
     global biomeRandomizer
     global strangeControllerTime
