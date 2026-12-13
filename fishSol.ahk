@@ -369,9 +369,6 @@ Gui, Tab, Main
 Gui, Add, Picture, x14 y60 w574 h590, %A_ScriptDir%\gui\Main.png
 
 Gui, Color, 0x1E1E1E
-Gui, Add, Picture, x440 y600 w27 h19 vIMAGE_HANDLE_PNG_DISCORD_%discord_counter%
-Gui, Add, Picture, x533 y601 w18 h19 vIMAGE_HANDLE_PNG_ROBLOX_%discord_counter%
-discord_counter+=1
 
 Gui, Font, s11 cWhite Bold Underline, Segoe UI
 Gui, Add, Text, x425 y600 w150 h38 Center BackgroundTrans c0x00FF00 gDonateClick, Donate!
@@ -5374,42 +5371,6 @@ Return
 
 UnPressE:
     Send, {e Up}
-Return
-
-IMAGE_LOADER(path)
-{
-    global
-    if FileExist(A_ScriptDir path)
-        return "HBitmap:*" LoadPicture(A_ScriptDir path)
-    Else
-        throw {Message:"EXTRACT YOUR MACRO!", Extra:"File missing, """ path """!", What:"IMAGE_LOADER"}
-
-}
-
-imageLoad:
-    SetBatchLines, -1
-    PNG_MAIN_TAB := IMAGE_LOADER("\gui\Main.png")
-    PNG_FAIL_TAB := IMAGE_LOADER("\gui\Failsafes.png")
-    PNG_MISC_TAB := IMAGE_LOADER("\gui\Misc.png")
-    PNG_BIOM_TAB := IMAGE_LOADER("\gui\Biomes.png")
-    PNG_WEBH_TAB := IMAGE_LOADER("\gui\Webhook.png")
-    PNG_CRED_TAB := IMAGE_LOADER("\gui\Credits.png")
-
-    PNG_DISCORD  := IMAGE_LOADER("\img\Discord.png")
-    PNG_ROBLOX   := IMAGE_LOADER("\img\Robux.png")
-
-    GuiControl, , IMAGE_HANDLE_PNG_MAIN_TAB, %PNG_MAIN_TAB%
-    GuiControl, , IMAGE_HANDLE_PNG_FAIL_TAB, %PNG_FAIL_TAB%
-    GuiControl, , IMAGE_HANDLE_PNG_MISC_TAB, %PNG_MISC_TAB%
-    GuiControl, , IMAGE_HANDLE_PNG_BIOM_TAB, %PNG_BIOM_TAB%
-    GuiControl, , IMAGE_HANDLE_PNG_WEBH_TAB, %PNG_WEBH_TAB%
-    GuiControl, , IMAGE_HANDLE_PNG_CRED_TAB, %PNG_CRED_TAB%
-
-    loop, %discord_counter%
-    {
-        GuiControl, , IMAGE_HANDLE_PNG_DISCORD_%A_Index%, %PNG_DISCORD%
-        GuiControl, , IMAGE_HANDLE_PNG_ROBLOX_%A_Index%, %PNG_ROBLOX%
-    }
 Return
 
 LazyCheckItemDescription(senstivity, list*)
