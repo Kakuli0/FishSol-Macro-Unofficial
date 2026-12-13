@@ -5067,7 +5067,7 @@ if (toggle) {
         ; Determine randomized bar color
         Sleep 50
         PixelGetColor, barColor, 674, 533, RGB
-        SetTimer, DoMouseMove, Off
+        SetTimer, DoMouseMove3, Off
         break
         }
 
