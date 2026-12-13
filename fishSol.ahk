@@ -5306,15 +5306,6 @@ ClearRobloxCache:
     }
     return
 
-PressE:
-    Send, {e Down}
-    SetTimer, UnPressE, -50
-Return
-
-UnPressE:
-    Send, {e Up}
-Return
-
 LazyCheckItemDescription(senstivity, list*)
 {
     global _
