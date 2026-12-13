@@ -1287,7 +1287,7 @@ CheckBiome:
     }
 return
 
-; 1440p Auto Crafter
+; 1440p Forced Respawn Check
 RunForcedRespawnCheck() {
     global forcedRespawnPending
     global iniFilePath
@@ -1303,7 +1303,7 @@ RunForcedRespawnCheck() {
     }
 }
 
-; 1080p Auto Crafter
+; 1080p Forced Respawn Check
 RunForcedRespawnCheck_1080p() {
     global forcedRespawnPending
     global iniFilePath
@@ -1319,7 +1319,7 @@ RunForcedRespawnCheck_1080p() {
     }
 }
 
-; 1366x768 Auto Crafter
+; 1366x768 Forced Respawn Check
 RunForcedRespawnCheck_768p() {
     global forcedRespawnPending
     global iniFilePath
