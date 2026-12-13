@@ -19,7 +19,6 @@ pathingMode := "Vip Pathing"
 azertyPathing := false
 autoUnequip := false
 strangeController := false
-pauseAutoRoll := false
 limitedPathing := false
 biomeRandomizer := false
 biomeSelector := false
@@ -205,8 +204,6 @@ if (FileExist(iniFilePath)) {
     {
         forcedRespawnCheck := (tempForcedRespawnCheck = "true" || tempForcedRespawnCheck = "1")
     }
-    IniRead, tempPauseAutoRoll, %iniFilePath%, "Macro", "pauseAutoRoll", 0
-    pauseAutoRoll := (tempPauseAutoRoll= "1" || tempPauseAutoRoll= "true")
     IniRead, tempLimitedPathing, %iniFilePath%, "Macro", "limitedPathing", 0
     limitedPathing := (tempLimitedPathing= "1" || tempLimitedPathing= "true")
 }
@@ -1164,22 +1161,6 @@ Gui, Submit, nohide
 if (SpeedPotionAmountInput > 0) {
     speedpotionAmount := SpeedPotionAmountInput
     IniWrite, %speedpotionAmount%, %iniFilePath%, "Macro", "speedpotionAmount"
-}
-return
-
-return
-
-
-TogglePauseAutoRoll:
-pauseAutoRoll := !pauseAutoRoll
-if (pauseAutoRoll) {
-    GuiControl,, PauseAutoRollStatus, ON
-    GuiControl, +c0x00DD00, PauseAutoRollStatus
-    IniWrite, true, %iniFilePath%, "Macro", "pauseAutoRoll"
-} else {
-    GuiControl,, PauseAutoRollStatus, OFF
-    GuiControl, +c0xFF4444, PauseAutoRollStatus
-    IniWrite, false, %iniFilePath%, "Macro", "pauseAutoRoll"
 }
 return
 
