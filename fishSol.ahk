@@ -5127,7 +5127,7 @@ if (toggle) {
                     testX := rightX + 1
                     if (testX > 856)
                         break
-                    PixelGetColor, testColor, %testX%, 531, RGB
+                    PixelGetColor, testColor, %testX%, %leftY%, RGB
                     if (Abs((testColor & 0xFF) - (barColor & 0xFF)) <= 10 && Abs(((testColor >> 8) & 0xFF) - ((barColor >> 8) & 0xFF)) <= 10 && Abs(((testColor >> 16) & 0xFF) - ((barColor >> 16) & 0xFF)) <= 10) {
                         rightX := testX
                     } else {
