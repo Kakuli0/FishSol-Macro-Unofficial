@@ -23,6 +23,20 @@ branch of the original repository is not updated with each release.
 - 1366x768: the fishing loop (`DoMouseMove3`) now turns off its own timer when the
   fishing bar is detected, like the 1080p and 1440p loops. It used to turn off the
   1080p timer instead.
+- 1366x768: advanced fishing detection now measures the bar width on the row where
+  the bar was found, instead of always on row 531. If the bar was a few pixels lower,
+  it used to click on every pass.
+- `SendWebhook` now has connection timeouts, so a bad connection can no longer hang
+  the macro (for example when closing it).
+- The Test Webhook button now shows whether Discord accepted the test message.
+  `SendWebhook` returns the HTTP status for this.
+
+### Removed
+- Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux
+  picture controls on the Main tab. No visible change.
+- Empty Minigame and Summer pathing comment headers.
+- Comments above the Forced Respawn check functions said "Auto Crafter"; they now
+  say "Forced Respawn Check".
 
 ### Added
 - `.gitignore` entries for `settings.ini` (keeps the webhook private),
