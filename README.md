@@ -50,6 +50,9 @@ The original project is licensed under **[Creative Commons Attribution-NonCommer
 - Modifications are published here **only** with the explicit permission of the original author (see above). That permission does not extend to anyone else: if you want to reuse or redistribute modified versions, ask the original author first.
 
 ## What will be done in this fork
+
+**Current base:** official release **v2.3** (synced on 2026-12-13). The `main` branch of the original repository is older (EggSol v1.9.6-2), because new versions are only published as `.zip` files in its Releases, so this fork is synced from those releases.
+
 Work is done step by step, and every difference from the original is written in [`CHANGELOG.md`](CHANGELOG.md).
 
 1. **Fix current errors.** Review the open issues and verify each one against the real code before fixing it.
@@ -85,7 +88,6 @@ Watch this YouTube tutorial about the new features: https://youtu.be/piHhcXpckSk
 - Different Resolution Settings
 - Different Pathing Options
 - QWERTY and AZERTY keyboard support
-- Auto-Rejoin Failsafe
 - Fishing & Pathing Failsafes
 - Auto-Unequip
 - More to come!
