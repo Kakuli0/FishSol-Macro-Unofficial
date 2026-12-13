@@ -1748,7 +1748,14 @@ return
 
 ; webhooks!
 TestWebhook:
-try SendWebhook("Webhook Test Message.", "43775")
+webhookStatus := ""
+try webhookStatus := SendWebhook("Webhook Test Message.", "43775")
+; Discord answers 2xx when the message was accepted
+if (webhookStatus >= 200 && webhookStatus < 300) {
+    MsgBox, 64, Webhook Test, The test message was sent.
+} else {
+    MsgBox, 48, Webhook Test, The test message could not be sent.`nCheck the webhook URL and your internet connection.
+}
 return
 
 SendWebhook(title, color := "16777215") {
@@ -1777,6 +1784,7 @@ SendWebhook(title, color := "16777215") {
     http.Open("POST", webhookURL, false)
     http.SetRequestHeader("Content-Type", "application/json")
     http.Send(json)
+    return http.Status
 }
 
 ; Forced Respawn Action
