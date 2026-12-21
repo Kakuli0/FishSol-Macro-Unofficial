@@ -41,6 +41,9 @@ branch of the original repository is not updated with each release.
   "None", so the Biome Selector, Biome Randomizer and Strange Controller were used
   again even when the selected biome was already active. `biome` is also cleared
   at the start, so an old value is not reused when the log has no biome line.
+- Starting the macro (F1) now saves the resolution to the right `settings.ini` key.
+  A missing quote made it write to an unused `"resolution` key. No visible change,
+  because the resolution dropdown already saved it correctly.
 
 ### Removed
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux

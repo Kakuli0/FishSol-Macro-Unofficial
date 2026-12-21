@@ -3260,7 +3260,7 @@ if (!toggle) {
     }
     strangeControllerLastRun := 0
     biomeRandomizerLastRun := 0
-    IniWrite, %res%, %iniFilePath%, "Macro", "resolution
+    IniWrite, %res%, %iniFilePath%, "Macro", "resolution"
     IniWrite, %maxLoopCount%, %iniFilePath%, "Macro", "maxLoopCount"
     IniWrite, %fishingLoopCount%, %iniFilePath%, "Macro", "fishingLoopCount"
 
