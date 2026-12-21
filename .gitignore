@@ -2,3 +2,7 @@
 settings.ini
 debug_log.txt
 FishSol-v2.3/
+# Claude Code (local only)
+.claude/
+CLAUDE.md
+CLAUDE.local.md
