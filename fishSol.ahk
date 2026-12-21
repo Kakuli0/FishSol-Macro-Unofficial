@@ -1157,6 +1157,7 @@ ProcessExist(Name) {
 CheckBiome:
     global ROBLOX_LOGS
     currentBiome := "None"
+    biome := ""
     if (!ProcessExist("RobloxPlayerBeta.exe"))
         return
 
@@ -1202,12 +1203,9 @@ CheckBiome:
         }
     }
 
-    if (biome and biome != "" and biome != prevBiome) {
+    if (biome != "") {
         currentBiome := biome
         prevBiome    := biome
-    }
-    else if (!biome or biome = "") {
-        currentBiome := "None"
     }
 return
 

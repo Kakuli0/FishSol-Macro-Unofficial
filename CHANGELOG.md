@@ -36,6 +36,11 @@ branch of the original repository is not updated with each release.
   stop the Discord notification, and they always showed as checked after a restart.
 - Biomes plugin: Radiant Forest and Lost Forest notifications now use their own embed
   color (blue violet and forest green) instead of the default white.
+- Biome detection (`CheckBiome`) now reports the current biome on every check, not
+  only when the biome changes. Before, the second check in the same biome returned
+  "None", so the Biome Selector, Biome Randomizer and Strange Controller were used
+  again even when the selected biome was already active. `biome` is also cleared
+  at the start, so an old value is not reused when the log has no biome line.
 
 ### Removed
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux
