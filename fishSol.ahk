@@ -5355,7 +5355,7 @@ LoadBiomeToggles() {
     global
     local biomeKeys := ["Windy", "Snowy", "Rainy", "Heaven", "Hell", "Starfall", "Corruption", "Normal", "SandStorm", "Null", "Singularity", "Radiant Forest", "Lost Forest"]
     for i, biome in biomeKeys {
-        varName := "Biome" biome
+        varName := "Biome" StrReplace(biome, " ", "")
         IniRead, isEnabled, %iniFilePath%, "Biomes", %varName%, 1
         if (isEnabled = 1 || isEnabled = "true") {
             GuiControl,, %varName%, 1
@@ -5369,7 +5369,7 @@ Return
 SaveBiomeToggles:
     biomeKeys := ["Windy", "Snowy", "Rainy", "Heaven", "Hell", "Starfall", "Corruption", "Normal", "SandStorm", "Null", "Singularity", "Radiant Forest", "Lost Forest"]
     for i, biome in biomeKeys {
-        varName := "Biome" biome
+        varName := "Biome" StrReplace(biome, " ", "")
         GuiControlGet, isChecked, , %varName%
         IniWrite, %isChecked%, %iniFilePath%, "Biomes", %varName%
     }

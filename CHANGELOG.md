@@ -30,6 +30,10 @@ branch of the original repository is not updated with each release.
   the macro (for example when closing it).
 - The Test Webhook button now shows whether Discord accepted the test message.
   `SendWebhook` returns the HTTP status for this.
+- Biomes tab: the Radiant Forest and Lost Forest checkboxes are now saved and loaded.
+  Their keys had a space (`BiomeRadiant Forest`), so they did not match the controls
+  (`BiomeRadiantForest`) nor the key the Biomes plugin reads. Unchecking them did not
+  stop the Discord notification, and they always showed as checked after a restart.
 
 ### Removed
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux
