@@ -34,6 +34,8 @@ branch of the original repository is not updated with each release.
   Their keys had a space (`BiomeRadiant Forest`), so they did not match the controls
   (`BiomeRadiantForest`) nor the key the Biomes plugin reads. Unchecking them did not
   stop the Discord notification, and they always showed as checked after a restart.
+- Biomes plugin: Radiant Forest and Lost Forest notifications now use their own embed
+  color (blue violet and forest green) instead of the default white.
 
 ### Removed
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux
