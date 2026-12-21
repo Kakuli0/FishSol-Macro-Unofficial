@@ -53,7 +53,6 @@ biomeSelectorLastRun := 0
 elapsed := 0
 strangeControllerLastRun := 0
 biomeRandomizerLastRun := 0
-globalFailsafeTimer := 0
 fishingFailsafeTime := 31
 pathingFailsafeTime := 61
 advancedFishingThreshold := 25
@@ -119,11 +118,6 @@ if (FileExist(iniFilePath)) {
     if (tempAutoUnequip != "ERROR")
     {
         autoUnequip := (tempAutoUnequip = "true" || tempAutoUnequip = "1")
-    }
-    IniRead, tempAzerty, %iniFilePath%, "Macro", "azertyPathing"
-    if (tempAzerty != "ERROR")
-    {
-        azertyPathing := (tempAzerty = "true" || tempAzerty = "1")
     }
     IniRead, tempAdvancedThreshold, %iniFilePath%, "Macro", "advancedFishingThreshold"
     if (tempAdvancedThreshold != "ERROR" && tempAdvancedThreshold >= 0 && tempAdvancedThreshold <= 40)
@@ -3342,7 +3336,6 @@ DoMouseMove:
 if (toggle) {
 
     global pathingMode
-    global globalFailsafeTimer
     global azertyPathing
     global autoUnequip
     global strangeController
@@ -3814,9 +3807,6 @@ if (toggle) {
 
         ; Check for white pixel
         startWhitePixelSearch := A_TickCount
-        if (globalFailsafeTimer = 0) {
-        globalFailsafeTimer := A_TickCount
-        }
         fishingFailsafeRan := false
         Loop {
         PixelGetColor, color, 1176, 836, RGB
@@ -3826,7 +3816,6 @@ if (toggle) {
         Sleep 50
         PixelGetColor, barColor, 955, 767, RGB
         SetTimer, DoMouseMove, Off
-        globalFailsafeTimer := 0
         break
         }
 
@@ -3925,7 +3914,6 @@ DoMouseMove2:
 if (toggle) {
 
     global pathingMode
-    global globalFailsafeTimer
     global azertyPathing
     global autoUnequip
     global strangeController
@@ -4397,9 +4385,6 @@ if (toggle) {
 
         ; Check for white pixel
         startWhitePixelSearch := A_TickCount
-        if (globalFailsafeTimer = 0) {
-        globalFailsafeTimer := A_TickCount
-        }
         fishingFailsafeRan := false
         Loop {
         PixelGetColor, color, 1536, 1119, RGB
@@ -4409,7 +4394,6 @@ if (toggle) {
         Sleep 50
         PixelGetColor, barColor, 1261, 1033, RGB
         SetTimer, DoMouseMove2, Off
-        globalFailsafeTimer := 0
         break
         }
 
@@ -4509,7 +4493,6 @@ DoMouseMove3:
 if (toggle) {
 
     global pathingMode
-    global globalFailsafeTimer
     global azertyPathing
     global autoUnequip
     global strangeController
@@ -4978,9 +4961,6 @@ if (toggle) {
 
         ; Check for white pixel
         startWhitePixelSearch := A_TickCount
-        if (globalFailsafeTimer = 0) {
-        globalFailsafeTimer := A_TickCount
-        }
         fishingFailsafeRan := false
         Loop {
         ErrorLevel := 0

@@ -57,6 +57,9 @@ branch of the original repository is not updated with each release.
   ignored.
 - Comments above the Forced Respawn check functions said "Auto Crafter"; they now
   say "Forced Respawn Check".
+- Unused `globalFailsafeTimer` (left over from the Auto Rejoin failsafe; it was set
+  in the fishing loops but never checked) and a duplicated read of the
+  `azertyPathing` setting at startup. No visible change.
 
 ### Added
 - `.gitignore` entries for `settings.ini` (keeps the webhook private),
