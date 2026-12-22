@@ -3859,6 +3859,10 @@ if (toggle) {
         }
         }
 
+        ; No fishing bar was found, so skip the minigame and restart the pathing
+        if (restartPathing)
+            continue
+
 
         ; PixelSearch loop
         startTime := A_TickCount
@@ -4439,6 +4443,10 @@ if (toggle) {
         }
         }
 
+        ; No fishing bar was found, so skip the minigame and restart the pathing
+        if (restartPathing)
+            continue
+
 
         ; PixelSearch loop
         startTime := A_TickCount
@@ -5013,6 +5021,10 @@ if (toggle) {
         Return
         }
         }
+
+        ; No fishing bar was found, so skip the minigame and restart the pathing
+        if (restartPathing)
+            continue
 
 
         ; PixelSearch loop

@@ -47,6 +47,9 @@ branch of the original repository is not updated with each release.
 - VIP pathing: the forced respawn action now walks back to the fishing spot with the
   same path as Auto-Sell. The old path was shorter, and in an overnight 1080p test
   both forced respawns ended in a pathing failsafe.
+- After a pathing failsafe, the fishing loops now go straight to the pathing. They used
+  to play the minigame without a bar first, which wasted about 11 seconds, could
+  click blindly and counted an extra cycle.
 
 ### Removed
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux
