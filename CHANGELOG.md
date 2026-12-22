@@ -44,6 +44,9 @@ branch of the original repository is not updated with each release.
 - Starting the macro (F1) now saves the resolution to the right `settings.ini` key.
   A missing quote made it write to an unused `"resolution` key. No visible change,
   because the resolution dropdown already saved it correctly.
+- VIP pathing: the forced respawn action now walks back to the fishing spot with the
+  same path as Auto-Sell. The old path was shorter, and in an overnight 1080p test
+  both forced respawns ended in a pathing failsafe.
 
 ### Removed
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux

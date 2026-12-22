@@ -2031,12 +2031,17 @@ RunForcedRespawnAction() {
 
     }
 
+    ; Same return path as the VIP Auto-Sell Pathing
     Send, {%keyA% Down}
-    sleep 1400
+    sleep 1200
     Send, {%keyA% Up}
     sleep 75
     Send, {%keyW% Down}
-    sleep 2670
+    sleep 2200
+    Send, {%keyA% Down}
+    sleep 850
+    Send, {%keyA% Up}
+    sleep 300
     Send, {%keyW% Up}
 
     forcedRespawnPending := 0
