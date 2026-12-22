@@ -1175,7 +1175,7 @@ CheckBiome:
         return
 
     size := file.Length
-    chunkSize := 10240
+    chunkSize := 65536
     if (size > chunkSize)
         file.Seek(-chunkSize, 2)
     content := file.Read()

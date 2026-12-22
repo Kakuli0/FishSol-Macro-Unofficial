@@ -50,6 +50,8 @@ branch of the original repository is not updated with each release.
 - After a pathing failsafe, the fishing loops now go straight to the pathing. They used
   to play the minigame without a bar first, which wasted about 11 seconds, could
   click blindly and counted an extra cycle.
+- Biome detection (`CheckBiome`) now reads the last 64 KB of the Roblox log instead of
+  10 KB. Biome lines can be up to 28 KB apart, so it sometimes returned "None".
 
 ### Removed
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux
