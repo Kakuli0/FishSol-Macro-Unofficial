@@ -1787,7 +1787,7 @@ RunForcedRespawnAction() {
     Send {%keyW% Up}
     sleep 300
     Send {s Down}
-    sleep 200
+    sleep 300
     Send {s Up}
     sleep 300
     Send {Space Down}
@@ -1795,7 +1795,7 @@ RunForcedRespawnAction() {
     Send {%keyW% Down}
     sleep 1200
     Send {Space Up}
-    sleep 100
+    sleep 200
     Send {%keyW% Up}
     sleep 300
     Send {e Down}

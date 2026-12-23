@@ -56,6 +56,9 @@ branch of the original repository is not updated with each release.
   "Potion Crafted" text on every cycle even when the toggle was off, so the macro
   could still respawn and walk to the shop. Turning it off also cancels a pending
   respawn.
+- VIP pathing: the forced respawn action now walks to the shop with the same key times
+  as Auto-Sell. It stepped back less before the jump and walked less after it, and
+  the character could get stuck against the wall.
 
 ### Removed
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux
