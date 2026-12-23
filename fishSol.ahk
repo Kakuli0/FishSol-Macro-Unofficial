@@ -605,7 +605,7 @@ Gui, Font, s8 c0xCCCCCC Normal
 Gui, Add, Text, x50 y180 w500 h15 BackgroundTrans, Paste your Discord webhook URL here to be notified of actions happening in real time.
 
 Gui, Font, s10 cWhite Normal
-Gui, Add, Text, x60 y246 w500 h40 BackgroundTrans c0xCCCCCC, When toggled, this sends a message when a failsafe triggers.
+Gui, Add, Text, x60 y246 w500 h40 BackgroundTrans c0xCCCCCC, When toggled, this sends a message when a failsafe triggers, or when Roblox closes, disconnects or gets stuck.
 Gui, Add, Text, x60 y316 w500 h40 BackgroundTrans c0xCCCCCC, When toggled, this sends a message when the macro paths to auto-sell.
 Gui, Add, Text, x60 y386 w500 h40 BackgroundTrans c0xCCCCCC, When toggled, this sends a message when items are used (e.g. Strange Controller, Biome Randomizer).
 Gui, Add, Text, x60 y472 w500 h40 BackgroundTrans c0xCCCCCC, When pressed, this sends a test message to your webhook to confirm it's working.
@@ -1247,6 +1247,78 @@ ForcedRespawnCheckTimer:
             RunForcedRespawnCheck_768p()
     }
 return
+
+; Roblox Status Alerts
+; Returns the newest "disconnected" line of the Roblox log, or "" if there is none
+GetLastDisconnect() {
+    global ROBLOX_LOGS
+    newestTime := 0
+    newestFile := ""
+    lastLine := ""
+
+    Loop, Files, %ROBLOX_LOGS%, F
+    {
+        if (A_LoopFileTimeModified > newestTime) {
+            newestTime := A_LoopFileTimeModified
+            newestFile := A_LoopFileFullPath
+        }
+    }
+
+    file := FileOpen(newestFile, "r")
+    if !IsObject(file)
+        return ""
+
+    chunkSize := 65536
+    if (file.Length > chunkSize)
+        file.Seek(-chunkSize, 2)
+    content := file.Read()
+    file.Close()
+
+    Loop, Parse, content, `n, `r
+    {
+        if InStr(A_LoopField, "Client has been disconnected with reason:")
+            lastLine := A_LoopField
+    }
+    return lastLine
+}
+
+; Queues an alert when Roblox closes or disconnects, and sends the queued alerts
+CheckRobloxStatus() {
+    global failsafeWebhook
+    global webhookURL
+    global statusAlerts
+    global robloxWasRunning
+    global lastDisconnect
+
+    if (ProcessExist("RobloxPlayerBeta.exe")) {
+        robloxWasRunning := true
+        disconnect := GetLastDisconnect()
+        if (disconnect != "" && disconnect != lastDisconnect) {
+            lastDisconnect := disconnect
+            RegExMatch(disconnect, "with reason:\s*(.*)", reason)
+            ; Quotes and backslashes would break the webhook JSON
+            reason1 := SubStr(RegExReplace(reason1, "[""\\]"), 1, 150)
+            statusAlerts.Push(":electric_plug: Roblox disconnected at " A_Hour ":" A_Min ". " reason1)
+        }
+    } else if (robloxWasRunning) {
+        robloxWasRunning := false
+        statusAlerts.Push(":x: Roblox was closed at " A_Hour ":" A_Min ".")
+    }
+
+    if (!failsafeWebhook || !InStr(webhookURL, "discord")) {
+        statusAlerts := []
+        return
+    }
+
+    ; Without internet there is no answer, so the alert stays queued for the next check
+    while (statusAlerts.Length() > 0) {
+        webhookStatus := ""
+        try webhookStatus := SendWebhook(statusAlerts[1], "15548997")
+        if (webhookStatus = "")
+            return
+        statusAlerts.RemoveAt(1)
+    }
+}
 
 ; Biome Selector Toggle
 RunBiomeSelector() {
@@ -3255,6 +3327,11 @@ if (!toggle) {
     ManualGUIUpdate()
     SetTimer, UpdateGUI, 1000
     SetTimer, ForcedRespawnCheckTimer, 1000
+    pathingFailsafeCount := 0
+    statusAlerts := []
+    robloxWasRunning := false
+    lastDisconnect := GetLastDisconnect()
+    SetTimer, CheckRobloxStatus, 15000
     if (res = "1080p") {
         SetTimer, DoMouseMove, 100
     } else if (res = "1440p") {
@@ -3287,6 +3364,7 @@ if (toggle) {
     SetTimer, DoMouseMove3, Off
     SetTimer, UpdateGUI, Off
     SetTimer, ForcedRespawnCheckTimer, Off
+    SetTimer, CheckRobloxStatus, Off
     GuiControl,, StatusText, Stopped
     GuiControl, +c0xFF4444, StatusText
     GuiControl,, ResStatusText, Ready
@@ -3324,6 +3402,7 @@ if (biomeDetectionRunning) {
     biomeDetectionRunning := false
 }
 SetTimer, ForcedRespawnCheckTimer, Off
+SetTimer, CheckRobloxStatus, Off
 forcedRespawnPending := 0
 IniWrite, 0, %iniFilePath%, "ForcedRespawn", "forcedRespawnPending"
 try SendWebhook(":red_circle: Macro Stopped.", "14495300")
@@ -3815,6 +3894,7 @@ if (toggle) {
         Sleep 50
         PixelGetColor, barColor, 955, 767, RGB
         SetTimer, DoMouseMove, Off
+        pathingFailsafeCount := 0
         break
         }
 
@@ -3843,6 +3923,9 @@ if (toggle) {
         ; Pathing Failsafe
         if (A_TickCount - startWhitePixelSearch > (pathingFailsafeTime * 1000)) {
         restartPathing := true
+        pathingFailsafeCount++
+        if (pathingFailsafeCount = 3)
+            statusAlerts.Push(":warning: The macro seems stuck: 3 pathing failsafes in a row (" A_Hour ":" A_Min ").")
         if (failsafeWebhook) {
             try SendWebhook(":feet: Pathing failsafe was triggered.", "6693139")
         }
@@ -4398,6 +4481,7 @@ if (toggle) {
         Sleep 50
         PixelGetColor, barColor, 1261, 1033, RGB
         SetTimer, DoMouseMove2, Off
+        pathingFailsafeCount := 0
         break
         }
 
@@ -4427,6 +4511,9 @@ if (toggle) {
         ; Pathing Failsafe
         if (A_TickCount - startWhitePixelSearch > (pathingFailsafeTime * 1000)) {
         restartPathing := true
+        pathingFailsafeCount++
+        if (pathingFailsafeCount = 3)
+            statusAlerts.Push(":warning: The macro seems stuck: 3 pathing failsafes in a row (" A_Hour ":" A_Min ").")
         if (failsafeWebhook) {
             try SendWebhook(":feet: Pathing failsafe was triggered.", "6693139")
         }
@@ -4980,6 +5067,7 @@ if (toggle) {
         Sleep 50
         PixelGetColor, barColor, 674, 533, RGB
         SetTimer, DoMouseMove3, Off
+        pathingFailsafeCount := 0
         break
         }
 
@@ -5008,6 +5096,9 @@ if (toggle) {
         ; Pathing Failsafe
         if (A_TickCount - startWhitePixelSearch > (pathingFailsafeTime * 1000)) {
         restartPathing := true
+        pathingFailsafeCount++
+        if (pathingFailsafeCount = 3)
+            statusAlerts.Push(":warning: The macro seems stuck: 3 pathing failsafes in a row (" A_Hour ":" A_Min ").")
         if (failsafeWebhook) {
             try SendWebhook(":feet: Pathing failsafe was triggered.", "6693139")
         }
