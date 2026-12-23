@@ -471,8 +471,8 @@ Gui, Add, Text, x45 y280 w150 h25 BackgroundTrans, Select Biome:
 Gui, Font, s10 cWhite Bold
 Gui, Add, DropDownList, x200 y277 w100 h200 vSelectedBiome gUpdateSelectedBiome, Windy|Snowy|Rainy|Heaven|Hell|Starfall|Corruption|SandStorm|Null|Radiant Forest|Lost Forest
 Gui, Font, s10 cWhite Normal
-Gui, Add, Text, x315 y273 w250 h100 BackgroundTrans, Select what biome you want to be used with the Biome Selector.
-Gui, Add, Text, x315 y305 w250 h100 BackgroundTrans, Aswell as what biome you would like to not use any items in.
+Gui, Add, Text, x315 y273 w250 h100 BackgroundTrans, Select the biome to use with the Biome Selector.
+Gui, Add, Text, x315 y305 w250 h100 BackgroundTrans, No items are used while this biome is active.
 Gui, Font, s10 c0xCCCCCC Bold, Segoe UI
 Gui, Add, Text, x290 y155 w60 h25 vStrangeControllerStatus BackgroundTrans, OFF
 Gui, Add, Text, x290 y199 w60 h25 vBiomeRandomizerStatus BackgroundTrans, OFF
@@ -502,7 +502,7 @@ Gui, Add, Progress, x190 y236 w1 h27 Background696868
 Gui, Add, Progress, x41 y262 w149 h1 Background696868
 Gui, Add, Progress, x159 y236 w32 h1 Background696868
 Gui, Font, s10 cWhite Normal
-Gui, Add, Text, x47 y242 w500 h40 BackgroundTrans c0xCCCCCC, Uses every 60 minutes.
+Gui, Add, Text, x47 y242 w500 h40 BackgroundTrans c0xCCCCCC, Uses every 61 minutes.
 
 Gui, Font, s10 cWhite Normal
 Gui, Add, Text, x327 y240 w500 h15 BackgroundTrans, Automatically uses Biome Selector.
@@ -607,7 +607,7 @@ Gui, Add, Text, x50 y180 w500 h15 BackgroundTrans, Paste your Discord webhook UR
 Gui, Font, s10 cWhite Normal
 Gui, Add, Text, x60 y246 w500 h40 BackgroundTrans c0xCCCCCC, When toggled, this sends a message when a failsafe triggers.
 Gui, Add, Text, x60 y316 w500 h40 BackgroundTrans c0xCCCCCC, When toggled, this sends a message when the macro paths to auto-sell.
-Gui, Add, Text, x60 y386 w500 h40 BackgroundTrans c0xCCCCCC, When toggled, this sends a message when items are used (eg. Strange Controller, Biome Randomizer).
+Gui, Add, Text, x60 y386 w500 h40 BackgroundTrans c0xCCCCCC, When toggled, this sends a message when items are used (e.g. Strange Controller, Biome Randomizer).
 Gui, Add, Text, x60 y472 w500 h40 BackgroundTrans c0xCCCCCC, When pressed, this sends a test message to your webhook to confirm it's working.
 
 Gui, Font, s10 cWhite Bold
@@ -716,7 +716,7 @@ if (hasAutoCraftPlugin) {
     Gui, Font, s10 cWhite Bold
     Gui, Add, Edit, x120 y255 w50 h25 vLuckyPotionAmountInput gUpdateLuckyPotionAmount Number Background0xD3D3D3 cBlack, %luckypotionAmount%
     Gui, Font, s9 c0xCCCCCC Normal
-    Gui, Add, Text, x60 y285 w500 h80 BackgroundTrans, Customise the amount of Lucky Potions per Auto Craft cycle you buy.
+    Gui, Add, Text, x60 y285 w500 h80 BackgroundTrans, Customize the amount of Lucky Potions you buy per Auto Craft cycle.
 
     Gui, Font, s11 cWhite Bold
     Gui, Add, Text, x60 y320 w150 h25 BackgroundTrans, Speed Potion:
@@ -728,20 +728,20 @@ if (hasAutoCraftPlugin) {
     Gui, Font, s10 cWhite Bold
     Gui, Add, Edit, x120 y345 w50 h25 vSpeedPotionAmountInput gUpdateSpeedPotionAmount Number Background0xD3D3D3 cBlack, %speedpotionAmount%
     Gui, Font, s9 c0xCCCCCC Normal
-    Gui, Add, Text, x60 y375 w500 h80 BackgroundTrans, Customise the amount of Speed Potions per Auto Craft cycle you buy.
+    Gui, Add, Text, x60 y375 w500 h80 BackgroundTrans, Customize the amount of Speed Potions you buy per Auto Craft cycle.
 
     Gui, Add, Button, x60 y148 w80 h25 gToggleForcedRespawnCheck vForcedRespawnCheckBtn, Toggle
     Gui, Font, s10 c0xCCCCCC Bold, Segoe UI
     Gui, Add, Text, x150 y154 w60 h25 vForcedRespawnCheckStatus BackgroundTrans, ON
     Gui, Font, s9 c0xCCCCCC Normal
-    Gui, Add, Text, x60 y180 w500 h80 BackgroundTrans, When Toggled, this will automatically detect when the "Potion Crafted" text that appears. Automatically pathing to the fishing shop to buy the remaining lucky or speed potions for the next Auto Craft.
+    Gui, Add, Text, x60 y180 w500 h80 BackgroundTrans, When toggled, this detects the "Potion Crafted" text and automatically paths to the fishing shop to buy the remaining lucky or speed potions for the next Auto Craft.
 
     Gui, Font, s11 cWhite Bold
     Gui, Add, Button, x60 y450 w80 h25 gToggleAutoCraftWebhook vAutoCraftWebhookBtn, Toggle
     Gui, Font, s10 c0xCCCCCC Bold, Segoe UI
     Gui, Add, Text, x150 y456 w60 h25 vAutoCraftWebhookStatus BackgroundTrans, OFF
     Gui, Font, s9 c0xCCCCCC Normal
-    Gui, Add, Text, x60 y480 w500 h80 BackgroundTrans, When toggled, you will recieve a webhook message every Auto Craft pathing loop.
+    Gui, Add, Text, x60 y480 w500 h80 BackgroundTrans, When toggled, you will receive a webhook message every Auto Craft pathing loop.
 
     Gui, Color, 0x1E1E1E
     Gui, Add, Picture, x445 y600 w27 h19, %A_ScriptDir%\img\Discord.png
@@ -1375,7 +1375,7 @@ RunBiomeSelector() {
             sleep 300
             MouseClick, Left
             if (failsafeWebhook and itemWebhook)
-                try SendWebhook(":joystick: Biome Selector couldn't be Found after retries!", "3225405")
+                try SendWebhook(":joystick: Biome Selector couldn't be found after retries!", "3225405")
             return
         }
     }
@@ -1443,7 +1443,7 @@ RunBiomeSelector() {
             sleep 300
             MouseClick, Left
             if (failsafeWebhook and itemWebhook)
-                try SendWebhook(":joystick: Biome Selector couldn't be Found after retries!", "3225405")
+                try SendWebhook(":joystick: Biome Selector couldn't be found after retries!", "3225405")
             return
         }
     }
@@ -1511,7 +1511,7 @@ RunBiomeSelector() {
             sleep 300
             MouseClick, Left
             if (failsafeWebhook and itemWebhook)
-                try SendWebhook(":joystick: Biome Selector couldn't be Found after retries!", "3225405")
+                try SendWebhook(":joystick: Biome Selector couldn't be found after retries!", "3225405")
             return
         }
     }
@@ -1561,7 +1561,7 @@ RunBiomeSelector() {
             sleep 300
             MouseClick, Left
             if (failsafeWebhook and itemWebhook)
-                try SendWebhook(":joystick: Biome Selector is Missing a Drive!", "3225405")
+                try SendWebhook(":joystick: Biome Selector is missing a drive!", "3225405")
             Return
         }
         else
@@ -1574,7 +1574,7 @@ RunBiomeSelector() {
                 sleep 300
                 MouseClick, Left
                 if (failsafeWebhook and itemWebhook)
-                    try SendWebhook(":joystick: Biome Selector is Recharging!", "3225405")
+                    try SendWebhook(":joystick: Biome Selector is recharging!", "3225405")
             }
             else
             {
@@ -1588,7 +1588,7 @@ RunBiomeSelector() {
         sleep 3000
     }Else{
         if (failsafeWebhook and itemWebhook) {
-            try SendWebhook(":joystick: Biome Selector couldn't be Found!.", "3225405")
+            try SendWebhook(":joystick: Biome Selector couldn't be found!", "3225405")
         }
     }
 }

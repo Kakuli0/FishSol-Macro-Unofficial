@@ -70,6 +70,9 @@ branch of the original repository is not updated with each release.
   has time limits, and the Credits tab shows a short message instead of an error.
 - Stopping the macro (F3, Stop or closing the window) now also releases Z and Q, the
   movement keys used by AZERTY Pathing. Only W, A, S and D were released.
+- Interface and webhook texts: fixed spelling and grammar ("Aswell", "recieve", the
+  Auto Craft description), made the Select Biome help clearer, and corrected the Biome
+  Selector interval (61 minutes, not 60).
 
 ### Removed
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux
