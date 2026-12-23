@@ -3303,6 +3303,8 @@ F3::
 
 Send, {w up}
 Send, {a up}
+Send, {z up} ; AZERTY Pathing
+Send, {q up} ; AZERTY Pathing
 Send, {s up}
 Send, {d up}
 Send, {space up}

@@ -68,6 +68,8 @@ branch of the original repository is not updated with each release.
   The unused `StartScript(res)` function was removed.
 - The macro now opens normally when the donator list cannot be downloaded. The download
   has time limits, and the Credits tab shows a short message instead of an error.
+- Stopping the macro (F3, Stop or closing the window) now also releases Z and Q, the
+  movement keys used by AZERTY Pathing. Only W, A, S and D were released.
 
 ### Removed
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux
