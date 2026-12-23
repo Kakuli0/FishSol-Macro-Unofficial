@@ -1117,6 +1117,7 @@ if (forcedRespawnCheck) {
     GuiControl,, ForcedRespawnCheckStatus, OFF
     GuiControl, +c0xFF4444, ForcedRespawnCheckStatus
     IniWrite, false, %iniFilePath%, "Macro", "forcedRespawnCheck"
+    forcedRespawnPending := 0
     IniWrite, 0, %iniFilePath%, "ForcedRespawn", "forcedRespawnPending"
 }
 return
@@ -3363,7 +3364,8 @@ if (toggle) {
             break
         }
 
-        RunForcedRespawnCheck_1080p()
+        if (forcedRespawnCheck)
+            RunForcedRespawnCheck_1080p()
 
         ; SC Toggle
         if (strangeController) {
@@ -3945,7 +3947,8 @@ if (toggle) {
             break
         }
 
-        RunForcedRespawnCheck()
+        if (forcedRespawnCheck)
+            RunForcedRespawnCheck()
 
         ; SC Toggle
         if (strangeController) {
@@ -4528,7 +4531,8 @@ if (toggle) {
             break
         }
 
-        RunForcedRespawnCheck_768p()
+        if (forcedRespawnCheck)
+            RunForcedRespawnCheck_768p()
 
         ; SC Toggle
         if (strangeController) {

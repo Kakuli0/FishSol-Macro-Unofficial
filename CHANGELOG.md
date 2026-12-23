@@ -52,6 +52,10 @@ branch of the original repository is not updated with each release.
   click blindly and counted an extra cycle.
 - Biome detection (`CheckBiome`) now reads the last 64 KB of the Roblox log instead of
   10 KB. Biome lines can be up to 28 KB apart, so it sometimes returned "None".
+- The fishing loops now respect the Forced Respawn Check toggle. They checked for the
+  "Potion Crafted" text on every cycle even when the toggle was off, so the macro
+  could still respawn and walk to the shop. Turning it off also cancels a pending
+  respawn.
 
 ### Removed
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux
