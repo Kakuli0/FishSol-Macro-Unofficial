@@ -66,6 +66,8 @@ branch of the original repository is not updated with each release.
   F1, F2 and F3. The buttons used older copies: Start did not turn on the Forced
   Respawn Check timer, Pause did not turn it off, and Stop did not release the keys.
   The unused `StartScript(res)` function was removed.
+- The macro now opens normally when the donator list cannot be downloaded. The download
+  has time limits, and the Credits tab shows a short message instead of an error.
 
 ### Removed
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux

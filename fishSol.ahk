@@ -685,11 +685,16 @@ Gui, Add, Text, x280 y300 w200 h15 BackgroundTrans c0x0088FF gDev4NameClick 0x20
 
 url := "https://raw.githubusercontent.com/ivelchampion249/FishSol-Macro/refs/heads/main/DONATORS.txt"
 
-Http := ComObjCreate("WinHttp.WinHttpRequest.5.1")
-Http.Open("GET", url, false)
-Http.Send()
-
-content := RTrim(Http.ResponseText, " `t`n`r")
+; The macro must still open if this download fails (no internet, GitHub down)
+content := "The donator list could not be loaded."
+try {
+    Http := ComObjCreate("WinHttp.WinHttpRequest.5.1")
+    Http.SetTimeouts(2000, 2000, 2000, 3000)
+    Http.Open("GET", url, false)
+    Http.Send()
+    if (Http.Status = 200)
+        content := RTrim(Http.ResponseText, " `t`n`r")
+}
 
 Gui, Font, s10 cWhite Normal Bold
 Gui, Add, Text, x50 y345 w200 h20 BackgroundTrans, Thank you to our donators!
