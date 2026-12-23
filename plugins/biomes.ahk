@@ -44,7 +44,7 @@ CheckBiome:
     newestTime := 0
     newestFile := ""
 
-    Loop, Files, %logDir%\*.log, F
+    Loop, Files, %logDir%\*_Player_*.log, F
     {
         if (A_LoopFileTimeModified > newestTime) {
             newestTime := A_LoopFileTimeModified

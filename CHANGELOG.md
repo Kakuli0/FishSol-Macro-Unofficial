@@ -59,6 +59,9 @@ branch of the original repository is not updated with each release.
 - VIP pathing: the forced respawn action now walks to the shop with the same key times
   as Auto-Sell. It stepped back less before the jump and walked less after it, and
   the character could get stuck against the wall.
+- Biome detection (macro and Biomes plugin) now only reads the Roblox Player logs.
+  Roblox Studio writes its logs in the same folder, so with Studio open the biome
+  could be missed.
 
 ### Removed
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux

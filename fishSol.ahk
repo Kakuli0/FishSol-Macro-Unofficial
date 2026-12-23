@@ -66,7 +66,7 @@ prevBiome := "None"
 prevState := "None"
 currentBiome := "None"
 EnvGet, LocalAppData, LOCALAPPDATA
-ROBLOX_LOGS := LocalAppData "\Roblox\logs\*.log"
+ROBLOX_LOGS := LocalAppData "\Roblox\logs\*_Player_*.log"
 
 if (FileExist(iniFilePath)) {
     IniRead, tempRes, %iniFilePath%, "Macro", "resolution"
