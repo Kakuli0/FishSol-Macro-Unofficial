@@ -1282,15 +1282,17 @@ GetLastDisconnect() {
     return lastLine
 }
 
-; Queues an alert when Roblox closes or disconnects, and sends the queued alerts
+; Alerts when Roblox disconnects. If Roblox closes, it also pauses the macro
 CheckRobloxStatus() {
-    global failsafeWebhook
-    global webhookURL
+    global toggle
+    global cycleCount
     global statusAlerts
     global robloxWasRunning
     global lastDisconnect
 
-    if (ProcessExist("RobloxPlayerBeta.exe")) {
+    ; ProcessExist() can take over a second, which would stretch the pathing key presses
+    Process, Exist, RobloxPlayerBeta.exe
+    if (ErrorLevel) {
         robloxWasRunning := true
         disconnect := GetLastDisconnect()
         if (disconnect != "" && disconnect != lastDisconnect) {
@@ -1302,8 +1304,29 @@ CheckRobloxStatus() {
         }
     } else if (robloxWasRunning) {
         robloxWasRunning := false
-        statusAlerts.Push(":x: Roblox was closed at " A_Hour ":" A_Min ".")
+        statusAlerts.Push(":x: Roblox was closed at " A_Hour ":" A_Min ". Macro paused after " cycleCount " cycles.")
+        Send, {w up}{a up}{s up}{d up}{z up}{q up}{space up}{e up}
+        Gosub, PauseScript
+        SendStatusAlerts()
+
+        ; The fishing loop only checks toggle between steps. Staying here keeps it
+        ; frozen, so it cannot click on the desktop. F1 resumes it
+        Loop {
+            Sleep, 500
+            if (toggle)
+                return
+            if (Mod(A_Index, 30) = 0)
+                SendStatusAlerts()
+        }
     }
+    SendStatusAlerts()
+}
+
+; Sends the queued status alerts
+SendStatusAlerts() {
+    global failsafeWebhook
+    global webhookURL
+    global statusAlerts
 
     if (!failsafeWebhook || !InStr(webhookURL, "discord")) {
         statusAlerts := []
@@ -3331,7 +3354,7 @@ if (!toggle) {
     statusAlerts := []
     robloxWasRunning := false
     lastDisconnect := GetLastDisconnect()
-    SetTimer, CheckRobloxStatus, 15000
+    SetTimer, CheckRobloxStatus, 5000
     if (res = "1080p") {
         SetTimer, DoMouseMove, 100
     } else if (res = "1440p") {

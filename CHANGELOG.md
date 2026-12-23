@@ -94,7 +94,10 @@ branch of the original repository is not updated with each release.
 - Roblox status alerts: with the failsafe webhook on, the macro sends a Discord message
   when Roblox closes, when it disconnects (with the reason from the Roblox log) and
   after 3 pathing failsafes in a row. Without internet the alerts wait and are sent
-  when the connection is back. It only alerts, it does not reconnect.
+  when the connection is back. It does not reconnect.
+- If Roblox closes, the macro now pauses itself within about 5 seconds, even in the
+  middle of a path. It used to keep clicking and pressing keys on the desktop. F1
+  resumes it.
 - `.gitignore` entries for `settings.ini` (keeps the webhook private),
   `debug_log.txt` and the local `FishSol-v2.3/` reference folder.
 
