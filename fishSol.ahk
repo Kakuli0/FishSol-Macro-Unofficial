@@ -919,26 +919,6 @@ prevBiome := "None"
 
 return
 
-GuiClose:
-if (biomeDetectionRunning) {
-    DetectHiddenWindows, On
-    SetTitleMatchMode, 2
-
-    target := "biomes.ahk"
-    WinGet, id, ID, %target% ahk_class AutoHotkey
-    if (id) {
-        WinClose, ahk_id %id%
-    }
-    biomeDetectionRunning := false
-}
-try SendWebhook(":red_circle: Macro Stopped.", "14495300")
-ExitApp
-
-toggle := false
-firstLoop := true
-startTick := 0
-cycleCount := 0
-
 TabChange:
 return
 
@@ -3233,6 +3213,8 @@ ManualGUIUpdate() {
     }
 }
 
+; The Start, Pause and Stop buttons run the same code as the hotkeys
+StartScript:
 F1::
 if (!res) {
     res := "1080p"
@@ -3279,6 +3261,7 @@ if (!toggle) {
 }
 Return
 
+PauseScript:
 F2::
 if (toggle) {
     if (biomeDetectionRunning) {
@@ -3309,6 +3292,8 @@ if (toggle) {
 }
 Return
 
+CloseScript:
+GuiClose:
 F3::
 
 Send, {w up}
@@ -5085,118 +5070,6 @@ if (toggle) {
     }
 }
 Return
-
-StartScript:
-if (!toggle) {
-    Gui, Submit, nohide
-    if (MaxLoopInput > 0) {
-        maxLoopCount := MaxLoopInput
-    }
-    if (FishingLoopInput > 0) {
-        fishingLoopCount := FishingLoopInput
-    }
-    toggle := true
-    if (hasBiomesPlugin) {
-        Run, "%A_ScriptDir%\plugins\biomes.ahk"
-        biomeDetectionRunning := true
-    }
-    if (startTick = "") {
-        startTick := A_TickCount
-    }
-    if (cycleCount = "") {
-        cycleCount := 0
-    }
-    WinActivate, ahk_exe RobloxPlayerBeta.exe
-    ManualGUIUpdate()
-    SetTimer, UpdateGUI, 1000
-    if (res = "1080p") {
-        SetTimer, DoMouseMove, 100
-    } else if (res = "1440p") {
-    SetTimer, DoMouseMove2, 100
-    } else if (res = "1366x768") {
-        SetTimer, DoMouseMove3, 100
-    }
-    try SendWebhook(":green_circle: Macro Started!", "7909721")
-}
-return
-
-StartScript(res) {
-    if (!toggle) {
-        Gui, Submit, nohide
-        if (MaxLoopInput > 0) {
-            maxLoopCount := MaxLoopInput
-        }
-        if (FishingLoopInput > 0) {
-            fishingLoopCount := FishingLoopInput
-        }
-        toggle := true
-        if (hasBiomesPlugin) {
-            Run, "%A_ScriptDir%\plugins\biomes.ahk"
-            biomeDetectionRunning := true
-        }
-        if (startTick = "") {
-            startTick := A_TickCount
-        }
-        if (cycleCount = "") {
-            cycleCount := 0
-        }
-        WinActivate, ahk_exe RobloxPlayerBeta.exe
-        ManualGUIUpdate()
-        SetTimer, UpdateGUI, 1000
-        if (res = "1080p") {
-            SetTimer, DoMouseMove, 100
-        } else if (res = "1440p") {
-            SetTimer, DoMouseMove2, 100
-        } else if (res = "1366x768") {
-            SetTimer, DoMouseMove3, 100
-        }
-        try SendWebhook(":green_circle: Macro Started!", "7909721")
-    }
-    return
-}
-
-PauseScript:
-if (toggle) {
-if (biomeDetectionRunning) {
-    DetectHiddenWindows, On
-    SetTitleMatchMode, 2
-
-    target := "biomes.ahk"
-    WinGet, id, ID, %target% ahk_class AutoHotkey
-    if (id) {
-        WinClose, ahk_id %id%
-    }
-    biomeDetectionRunning := false
-}
-toggle := false
-firstLoop := true
-SetTimer, DoMouseMove, Off
-SetTimer, DoMouseMove2, Off
-SetTimer, DoMouseMove3, Off
-SetTimer, UpdateGUI, Off
-GuiControl,, StatusText, Stopped
-GuiControl, +c0xFF4444, StatusText
-GuiControl,, ResStatusText, Ready
-ToolTip
-try SendWebhook(":yellow_circle: Macro Paused", "16632664")
-}
-return
-
-CloseScript:
-if (biomeDetectionRunning) {
-    DetectHiddenWindows, On
-    SetTitleMatchMode, 2
-
-    target := "biomes.ahk"
-    WinGet, id, ID, %target% ahk_class AutoHotkey
-    if (id) {
-        WinClose, ahk_id %id%
-    }
-    biomeDetectionRunning := false
-}
-try SendWebhook(":red_circle: Macro Stopped.", "14495300")
-ExitApp
-return
 
 SelectRes:
 Gui, Submit, nohide

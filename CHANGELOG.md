@@ -62,6 +62,10 @@ branch of the original repository is not updated with each release.
 - Biome detection (macro and Biomes plugin) now only reads the Roblox Player logs.
   Roblox Studio writes its logs in the same folder, so with Studio open the biome
   could be missed.
+- The Start, Pause and Stop buttons (and closing the window) now run the same code as
+  F1, F2 and F3. The buttons used older copies: Start did not turn on the Forced
+  Respawn Check timer, Pause did not turn it off, and Stop did not release the keys.
+  The unused `StartScript(res)` function was removed.
 
 ### Removed
 - Unused image loader (`imageLoad`, `IMAGE_LOADER`) and two empty Discord/Robux
